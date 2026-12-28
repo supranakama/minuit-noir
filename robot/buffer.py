@@ -90,3 +90,8 @@ def programmer(fichier, texte, quand, cfg):
             break
         time.sleep(10 * (i + 1))
     raise ErreurBuffer(f"Buffer a refusé le post : {r.get('message')}")
+
+
+def supprimer(post):
+    r = requete("mutation S($input: DeletePostInput!) { deletePost(input: $input) { ... on DeletePostSuccess { id } ... on MutationError { message } } }", input={"id": post})["deletePost"]
+    if not r.get("id"): raise ErreurBuffer(f"Buffer n'a pas supprimé l'ancienne vidéo : {r.get('message')}")

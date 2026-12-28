@@ -45,6 +45,20 @@ def dessiner(fichier, texte, sortie, graine, ref=None, essais=2):
     raise RuntimeError(f"image {fichier} impossible")
 
 
-def illustrer(chemin, lot, nb, sortie):
+def empreinte(texte, ref=None): return f"{zlib.crc32((texte + '|' + (ref or '')).encode()):08x}"
+
+
+def reprendre(rendu, nom, texte, sortie, ref=None):
+    """Réutilise une image déjà dessinée et validée, si sa consigne n'a pas changé."""
+    r = Path(rendu); f = r / f"{nom}.jpg"; i = r / "info.json"
+    if not (f.exists() and i.exists()) or json.loads(i.read_text(encoding="utf-8")).get("images", {}).get(nom) != empreinte(texte, ref): return False
+    import shutil
+    if shutil.which("ffmpeg"): subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(f), str(sortie / f"{nom}.png")], check=True)
+    else: from PIL import Image; Image.open(f).save(sortie / f"{nom}.png")
+    print(f"image {nom} : déjà prête", flush=True); return True
+
+
+def illustrer(chemin, lot, nb, sortie, rendu="rendu"):
     h = json.loads(Path(chemin).read_text(encoding="utf-8")); sortie = Path(sortie); sortie.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 10 ** 6
-    for f, p, r in repartir(h, nb)[lot]: dessiner(f, p, sortie, g + int(f[:2]) * 10, r)
+    for f, p, r in repartir(h, nb)[lot]:
+        if not reprendre(rendu, f, p, sortie, r): dessiner(f, p, sortie, g + int(f[:2]) * 10, r)

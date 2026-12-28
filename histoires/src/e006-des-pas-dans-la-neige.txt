@@ -1,0 +1,37 @@
+titre: Des traces allaient vers sa maison. Aucune ne repartait.
+accroche: IL N'EST PAS REPARTI
+annee: Allemagne, 1922
+tags: +allemagne +mystere +affairenonresolue
+source: Wikipédia, « Hinterkaifeck murders »
+p.fermier: an old German farmer with a grey beard and a worn hat, wearing a heavy dark wool coat
+p.fille: a tired German woman in her thirties with braided brown hair, wearing a dark 1920s dress and a grey shawl
+p.servante: a young woman with a headscarf and a grey 1920s coat, carrying a small suitcase
+p.homme: a tall dark figure of a man in a long black coat, his face hidden in shadow under a wide hat, only two pale eyes visible
+legende: Des traces allaient vers sa maison. Aucune ne repartait. 👣\nEt toi, ce bruit au-dessus de ta tête, c'est vraiment le voisin ?
+---
+Un matin, un fermier voit des traces de pas dans la neige. # avance brume # coup_sourd # {fermier} standing in deep snow at dawn, seen from behind, looking down at a line of footprints coming from a dark forest.
+Elles sortent de la forêt, et elles vont jusqu'à sa ferme. # gauche brume # # High angle view of a single line of footprints in the snow going from a black forest to an isolated old German farmhouse at dawn.
+Sauf qu'il n'y en a aucune qui repart. # avance # coup # Close-up of deep footprints in the snow stopping right in front of an old wooden barn door slightly open onto darkness.
+On est en Allemagne, en mars 1922, dans une ferme perdue au milieu de nulle part. # recule brume # # Very wide view of an isolated old German farm surrounded by snow and black forest at night, one window lit.
+Il y vit avec sa femme, sa fille, et ses petits-enfants. # avance # # An old German family sitting around a wooden table by an oil lamp in a dark farmhouse kitchen, {fermier} at the head of the table, {fille} next to him.
+Alors il prend sa lampe, et il fouille partout. La grange, l'étable, la cave. # gauche lampe # pas # {fermier} holding an oil lantern in a dark barn full of hay, seen from behind, long shadows.
+Il n'y a personne. # avance brume # goutte # An empty dark barn at night, hay, wooden beams, a rope hanging, cold moonlight through the planks.
+Mais cette nuit-là, ils entendent marcher. Juste au-dessus d'eux, dans le grenier. # avance neon # pas grince # {fille} lying awake in bed at night looking up at the wooden ceiling with terrified eyes, dust falling from the boards.
+Il monte, avec sa lampe. Et il n'y a rien. # avance lampe # grince # {fermier} climbing a wooden ladder through a trapdoor into a pitch-black attic, holding a lantern, seen from above.
+Le lendemain, une des clés de la maison a disparu. # avance # verrou # Close-up of a row of old iron keys hanging on nails on a wooden wall, one nail is empty.
+Et sur le perron, il trouve un journal. Personne ici ne l'a acheté. # avance # coup # Close-up of a folded old newspaper lying on a snowy wooden doorstep in front of an old door.
+Tout ça, il le raconte à ses voisins. Mais il ne va pas voir la police. # gauche brume # # {fermier} talking with another old man over a wooden fence in the snow at dusk, both faces worried.
+Quelques jours plus tard, une nouvelle servante arrive. C'est son tout premier jour. # avance # # {servante} standing at the door of an old dark farmhouse at dusk, snow falling, a light inside.
+Et dans l'ancienne chambre, on lui dit que la servante d'avant est partie parce que la maison était hantée. # avance neon # souffle # {servante} sitting on a small bed in a tiny dark room with an oil lamp, looking up at the ceiling.
+Ce soir-là, un bruit vient de la grange. # avance # grince coup_sourd # View from a dark farmhouse kitchen of a long black corridor leading to a barn door slightly open, faint light.
+Quelqu'un y va, pour voir. Et il ne revient pas. # avance lampe brume # pas # {fille} seen from behind walking with an oil lamp down a dark corridor toward an open barn door.
+Alors un autre y va. Et puis un autre. # avance tremble # souffle # Close-up portrait of {fermier} holding a lantern in front of total darkness, terrified, the light shaking.
+Parce que dans le noir, derrière la porte... # avance coeur # souffle # An old wooden barn door slowly opening onto total blackness, seen from the front, a lantern lying on the ground in front of it.
+<whispers> Quelqu'un les attend. # vite tremble # silence choc # The inside of a barn in almost total darkness, only the edge of a wooden beam visible on the left, everything else black. # Extreme close-up filling the whole frame: the face of a gaunt man with pale staring eyes under a wide black hat emerging from total darkness, dirty skin, staring straight at the viewer, terrifying, harsh lantern light. @ attend @ neuf
+Cette nuit-là, les six habitants de la ferme sont tués. # recule brume # # The isolated farm at night under heavy snow, all the windows black, seen from the forest.
+Mais le pire, c'est les jours d'après. # avance # coup_sourd # The same isolated farm in grey morning light, smoke rising from the chimney, snow, nobody around.
+Les voisins voient la cheminée fumer. Les bêtes sont nourries. Quelqu'un mange dans la cuisine. # avance neon # souffle # An old farmhouse kitchen at night, one plate with fresh bread and meat on the table, a chair pulled back, a fire in the stove, nobody.
+Le tueur, il vit là. Pendant des jours, dans leur maison. # avance brume # pas # {homme} sitting alone at a wooden table in a dark farmhouse kitchen, seen from behind, eating by candlelight.
+Et plus de cent ans après, on ne sait toujours pas qui c'était. # recule brume # # Old yellowed photograph style view of an empty farmhouse in the snow, a dark blurry silhouette at the attic window.
+Mais lui, il était là depuis le début. Au-dessus de leurs têtes. # avance lampe # grince # A dark attic with a flattened bed of straw between wooden beams, food scraps, and small holes in the floorboards with light coming from below.
+<whispers> Et toi... ce bruit, au-dessus de ta tête, la nuit... c'est vraiment le voisin ? # avance sombre # pas coup_sourd # A dark modern bedroom at night seen from the bed, looking up at a ceiling with a closed square attic hatch, faint blue light. # Keep exactly the same room and ceiling. The attic hatch is now open onto blackness and {homme} is looking down from it at the viewer. @ voisin

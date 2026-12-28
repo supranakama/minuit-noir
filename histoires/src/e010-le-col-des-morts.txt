@@ -1,0 +1,37 @@
+titre: Ils ont découpé leur tente. De l'intérieur.
+accroche: ILS ONT FUI QUOI ?
+annee: Oural, 1959
+tags: +dyatlov +mystere
+source: Wikipédia, « Dyatlov Pass incident »
+p.chef: a young Russian man with a short beard, wearing a 1950s hiking jacket, a wool hat and a scarf
+p.femme: a young Russian woman with a brown braid, wearing a thick grey wool sweater
+p.groupe: a group of nine young Russian hikers in 1950s winter clothes with wooden skis and big backpacks
+p.sauv: a Russian search party member in a heavy winter coat and fur hat
+p.chose: a huge pale gaunt humanoid creature with frozen grey skin, long limbs, empty black eyes and an open mouth, covered with frost
+legende: Ils ont découpé leur tente. De l'intérieur. 🏔️\nEt toi, qu'est-ce qui te ferait sortir pieds nus dans la neige ?
+---
+En pleine nuit, neuf personnes découpent leur tente au couteau. De l'intérieur. # avance tremble # souffle # A knife blade cutting through the canvas of a dark tent from the inside, a faint lamp light, snow blowing through the cut.
+Et elles s'enfuient dans la neige. Sans chaussures. # avance brume tremble # pas # Several people in socks and light clothes running away in deep snow at night, seen from behind, a torn tent behind them.
+Il fait moins vingt-cinq. # recule brume # coup_sourd # A vast frozen mountain slope at night in a snowstorm, a tiny torn tent, black sky.
+On est en Union soviétique, en février 1959, dans les montagnes de l'Oural. # avance brume # # {groupe} skiing in a line across a vast white mountain landscape under a grey sky, seen from far away.
+Ce sont des étudiants. Des randonneurs, et ils ont l'habitude. # avance # # {chef} and {femme} smiling with friends around a small camp stove inside a tent, warm lamp light.
+Ce soir-là, ils plantent leur tente sur le flanc d'une montagne. # recule brume # # A single large canvas tent on a bare snowy mountain slope at dusk, wind, footprints around it.
+Et dans la langue des gens d'ici, cette montagne s'appelle la montagne morte. # avance brume # coup_sourd # A huge dark bare mountain under a stormy night sky, snow blowing from its summit, seen from below.
+Ils mangent. Ils enlèvent leurs bottes. Ils s'endorment. # gauche # souffle # Nine pairs of old leather boots lined up inside the entrance of a dark tent, a small lamp, sleeping shapes under blankets behind.
+Trois semaines plus tard, les secours arrivent. La tente est vide. # avance brume # # {sauv} standing with a flashlight in front of a collapsed torn tent half covered with snow, seen from behind.
+Tout est resté dedans. Les manteaux, les bottes, la nourriture. # avance lampe # goutte # The inside of an abandoned frozen tent, neatly folded coats, boots, a plate of food covered with frost, flashlight beam.
+Et dehors, il y a des traces, qui descendent vers la forêt. # avance brume # # A line of bare footprints and sock prints in the snow going down toward a black forest, seen from above.
+Des traces de pieds nus. # avance # coup # Extreme close-up of a deep bare footprint in blue snow at night.
+Ils les suivent. Et sous un grand arbre, ils trouvent les deux premiers. # avance brume # coup_sourd # {sauv} kneeling in front of a huge dark cedar tree in the snow with a small burnt out campfire, taking off his hat, the ground hidden behind him.
+Sur le tronc, les branches sont cassées, jusqu'à cinq mètres de haut. # haut # grince # Looking up at a tall dark cedar tree trunk with broken branches and scratched bark, snow falling, night sky.
+Comme si quelqu'un avait grimpé, pour regarder quelque chose. # avance neon # souffle # View from high in a dark tree through the branches of a distant tiny tent on a mountain slope at night, faint light.
+Ils retrouvent les quatre derniers au printemps, sous quatre mètres de neige. # avance brume # # {sauv} and other men digging a deep hole in the snow in a dark ravine with a lantern.
+Et là, les médecins ne comprennent plus. Certains ont les os brisés, comme après un accident de voiture. Et sur la peau, il n'y a presque rien. # gauche neon # souffle # A doctor in a white coat holding an old x-ray of a rib cage in front of a lamp in a dark room, disturbed face.
+Alors essaie d'imaginer. Il fait nuit, tu dors dans cette tente. # avance coeur # souffle # The inside of a dark tent at night seen from a sleeping bag, canvas walls, wind, a weak lamp.
+Et dehors, quelque chose marche dans la neige. # avance coeur tremble # pas # Close-up portrait of {femme} lying awake in a dark tent, wide terrified eyes, looking at the canvas wall.
+<whispers> Ça s'arrête... juste derrière la toile. # vite tremble # silence choc # The canvas wall of a tent in almost total darkness, a faint shape pressing against it from outside. # Extreme close-up filling the whole frame: the face of {chose} bursting out of total darkness through torn canvas, staring straight at the viewer, terrifying, harsh light. @ toile @ neuf
+En vrai, on ne sait pas ce qu'ils ont entendu. # recule brume # # The torn tent flapping alone on the dark slope in the snowstorm, seen from far away.
+En 1959, le dossier est refermé sur une seule phrase : une force irrésistible. # avance # coup_sourd # Close-up of an old Soviet cardboard file with a red stamp on a dark desk, a dim lamp, unreadable text.
+Soixante ans après, la justice russe a parlé d'une avalanche. Et des chercheurs pensent que c'est possible. # avance brume # # A wall of snow sliding down a dark mountain slope at night toward a tiny lit tent.
+Mais pour beaucoup de gens, ça n'explique pas tout. # avance brume # # Nine old black and white portrait photographs with blurred faces hanging on a wall in a dark room, a single candle.
+<whispers> Et toi... qu'est-ce qui te ferait sortir pieds nus, dans la neige, en pleine nuit ? # avance sombre brume # souffle coup_sourd # View from inside a torn tent through a big cut in the canvas, a dark snowy slope at night, nobody. # Keep exactly the same tent opening and slope. {chose} is now standing far away in the snow, looking at the viewer. @ nuit

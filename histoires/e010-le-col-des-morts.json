@@ -11,6 +11,7 @@
  "annee": "Oural, 1959",
  "tags": "#dyatlov #mystere",
  "source": "Wikipédia, « Dyatlov Pass incident »",
+ "legende": "Ils ont découpé leur tente. De l'intérieur. 🏔️\nEt toi, qu'est-ce qui te ferait sortir pieds nus dans la neige ?",
  "plans": [
   {
    "dit": "En pleine nuit, neuf personnes découpent leur tente au couteau. De l'intérieur.",
@@ -255,6 +256,5 @@
    "alt": "Keep exactly the same tent opening and slope. {chose} is now standing far away in the snow, looking at the viewer.",
    "au": "nuit"
   }
- ],
- "legende": "Ils ont découpé leur tente. De l'intérieur. 🏔️\nEt toi, qu'est-ce qui te ferait sortir pieds nus dans la neige ?"
+ ]
 }

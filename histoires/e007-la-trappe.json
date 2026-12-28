@@ -11,6 +11,7 @@
  "annee": "Denver, 1941",
  "tags": "#denver #truecrime",
  "source": "Wikipédia, « Theodore Coneys »",
+ "legende": "La police avait fouillé partout. Sauf là-haut. 🕳️\nEt toi, tu as déjà regardé au-dessus de ton placard ?",
  "plans": [
   {
    "dit": "Dans le plafond d'un placard, il y a une petite trappe.",
@@ -275,6 +276,5 @@
    "alt": "Keep exactly the same closet and clothes. The ceiling hatch is now open and the pale face of {homme} is looking down from the blackness at the viewer.",
    "au": "placard"
   }
- ],
- "legende": "La police avait fouillé partout. Sauf là-haut. 🕳️\nEt toi, tu as déjà regardé au-dessus de ton placard ?"
+ ]
 }
