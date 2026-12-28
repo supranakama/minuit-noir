@@ -11,7 +11,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        n: [0, 1, 2, 3, 4, 5, 6, 7]
+        n: [0, 1, 2, 3, 4, 5, 6]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/cache@v4
@@ -33,7 +33,7 @@ jobs:
           git clone -q --recursive --depth 1 --shallow-submodules https://github.com/leejet/stable-diffusion.cpp src && cd src
           cmake -B b -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null && cmake --build b -j4 --target sd-cli 2>&1 | tail -3
           mkdir -p ~/sd && cp b/bin/sd-cli ~/sd/ && git log -1 --format=%H > ~/sd/version
-      - run: lscpu | grep -i "model name\|avx512f" | cut -c1-120; free -g | head -2; python3 -c "from robot.illustre import illustrer as i; import glob, os; i(sorted(glob.glob('histoires/*.json'))[0], ${{ matrix.n }}, 8, os.path.expanduser('~/sortie'))"
+      - run: lscpu | grep -i "model name\|avx512f" | cut -c1-120; free -g | head -2; python3 refaire.py ${{ matrix.n }}
       - run: |
           git config user.name labo && git config user.email labo@users.noreply.github.com
           git fetch -q origin labo-images-1 && git checkout -q -B r origin/labo-images-1 || (git checkout -q --orphan r && git rm -rfq --cached . )
