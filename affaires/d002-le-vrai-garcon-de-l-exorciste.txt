@@ -1,0 +1,20 @@
+titre: Le vrai garçon de L'Exorciste
+annee: 1949
+tags: #exorciste #exorcisme #possession
+source: Wikipédia, « Exorcism of Roland Doe »
+---
+chambre | gros | possede:convulse | neon, coeur | Le film L'Exorciste vient d'une histoire vraie. Et le vrai possédé était un garçon de 14 ans.
+maison | avance | garcon:dos | | États-Unis, 1949. Dans les dossiers, on l'appelle Roland. Ce n'est pas son vrai nom.
+ouija | avance | | | Sa tante lui a appris à parler aux morts, avec une planche ouija.
+cimetiere | travelling | garcon, femme@cote | | Et puis, sa tante meurt.
+chambre | recule | garcon:peur | vole, boum | C'est là que tout commence. Des coups dans les murs. Des objets qui volent autour de lui.
+eglise | avance | pretre, homme:dos@cote | | La famille appelle un pasteur. Il garde le garçon chez lui, une nuit. Et il leur dit : il vous faut un prêtre.
+chambre | contre | garcon:couche | souffle, neon | Sur le corps du garçon, des griffures apparaissent. Elles forment des lettres.
+clinique | avance | pretre:croix@cote, possede:convulse | priere | Des prêtres l'emmènent dans un hôpital. Ils prient au-dessus de lui.
+clinique | gros | possede:convulse | tremble, boum | Le matelas se met à trembler. Sur sa peau, on lit un mot. Enfer.
+clinique | zoomchoc | possede:bras@cote | choc, cri | Et d'un coup, il casse le nez d'un prêtre.
+clinique | orbite | pretre:croix@cote, possede:couche, pretre:prie@special | priere, neon | Selon un récit, 48 personnes ont vu un de ces exorcismes.
+eglise | gros | pretre:prie | | Puis un jour, tout s'arrête.
+hopital | travelling | medecin | | Pour les sceptiques, c'était un adolescent en souffrance, et très bon acteur.
+bureau | avance | vieux | | Le garçon a grandi. Il a eu une vie normale. Il est mort en 2020.
+croix | avance | | noir | <whispers> Et jusqu'au bout, son nom est resté secret.

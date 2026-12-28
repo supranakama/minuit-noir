@@ -1,0 +1,20 @@
+titre: Celui qui observe
+annee: 2014
+tags: #thewatcher #netflix
+source: Today, Salon et NBC New York
+---
+maison | avance | femme:dos, homme:dos@cote | | Ils viennent d'acheter la maison de leurs rêves. Trois jours plus tard, une lettre arrive.
+boite | avance | | porte | Elle est adressée au nouveau propriétaire. Westfield, États-Unis, juin 2014.
+maison | gros | homme | | Au début, c'est gentil. Quelqu'un leur souhaite la bienvenue.
+maison | contre | femme:peur | coeur | Puis l'auteur explique qu'il surveille cette maison. Et qu'il attendait leur arrivée.
+photo | avance | | glitch | Il sait qu'ils ont trois enfants. Il les appelle : le sang neuf.
+cave | subjectif | | lampe, souffle | Et il demande si le sang neuf ira jouer dans la cave.
+maison | gros | femme:peur | tremble | Il dit que des centaines de voitures passent devant chez eux chaque jour. Et qu'il est peut-être dans l'une d'elles.
+route | monstre | capuche@special | eclair | C'est signé : l'Observateur.
+maison | zoomchoc | capuche:bras@cote | choc | Et d'autres lettres arrivent. De plus en plus menaçantes.
+bureau | avance | policier, homme@cote |  | La police interroge les voisins. Elle cherche pendant des mois. Rien.
+maison | orbite | homme:peur, femme:peur@cote | neon | La famille n'emménagera jamais. Pas une seule nuit.
+maison | travelling | homme:dos | | En 2019, ils revendent enfin la maison. Ils perdent près de 400 000 dollars.
+tele | avance | | vhs | Netflix en a fait une série. Mais dans la vraie vie, il n'y a pas de fin.
+maison | recule | capuche:dos@centre | rouge | L'Observateur n'a jamais été identifié.
+chambre | monstre | femme:dos, capuche@fond | noir | <whispers> Et toi, tu es sûr que personne ne regarde ta maison, ce soir ?

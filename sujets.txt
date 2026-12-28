@@ -1,6 +1,17 @@
 # Vraies affaires à venir. Une par ligne -> langue:Titre exact de l'article Wikipédia
+en:Bell Witch
+en:Borley Rectory
+en:Clara Germana Cele
+en:Loudun possessions
+en:Lemp Mansion
+en:Villisca axe murders
+en:Whaley House (San Diego, California)
+en:LaLaurie Mansion
+en:Hexham Heads
+en:Cock Lane ghost
+en:Gef
+en:Myrtles Plantation
 en:Flannan Isles Lighthouse
-en:Enfield poltergeist
 en:Isdal Woman
 en:Smalls Lighthouse
 en:Mary Celeste
@@ -15,8 +26,6 @@ en:Axeman of New Orleans
 en:Bennington Triangle
 en:Fatal insomnia
 en:Safety coffin
-en:Borley Rectory
-en:Bell Witch
 en:1951 Pont-Saint-Esprit mass poisoning
 en:Spring-heeled Jack
 en:Dancing plague of 1518
@@ -28,4 +37,3 @@ en:Green children of Woolpit
 en:Ourang Medan
 en:Mothman
 en:Raymond Robinson (Green Man)
-en:The Amityville Horror

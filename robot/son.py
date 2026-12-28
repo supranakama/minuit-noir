@@ -102,6 +102,18 @@ class Bruits:
     def pluie(self, d):
         return filt(self.bruit(d), [900, 7500], "band") * env(int(d * SR), .5, .5)
 
+    def sirene(self):
+        t = tps(3.4); f = 620 + 330 * np.sin(2 * np.pi * .42 * t); ph = 2 * np.pi * np.cumsum(f) / SR
+        return filt(np.sin(ph) + .4 * np.sin(2 * ph), 1700, "low") * env(len(t), .6, 1.2)
+
+    def priere(self, d):
+        """Murmure de prière lointain : voix soufflées, sans mots."""
+        t = tps(d); s = np.zeros(len(t))
+        for f0, k in ((98, 5.1), (110, 4.3), (131, 5.7)):
+            syl = np.maximum(0, np.sin(2 * np.pi * k * t / 2 + self.r.uniform(0, 6))) ** 1.5 * (.6 + .4 * np.sin(2 * np.pi * .23 * t + f0)); ph = 2 * np.pi * np.cumsum(f0 * (1 + .02 * np.sin(2 * np.pi * .9 * t))) / SR
+            s += sum(np.sin(ph * h) / h ** .7 for h in range(1, 14)) * syl
+        return filt(filt(s, [260, 1100], "band") + .5 * filt(self.bruit(d), [1500, 3500], "band") * .2, 1800, "low") * env(len(t), .3, .5)
+
     def comptine(self):
         s = np.zeros(int(4.2 * SR))
         for i, n in enumerate([76, 72, 74, 71, 72, 69, 68, 69]):
@@ -176,6 +188,9 @@ def mixer(duree, voix, plans, graine):
         if "cri" in e: poser(B.cri(), d + .05, .3)
         if "eclair" in e: poser(B.tonnerre(), d + .3, .5)
         if "pluie" in e: poser(B.pluie(L + .6), d - .3, .10)
+        if "sirene" in e: poser(B.sirene(), d, .16, pan)
+        if "priere" in e: poser(B.priere(L), d, .13)
+        if "boum" in e: poser(B.boum(), d + .15, .55); poser(B.toc()[:int(.3 * SR)], d + .15, .35, pan)
         if "comptine" in e: poser(B.comptine(), d, .22, pan)
         if "apparait" in e and "choc" not in e: poser(B.boum(), d + L * .42, .6)
         if "noir" in e: poser(B.boum(), d + L * .45, .5)

@@ -4,3 +4,4 @@ scipy>=1.11,<2
 torch>=2.5
 pocket-tts>=2
 tokenizers>=0.21,<1
+faster-whisper>=1.1,<2

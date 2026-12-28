@@ -1,0 +1,20 @@
+titre: L'homme-araignée de Denver
+annee: 1941
+tags: #denver #truecrime
+source: Wikipédia, « Theodore Coneys »
+---
+couloir | avance | policier:torche, policier@cote |  | La police a fouillé cette maison. Le tueur était encore à l'intérieur.
+maison | travelling | vieux | | Denver, États-Unis, 1941. Philip Peters est seul. Sa femme est à l'hôpital.
+cuisine | contre | vieux | neon | Un soir d'octobre, il surprend un inconnu devant son frigo.
+cuisine | zoomchoc | ombre:bras@cote | choc | Il n'en réchappera pas.
+maison | recule | policier:dos, policier@cote | gyro, sirene | Les policiers arrivent. Tout est fermé de l'intérieur. Aucune trace d'effraction.
+chambre | gros | policier:torche |  | Ils trouvent bien une petite trappe, dans un placard. Mais personne ne pourrait passer là-dedans.
+maison | avance | vieille:dos | | Alors la veuve rentre chez elle. Avec une gouvernante.
+chambre | plongee | vieille:couche | grince, pas | Et la nuit, elles entendent des bruits.
+couloir | gros | femme:peur | coeur | La gouvernante dit que la maison est hantée. Elle démissionne.
+maison | contre | | neon | La maison se vide. Pourtant, les voisins voient des lumières s'allumer. Et s'éteindre.
+couloir | suit | policier:torche | grince | Neuf mois après le meurtre, un policier est sur place. Il entend un verrou.
+couloir | travelling | policier:fuit | pas, tremble | Il court à l'étage. Et là, il voit deux jambes disparaître dans la trappe.
+grenier | monstre | ombre:penche@fond | neon, grince | L'homme vivait dans le grenier. Depuis le début. Même avant le meurtre.
+chambre | orbite | vieille:peur | souffle | <whispers> Il était au-dessus d'elle. Chaque nuit.
+bureau | gros | policier |  | Un policier a dit : il faudrait être une araignée pour tenir là-haut. Le surnom est resté.

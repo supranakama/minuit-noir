@@ -5,7 +5,7 @@
     "18:30",
     "21:30"
   ],
-  "tags": "#histoirevraie #horreur #truecrime #animation3d #pourtoi",
+  "tags": "#histoirevraie #horreur #paranormal #animation3d #pourtoi",
   "credit": "",
   "duree_min": 63,
   "largeur_3d": 720,
@@ -19,7 +19,7 @@
       "gemini-3.1-flash-tts-preview"
     ],
     "voix_kyutai": "estelle",
-    "style": "a gripping true-crime storyteller speaking French, very close to the microphone: low, intimate and tense, natural like a friend telling a terrifying secret, brisk pace, lots of variation, building dread, sudden urgency at the shocking moments, never monotone, never like an announcer"
+    "style": "a grave, unsettling horror storyteller speaking French, lips almost touching the microphone: deep, low and restrained, as if afraid of being overheard, slow dread that tightens line after line, sudden cold intensity on the shocking moments, real pauses before revelations, breathy whispers, natural human delivery, never cheerful, never like an announcer"
   },
   "modeles_texte": [
     "gemini-flash-latest",

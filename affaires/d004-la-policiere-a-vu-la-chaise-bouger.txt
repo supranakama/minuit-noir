@@ -1,0 +1,20 @@
+titre: La policière a vu la chaise bouger
+annee: 1977
+tags: #conjuring2 #enfield #poltergeist
+source: Wikipédia, « Enfield poltergeist »
+---
+salon | avance | policier:dos | chaise, grince | Une chaise glisse toute seule sur le sol. Et le témoin, cette fois, c'est la police.
+maison | travelling | femme, fille@cote | | Enfield, au nord de Londres, août 1977. Une mère vit seule avec ses quatre enfants.
+chambre | plongee | fille:couche, garcon:assis@cote | toc | Un soir, deux d'entre eux entendent des coups. Dans les murs.
+salon | gros | femme:telephone | coeur | Elle est terrifiée. Elle appelle la police.
+maison | avance | policier:dos, policier:marche@cote | gyro, sirene | Une patrouille arrive.
+salon | contre | policier:torche | chaise, boum | Dans son rapport, l'agent écrit que la chaise a tremblé, puis glissé. Sans pouvoir l'expliquer.
+journal | avance | | | Les journalistes arrivent. Puis des enquêteurs du paranormal.
+chambre | gros | possedee:penche | grave, neon | Alors, une des filles se met à parler. Avec la voix d'un vieil homme.
+chambre | orbite | possedee:assis, enqueteur@cote | grave | La voix dit qu'elle s'appelle Bill.
+chambre | monstre | fille:peur, vieux@special | noir, souffle | Un homme écoute l'enregistrement. Il reconnaît son père. Mort en 1963, dans cette maison.
+chambre | recule | fille:levite, femme:peur@cote | boum, vole | Une photo montre la fillette en l'air, au-dessus de son lit.
+chambre | zoomchoc | dame:bras@cote | choc | Plus de trente personnes disent avoir vu quelque chose.
+bureau | travelling | enqueteur | | Mais les filles ont avoué avoir truqué certaines scènes. Et pour les sceptiques, elle sautait sur son lit.
+salon | avance | policier | | Reste cette chaise. Et le rapport de la police.
+salon | orbite | vieux:assis | noir, grince | <whispers> Tu crois qui, toi ?

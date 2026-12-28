@@ -1,0 +1,20 @@
+titre: Il dormait dans une ancienne morgue
+annee: 1986
+tags: #hauntinginconnecticut #morgue #warren
+source: Live Science et Atlas Obscura
+---
+cave | avance | garcon:dos | lampe | Ils ont installé la chambre de leur fils au sous-sol. Dans une pièce où l'on préparait les morts.
+maison | travelling | homme, femme@cote | | Southington, États-Unis, 1986. Les Snedeker louent une grande maison blanche.
+clinique | avance | garcon:couche, medecin@cote | | Leur fils aîné a un cancer. La maison est tout près de l'hôpital.
+cave | subjectif | | lampe, grince | En rangeant la cave, ils découvrent du vieux matériel. Un chariot. De quoi soulever des cercueils.
+cave | gros | homme:peur | coeur | Ils comprennent. Ici, on préparait les morts.
+journal | avance | | | La maison était une entreprise de pompes funèbres.
+cave | plongee | garcon:couche | souffle, neon | Et leur fils dort en bas.
+cave | monstre | garcon:peur, dame@fond | neon, pas | Il dit qu'il voit des gens, la nuit. Des silhouettes, autour de son lit.
+cave | zoomchoc | sourire:penche@cote | choc | Et elles, elles le regardent.
+cuisine | recule | femme:peur | vole, boum | Peu à peu, toute la famille raconte des choses étranges.
+salon | avance | enqueteur, enqueteur@cote | | Les Warren s'installent chez eux. Pour eux, la maison est habitée par des démons.
+eglise | travelling | pretre:croix | priere | D'après les Warren, seul un exorcisme a tout arrêté.
+bureau | gros | enqueteur:assis | | Mais l'écrivain engagé pour raconter l'affaire a tout dénoncé. Les témoins se contredisaient. On lui aurait dit : invente, et fais peur.
+maison | contre | homme:dos | neon | Une chose est vraie. C'était bien une maison funéraire. Et selon le propriétaire, ils le savaient.
+cave | orbite | garcon:couche, dame@fond | noir | <whispers> Tu aurais accepté de dormir en bas, toi ?

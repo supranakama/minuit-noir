@@ -1,0 +1,20 @@
+titre: C'est le diable qui l'a fait
+annee: 1981
+tags: #conjuring3 #proces #possession
+source: Wikipédia, « Trial of Arne Cheyenne Johnson »
+---
+bureau | avance | juge, homme:dos@cote | | Il a tué un homme. Et au tribunal, son avocat a dit : c'est le démon qui l'a fait.
+maison | travelling | garcon, femme@cote | | Brookfield, États-Unis, 1980. David a 11 ans.
+chambre | contre | garcon:peur | neon | Il dit qu'un vieil homme lui apparaît. Et que ce vieil homme le menace.
+chambre | monstre | garcon:peur, vieux@special | noir, souffle | Au début, il est seul à le voir.
+chambre | gros | possede:convulse | tremble, coeur | Puis sa famille affirme que des mains invisibles l'étranglent.
+salon | avance | enqueteur, femme:peur@cote | | Les Warren arrivent. Des prêtres aussi.
+chambre | recule | possede:convulse, pretre:croix@cote, homme@special | priere, boum | Pendant une séance, un jeune homme est là. Arne. Le petit ami de la sœur.
+chambre | gros | homme | rouge | Il crie au démon : laisse-le. Prends-moi, moi.
+chambre | zoomchoc | demon:bras@cote | choc, grave | Selon les Warren, le démon a accepté.
+route | avance | policier, policier@cote | gyro, sirene | Le 16 février 1981, après une dispute, Arne poignarde son propriétaire.
+bureau | travelling | homme:assis, policier@cote | | C'est la première fois, aux États-Unis, qu'on plaide la possession dans un procès comme celui-là.
+bureau | gros | juge | | Le juge refuse. Pour lui, ce n'est pas une preuve.
+bureau | orbite | homme:assis, juge@cote | | Arne est condamné. Il fera environ cinq ans de prison.
+journal | avance | | | Et des années plus tard, un frère de David a dit que toute l'histoire était fausse.
+chambre | monstre | possede:penche@special | noir | <whispers> Si tu étais le juge... tu aurais dit quoi ?

@@ -1,0 +1,20 @@
+titre: Quinze ans avec un démon
+annee: 1986
+tags: #conjuring4 #smurl #warren
+source: Wikipédia, « Smurl haunting »
+---
+chambre | avance | femme:couche | boum, neon | Ils disent avoir vécu avec un démon pendant quinze ans. C'est l'affaire du dernier Conjuring.
+maison | travelling | homme, femme@cote | | West Pittston, États-Unis. Les Smurl emménagent en 1973.
+cuisine | contre | femme | souffle | Ça commence par des odeurs. Des odeurs horribles, sorties de nulle part.
+couloir | subjectif | | toc, neon | Puis des coups, dans les murs.
+chambre | plongee | homme:couche | tremble, boum | La nuit, le matelas se met à trembler.
+couloir | recule | fille:peur | pas, cri | Un jour, ils racontent qu'une de leurs filles est poussée dans l'escalier.
+salon | gros | homme:peur | boum | Et que leur chien est projeté contre un mur.
+maison | avance | enqueteur:dos, femme:dos@cote | | En 1986, les Warren viennent enquêter.
+bain | avance | enqueteur:dos | neon, coeur | Ed Warren raconte qu'un message est apparu sur un miroir.
+bain | zoomchoc | demon:penche@cote | choc, verre | Dehors !
+salon | contre | pretre:croix, femme:prie@cote | priere | La mère parle de trois exorcismes. Aucun n'a marché.
+chambre | avance | pretre:assis | | L'Église envoie un prêtre. Il dort deux nuits dans la maison. Il ne se passe rien.
+journal | avance | | | Pour les sceptiques, c'était un canular. Et la femme qui a habité là ensuite n'a jamais rien vu.
+couloir | travelling | femme:peur | toc, neon | Mais un an plus tard, la mère disait qu'elle entendait encore frapper.
+couloir | monstre | ombre@fond | toc, noir | <whispers> Trois coups. Dans le mur. Comme chez toi, parfois.

@@ -1,0 +1,20 @@
+titre: Le visage dans le sol
+annee: 1971
+tags: #belmez #espagne #mystere
+source: Wikipédia, « Bélmez Faces »
+---
+cuisine | plongee | vieille@cote | visage | Dans le sol de sa cuisine, un visage est apparu. Et il la regardait.
+maison | travelling | vieille | | Bélmez, un petit village d'Espagne. Le 23 août 1971.
+cuisine | contre | vieille:peur | visage, coeur | María voit une tache sur le ciment. Puis deux yeux. Puis une bouche.
+cuisine | gros | vieille:peur | souffle | Elle frotte. Elle frotte encore. Le visage reste.
+cuisine | avance | homme:dos, homme@cote | boum, tremble | Alors son mari et son fils prennent une pioche. Ils cassent tout.
+cuisine | recule | homme | | Ils coulent un sol neuf. Bien lisse. C'est terminé.
+cuisine | zoomchoc | dame:penche@cote | choc | Et un nouveau visage apparaît.
+cuisine | plongee | | visage, neon | Puis un autre. Et encore un autre. Des hommes. Des femmes. Des expressions différentes.
+maison | avance | homme:dos, femme:dos@cote, vieux:dos@fond | | Le maire interdit de les détruire. Des centaines de personnes viennent les voir.
+clinique | travelling | medecin | | Des morceaux du sol partent au laboratoire.
+bureau | avance | enqueteur | | Certains experts ne trouvent aucune peinture. D'autres sont sûrs que c'est un trucage.
+journal | avance | | | Plus tard, des enquêteurs accuseront même son propre fils de les avoir peints.
+cuisine | orbite | vieille:assis | visage | La famille a toujours dit que les visages revenaient. Pendant trente ans.
+cuisine | gros | vieille | souffle, neon | María a vécu dans cette maison jusqu'à sa mort. Avec eux, sous ses pieds.
+cuisine | plongee | | visage, noir | <whispers> Et si un visage apparaissait chez toi, ce soir... tu casserais le sol ?

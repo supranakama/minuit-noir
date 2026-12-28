@@ -1,0 +1,20 @@
+titre: Vingt-huit jours à Amityville
+annee: 1975
+tags: #amityville #maisonhantee #truecrime
+source: Wikipédia, « The Amityville Horror »
+---
+maison | avance | homme:dos | rouge | Dans cette maison, un homme a tué toute sa famille. Un an plus tard, d'autres gens s'y installent.
+chambre | plongee | homme:couche, femme:couche@cote | noir, boum | Amityville, États-Unis, 13 novembre 1974. Six personnes sont abattues.
+maison | travelling | policier, policier@cote | gyro, sirene | Le tueur, c'est le fils aîné. Il a 23 ans.
+maison | contre | homme, femme@cote | | Décembre 1975. Les Lutz achètent la maison. Ils savent ce qui s'est passé.
+salon | avance | pretre:croix | priere | Alors ils font venir un prêtre, pour la bénir.
+salon | gros | pretre | coeur, neon | Il est seul dans la pièce. Et une voix d'homme lui dit :
+salon | zoomchoc | demon:penche@cote | choc, grave | Va-t'en !
+couloir | travelling | pretre:fuit | tremble, pas | Le prêtre raconte même avoir été giflé. Par personne.
+chambre | orbite | femme:couche | souffle, grince | La famille reste. Et chaque nuit, disent-ils, c'est pire.
+photo | avance | | apparait, glitch | Plus tard, on montrera une photo prise dans l'escalier. Un petit garçon, aux yeux blancs.
+couloir | monstre | femme:peur, blafard@fond | neon | <whispers> Regarde-le bien. C'est lui qui t'observe.
+maison | recule | homme:fuit, femme:fuit@cote | pas, tremble | Au bout de 28 jours, ils s'enfuient.
+bureau | avance | juge | | Puis un avocat a tout remis en cause. Selon lui, l'histoire a été inventée autour de plusieurs bouteilles de vin.
+journal | avance | | | Les Lutz, eux, ont toujours maintenu l'essentiel de leur récit.
+maison | orbite | demon@special | rouge, noir | Les fantômes, on peut en douter. Les six morts, eux, sont bien réels.

@@ -1,0 +1,20 @@
+titre: La poupée dans la boîte en verre
+annee: 1970
+tags: #annabelle #warren #poupee
+source: Wikipédia, « Annabelle (doll) »
+---
+vitrine | avance | poupee:assis | | Cette poupée est enfermée depuis des dizaines d'années. Et ce n'est pas pour la protéger.
+clinique | travelling | infirmiere | | Années 70, dans le Connecticut. Une étudiante infirmière a une poupée, chez elle.
+salon | avance | infirmiere:dos, poupee:assis@special | grince | Et elle raconte une chose impossible. La poupée bouge. Toute seule.
+salon | contre | poupee:assis | neon | Quand elle est là.
+couloir | avance | poupee@cote | neon, pas | Et quand elle a le dos tourné.
+salon | orbite | vieille:assis, femme@cote | | Avec sa colocataire, elle appelle une médium.
+photo | avance | | glitch | La médium leur dit qu'une petite fille est morte. Elle avait sept ans. Elle s'appelait Annabelle.
+salon | gros | infirmiere | | Elles ont de la peine pour elle. Alors elles gardent la poupée.
+salon | recule | homme:peur, poupee@fond | tremble, coeur | C'est l'erreur. Des gens disent avoir été griffés. Jusqu'au sang.
+salon | zoomchoc | poupee:penche@cote | choc | Sans que personne ne les touche.
+maison | avance | enqueteur:dos, femme:dos@cote | | Les Warren récupèrent la poupée. Pour eux, ce n'est pas une enfant. C'est un démon, qui se fait passer pour elle.
+eglise | travelling | pretre:croix | priere | La poupée finit dans leur musée, dans une boîte fermée.
+vitrine | orbite | poupee:assis | neon | La vraie ne ressemble pas à celle du film. C'est une simple poupée de chiffon.
+bureau | gros | enqueteur | | Et il n'existe aucune preuve. On n'a que la parole des Warren.
+vitrine | gros | poupee:assis | noir, souffle | <whispers> Mais est-ce que tu la prendrais chez toi, une seule nuit ?

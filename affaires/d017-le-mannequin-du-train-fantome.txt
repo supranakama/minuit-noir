@@ -1,0 +1,20 @@
+titre: Le mannequin du train fantôme
+annee: 1976
+tags: #momie #feteforaine
+source: Wikipédia, « Elmer McCurdy »
+---
+couloir | subjectif | sourire@fond | rouge | Dans ce train fantôme, il y avait un pendu en cire. Il n'était pas en cire.
+tele | avance | | vhs | Californie, décembre 1976. Une équipe de télé tourne une série dans une fête foraine.
+couloir | travelling | homme | neon | Dans le décor, un vieux mannequin pend au bout d'une corde. Il gêne la caméra.
+couloir | avance | homme:dos | | Un technicien l'attrape par le bras, pour le déplacer.
+couloir | zoomchoc | blafard:penche@cote | choc | Le bras se casse. Et à l'intérieur, il y a un os.
+couloir | gros | homme:peur | coeur | Un os humain.
+clinique | avance | medecin:dos, blafard:couche |  | Le corps part chez le médecin légiste. C'est une momie.
+clinique | gros | medecin |  | Dans sa bouche, on trouve une pièce de 1924. Et des tickets, pour un musée du crime.
+photo | avance | | | On remonte la piste. Il s'appelait Elmer McCurdy. C'était un bandit. Abattu en 1911.
+cave | recule | homme, vieux@cote | | Personne n'avait réclamé son corps. Alors on l'a embaumé. Et on l'a exposé.
+couloir | orbite | sourire@centre | comptine | De foire en foire. De musée en musée. Pendant des dizaines d'années.
+couloir | contre | garcon, fille@cote | | Et un jour, tout le monde a oublié que c'était un vrai mort.
+couloir | travelling | fille | comptine | <whispers> Des gens sont passés juste à côté de lui, en riant.
+cimetiere | avance | homme:dos, vieux:dos@cote | | On l'a enterré en 1977. Sous soixante centimètres de béton. Pour que plus personne ne le vole.
+couloir | monstre | sourire:penche@fond | noir | La prochaine fois que tu montes dans un train fantôme... regarde bien les décors.

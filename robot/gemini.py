@@ -18,6 +18,9 @@ RÈGLES DE VÉRITÉ
 - Pas de gore, pas de description de suicide, aucun détail sexuel, aucune accusation contre une personne non condamnée. Ne nomme pas les victimes récentes.
 - Si l'article ne permet pas une bonne histoire effrayante, réponds seulement : NON
 
+RÈGLE D'IMAGE
+- Chaque ligne doit MONTRER exactement ce que dit la phrase : policiers à l'écran si on parle de la police, prêtre pour un prêtre, cuisine si ça se passe dans la cuisine, objet cité = décor objet. Effets utiles : gyro (voiture de police), vole (objets volants), chaise (chaise qui glisse), mouches, eau (flaque), visage (visage au sol, cuisine), terre (tas de terre au sol, cuisine), lit (le lit se soulève, chambre), siege (chaise au milieu, avec un personnage assis), leve (cette chaise s'élève avec le personnage assis dessus). Poses utiles : levite, mur (marche au mur), croix, torche, prie, convulse, telephone.
+
 RÈGLES D'ÉCRITURE
 - 1re phrase : le fait le plus glaçant, sans introduction. Lieu et date dans la 2e. Phrases très courtes, au présent. Une révélation toutes les deux lignes.
 - 170 à 215 mots. Dernière ligne : une question ou une image qui reste en tête. Tu peux commencer 1 ou 2 lignes par <whispers>.
@@ -31,7 +34,7 @@ puis 15 ou 16 lignes : decor | camera | acteurs | effets | phrase
 
 decor : {decors}
 camera : {cameras}
-acteurs (0 à 3, séparés par des virgules) : personnage:pose@place. Humains : homme femme garcon fille vieux vieille. Figures inquiétantes : ombre dame sourire blafard poupee capuche
+acteurs (0 à 3, séparés par des virgules) : personnage:pose@place. Humains : homme femme garcon fille vieux vieille policier pretre medecin infirmiere enqueteur juge. Figures inquiétantes : ombre (géante noire) dame (morte aux cheveux mouillés) sourire blafard (enfant mort) poupee capuche (moine) demon possede (garçon) possedee (femme)
 poses : {poses}. places : {places}
 effets (0 à 3) : {effets}
 Une seule ligne utilise zoomchoc avec l'effet choc et une figure @cote, au moment le plus fort.
@@ -46,7 +49,7 @@ ARTICLE ({titre}) :
 
 def nom_fichier(n, titre):
     s = re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", titre).encode("ascii", "ignore").decode().lower()).strip("-")
-    return f"{n:03d}-{s[:50] or 'histoire'}.txt"
+    return f"d{n:03d}-{s[:50] or 'histoire'}.txt"
 
 
 def wikipedia(langue, titre):
@@ -81,7 +84,7 @@ def ecrire(dossier, combien, modeles):
                 txt = re.sub(r"```\w*", "", demander(modeles[essai % len(modeles)], base + plus)).strip()
                 if txt.upper().startswith("NON"): print("Sujet écarté :", titre, flush=True); break
                 txt = re.sub(r"^source:.*\n", "", txt, flags=re.M).replace("---", f"source: Wikipédia, « {titre} »\n---", 1); h = H.lire_texte(txt, "gemini")
-                n = max([int(m[0]) for f in H.toutes(dossier) if (m := re.match(r"\d+", f.name))] + [0]) + 1
+                n = max([int(m[1]) for f in H.toutes(dossier) if (m := re.match(r"d(\d+)", f.name))] + [0]) + 1
                 f = dossier / nom_fichier(n, h["titre"]); f.write_text(txt + "\n", encoding="utf-8"); faites.append(f); print("Nouvelle histoire vraie :", h["titre"], flush=True); break
             except H.Erreur as e: plus = f"\nTa réponse précédente était invalide ({e}). Respecte exactement le format."
             except Exception as e: print("Gemini indisponible :", str(e)[:150], flush=True)

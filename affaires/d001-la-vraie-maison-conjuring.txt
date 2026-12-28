@@ -1,0 +1,24 @@
+titre: La vraie maison Conjuring
+annee: 1971
+tags: #conjuring #warren #maisonhantee
+source: All That's Interesting, « The Perron Family Haunting »
+---
+salon | recule | possedee:assis, fille:peur@cote | leve, boum | Cachée, une fille regarde sa mère. Et la chaise de sa mère quitte le sol.
+maison | travelling | fille:dos | | C'est ce qu'elle a raconté. Et sa famille a inspiré le film Conjuring.
+maison | avance | homme:dos, femme:dos@cote | | Janvier 1971. Les Perron s'installent ici, avec leurs cinq filles.
+cuisine | plongee | femme:peur | terre, grince | Ça commence par de la terre. Des petits tas, au milieu du sol. Il vient d'être lavé.
+chambre | gros | fille:peur | souffle | Puis vient l'odeur. Une odeur de chair pourrie.
+chambre | recule | fille:couche | lit, boum | Et les lits, qui se soulèvent du sol.
+cave | avance | | lampe, grave | Mais le pire, c'est la cave. La famille évite d'y descendre.
+cave | suit | homme:torche | pas, coeur | Sauf que le chauffage tombe en panne. Sans raison. Alors le père doit y aller.
+cave | gros | homme:peur | coeur, neon | Et en bas, il sent quelque chose. Dans son dos.
+cave | monstre | homme:peur, dame:bras@cote | souffle, neon | <whispers> C'est froid. Ça pue la mort. Et c'est juste derrière lui.
+salon | avance | enqueteur, femme@cote | | Un couple d'enquêteurs arrive. Ed et Lorraine Warren.
+bougie | avance | | souffle | Ils organisent une séance. Pour parler à ce qui vit ici.
+salon | recule | femme:assis, fille:peur@cote | siege | La mère s'assoit. Sa fille, elle, regarde en secret.
+salon | gros | possedee:assis | siege, tremble, neon | Soudain, sa mère parle. Mais ce n'est plus sa voix. Et cette langue, personne ne la connaît.
+salon | contre | possedee:assis | leve, vole, boum | Et la chaise monte.
+salon | zoomchoc | possedee:bras@cote | choc, cri | Et sa mère est projetée à travers la pièce !
+salon | recule | homme, enqueteur:dos@fond | | Le père met les Warren dehors. Il a trop peur pour sa femme.
+maison | avance | fille:dos | | Rien n'a jamais été prouvé. Mais faute d'argent, la famille est restée. Jusqu'en 1980.
+maison | orbite | dame@special | noir | <whispers> Presque dix ans, à dormir là. Et toi, tu aurais tenu combien de nuits ?

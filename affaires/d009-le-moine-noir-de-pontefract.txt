@@ -1,0 +1,20 @@
+titre: Le moine noir de Pontefract
+annee: 1966
+tags: #poltergeist #angleterre #moinenoir
+source: HuffPost UK et The Lineup, « Black Monk House »
+---
+chambre | avance | homme:couche, capuche:penche@cote | neon | Un couple ouvre les yeux dans la nuit. Une silhouette noire est penchée au-dessus de leur lit.
+maison | travelling | femme, homme@cote | | Pontefract, Angleterre, août 1966. La famille Pritchard s'installe avec ses deux enfants.
+cuisine | plongee | femme | eau | D'abord, des flaques d'eau apparaissent dans la cuisine. On vérifie tout. Il n'y a aucune fuite.
+salon | contre | homme:peur | vole, boum | Puis les objets volent. Les meubles se déplacent.
+salon | gros | femme | | Au début, ils en rient. Ils lui donnent même un surnom. Fred.
+couloir | monstre | fille:peur, capuche@fond | neon, pas | Mais Fred s'intéresse de plus en plus à leur fille. Diane. Elle a 12 ans.
+chambre | recule | fille:levite | boum, tremble | Une nuit, elle est jetée hors de son lit.
+cave | subjectif | | coeur, neon | Et un soir, dans l'escalier...
+cave | zoomchoc | capuche:bras@cote | choc, cri | Quelque chose l'attrape par la gorge. Et la traîne en haut des marches.
+couloir | gros | fille:peur | tremble | Sa famille dit avoir vu les marques, sur son cou.
+salon | avance | pretre:croix, femme:peur@cote | priere | On essaie des exorcismes. Les parents disent que ça n'a fait qu'empirer.
+eglise | monstre | capuche@fond | souffle | Des témoins parlent alors d'une robe noire. D'une capuche. Comme un moine.
+journal | avance | | | La légende d'un moine pendu ici, elle, n'a jamais été prouvée.
+maison | contre | capuche@special | neon | Puis, au bout de quelques années, tout s'est arrêté.
+couloir | orbite | capuche:dos@fond | noir | <whispers> La maison est toujours là. Et des gens y passent la nuit. Tu irais ?

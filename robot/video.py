@@ -9,12 +9,13 @@ import numpy as np
 
 from . import histoire as H
 from .son import SR, mixer
+from .synchro import caler
 from .voix import nue
 
 RACINE = Path(__file__).resolve().parent.parent
 FPS = 24
 LARG, HAUT = 1080, 1920
-MONSTRES = set(H.PERSOS[6:])
+MONSTRES = H.MONSTRES
 
 
 def compiler():
@@ -57,7 +58,7 @@ def decouper(plans, rng):
     """Montage dynamique : un plan de plus de 4,4 s est coupé en deux angles."""
     out = []
     for p in plans:
-        fixe = {"choc", "porte", "apparait", "noir", "eclair"} & set(p["effets"])
+        fixe = ({"choc", "porte", "apparait", "noir", "eclair", "chaise", "visage", "lit", "leve"} & set(p["effets"])) or any(a[1] in ("levite", "mur") for a in p["acteurs"])
         if p["duree"] > 4.4 and not fixe:
             humain = [a for a in p["acteurs"] if a[0] not in MONSTRES]
             choix = ["contre", "plongee", "travelling", "orbite", "recule"] + (["gros"] * 4 if humain and p["acteurs"][0][0] not in MONSTRES and p["acteurs"][0][1] not in ("dos", "marche") else [])
@@ -85,7 +86,7 @@ def ecrire_plans(plans, total, graine, chemin):
         if i == len(plans) - 1:
             fx |= 4096
         act = " ".join(f"{H.PERSOS.index(a)} {H.POSES.index(b)} {H.PLACES.index(c)}" for a, b, c in p["acteurs"])
-        lignes.append(f"{n} {11 if objet else H.DECORS.index(p['decor'])} {H.CAMERAS.index(p['cam'])} {H.OBJETS.index(p['decor']) if objet else 0} "
+        lignes.append(f"{n} {11 if objet else H.NUM.get(p['decor'], H.DECORS.index(p['decor']))} {H.CAMERAS.index(p['cam'])} {H.OBJETS.index(p['decor']) if objet else int(p['decor'] == 'clinique')} "
                       f"{(graine + i * 7) % 100000} {fx} {len(p['acteurs'])} {act}")
     Path(chemin).write_text("\n".join(lignes) + "\n")
     return fait
@@ -101,7 +102,7 @@ def propre(s):
     return nue(s).replace("{", "(").replace("}", ")").replace("\\", "")
 
 
-def sous_titres(h, plans, total, chemin):
+def sous_titres(h, plans, calage, total, chemin):
     L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {LARG}", f"PlayResY: {HAUT}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
          "Style: Mot,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00080808,&H96000000,0,0,0,0,100,100,1,0,1,8,4,5,90,90,0,1",
@@ -110,26 +111,25 @@ def sous_titres(h, plans, total, chemin):
          "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
          f"Dialogue: 1,{hms(0)},{hms(2.6)},Titre,,0,0,0,,{{\\pos(540,400)\\fad(0,250)\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{propre(h['titre']).upper()}",
          f"Dialogue: 2,{hms(0)},{hms(2.6)},Vrai,,0,0,0,,{{\\pos(540,285)\\fad(0,250)}}HISTOIRE VRAIE{' • ' + propre(h['annee']) if h.get('annee') else ''}"]
-    for p in plans:
-        t0, d = p["voix"]
-        # une ponctuation isolée (« ! », « ? », « : ») reste collée au mot précédent
-        mots = re.sub(r"\s+([!?:;»])", "\u00a0\\1", re.sub(r"«\s+", "«\u00a0", propre(p["phrase"]))).split(" ")
-        poids = [len(m) + 2 + (4 if m[-1:] in ".!?…" else 2.5 if m[-1:] in ",;:" else 0) for m in mots]
-        fins = t0 + np.cumsum(poids) / sum(poids) * d; debs = np.concatenate([[t0], fins[:-1]])
+    AV = .05  # le mot s'allume juste avant d'être prononcé, comme l'œil l'attend
+    for n, (p, cal) in enumerate(zip(plans, calage)):
+        mots = [propre(m) for m, _, _ in cal]; debs = [max(a - AV, 0) for _, a, _ in cal]; fins = [f for _, _, f in cal]
+        suite = calage[n + 1][0][1] - AV if n + 1 < len(calage) else total
         groupes, g = [], []
         for i, m in enumerate(mots):
-            if g and (len(g) >= 3 or sum(len(mots[j]) + 1 for j in g) + len(m) > 17):
+            if g and (len(g) >= 3 or sum(len(mots[j]) + 1 for j in g) + len(m) > 17 or debs[i] - fins[i - 1] > .30):
                 groupes.append(g); g = []
             g.append(i)
             if m[-1:] in ".!?…,;:": groupes.append(g); g = []
         if g: groupes.append(g)
-        choc = "choc" in p["effets"]; coul = "&H2020FF&" if choc or "grave" in p["effets"] else "&H28D7FF&"
+        choc = "choc" in p["effets"]; coul = "&H2020E0&" if choc or "grave" in p["effets"] else "&H28D7FF&"
         for k, g in enumerate(groupes):
-            fin_g = debs[groupes[k + 1][0]] if k + 1 < len(groupes) else min(fins[g[-1]] + .2, total)
+            apres = debs[groupes[k + 1][0]] if k + 1 < len(groupes) else suite
+            fin_g = apres if apres - fins[g[-1]] < .35 else fins[g[-1]] + .22
             for q, i in enumerate(g):
                 fin = debs[g[q + 1]] if q + 1 < len(g) else fin_g
                 if hms(debs[i]) == hms(fin): continue
-                pop = "\\fscx82\\fscy82\\t(0,90,\\fscx100\\fscy100)" if q == 0 else ""
+                pop = "\\fscx84\\fscy84\\t(0,80,\\fscx100\\fscy100)" if q == 0 else ""
                 txt = " ".join((f"{{\\c{coul}}}{mots[j].upper()}{{\\c&HFFFFFF&}}" if j == i else mots[j].upper()) for j in g)
                 L.append(f"Dialogue: 0,{hms(debs[i])},{hms(fin)},Mot,,0,0,0,,{{\\pos(540,1290){pop}}}{txt}")
     Path(chemin).write_text("\n".join(L) + "\n", encoding="utf-8")
@@ -144,7 +144,7 @@ def fabriquer(h, voix, sortie, cfg):
     son = mixer(total, pistes, plans, graine)
     with wave.open(str(tmp / "son.wav"), "wb") as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(son.T, -1, 1) * 32000).astype("<i2").tobytes())
-    sous_titres(h, phrases, total, tmp / "titres.ass")
+    sous_titres(h, phrases, caler(pistes, [p["phrase"] for p in phrases], total), total, tmp / "titres.ass")
     lw = int(cfg.get("largeur_3d", 720)) // 8 * 8; lh = lw * 16 // 9
     # un seul encodage : images 3D + agrandissement + sous-titres + son
     filtre = f"scale={LARG}:{HAUT}:flags=lanczos,unsharp=5:5:0.6,ass=titres.ass:fontsdir={RACINE / 'polices'},format=yuv420p"

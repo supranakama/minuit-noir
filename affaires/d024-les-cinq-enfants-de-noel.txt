@@ -1,0 +1,20 @@
+titre: Les cinq enfants de Noël
+annee: 1945
+tags: #disparition #enigme
+source: Wikipédia, « Sodder children disappearance »
+---
+maison | avance | femme:dos, homme:dos@cote | rouge | Leur maison a brûlé la nuit de Noël. Cinq enfants ont disparu. On n'a jamais retrouvé leurs corps.
+maison | travelling | homme, femme@cote | | États-Unis, 1945. Les Sodder ont dix enfants. Neuf dorment à la maison ce soir-là.
+telephone | avance | | sonnerie | Minuit et demi. Le téléphone sonne. Une inconnue. Un faux numéro. Derrière elle, des rires, et des verres qui tintent.
+chambre | plongee | femme:couche | toc | Une heure du matin. Quelque chose cogne sur le toit. Et roule.
+couloir | recule | femme:peur | rouge, coeur | Et puis, la fumée.
+maison | gros | homme:peur | rouge, tremble | Les parents sortent avec quatre enfants. Les cinq autres sont encore à l'étage.
+maison | contre | homme:dos | rouge | Le père court chercher son échelle. Elle n'est plus là.
+route | travelling | homme:fuit | pas, tremble | Il court à ses camions. Ils ont roulé la veille. Aucun ne démarre.
+maison | zoomchoc | ombre@cote | choc, rouge | La maison s'effondre. Il ne reste que des cendres.
+cave | subjectif | | lampe | Au matin, les pompiers fouillent les cendres. Ils ne trouvent aucun os.
+bureau | gros | policier |  | L'enquête dit : accident électrique. Les enfants sont déclarés morts.
+photo | avance | | glitch | Mais 22 ans plus tard, une enveloppe arrive. Sans nom. Dedans, la photo d'un homme.
+photo | recule | | coeur | Il a une trentaine d'années. Et la mère reconnaît son fils.
+route | avance | vieille | | Elle a laissé un grand panneau au bord de la route, avec leurs visages, jusqu'à sa mort. En 1989.
+maison | orbite | blafard@centre, fille@cote | noir | <whispers> On ne sait toujours pas ce qui est arrivé aux cinq enfants. Et toi, tu y crois, à l'accident ?

@@ -1,0 +1,20 @@
+titre: Le pirate au masque
+annee: 1987
+tags: #lostmedia #television
+source: Wikipédia, « Max Headroom signal hijacking »
+---
+tele | avance | | vhs | Imagine. Tu regardes la télé, le soir. L'écran devient noir.
+tele | recule | | glitch, vhs | Et un homme masqué apparaît. Il te regarde.
+couloir | avance | homme:dos | neon | Ce n'est pas une émission. C'est arrivé à Chicago, le 22 novembre 1987.
+tele | contre | sourire@fond | vhs, glitch | Il porte un masque au sourire figé. Il se balance. On n'entend qu'un bourdonnement.
+hopital | gros | homme:peur | coeur | À la chaîne, quelqu'un d'autre contrôle l'image. Et personne ne sait qui.
+tele | avance | | glitch | Trente secondes plus tard, les techniciens reprennent la main.
+maison | recule | homme | | Tout le monde croit que c'est fini.
+tele | orbite | | vhs | Mais deux heures après, une autre chaîne diffuse Doctor Who.
+tele | zoomchoc | sourire:penche@cote | choc, vhs, glitch | Il est revenu.
+tele | monstre | sourire@fond | vhs, glitch | Et cette fois, il a une voix. Déformée. Il rit, il gémit, il dit des phrases sans aucun sens.
+couloir | travelling | homme:fuit | tremble, pas | Et là, personne ne peut le couper. Il n'y a aucun technicien à l'émetteur.
+tele | contre | | glitch | Ça dure une minute et demie. Et l'image redevient normale. Comme si de rien n'était.
+hotel | gros | vieux | | Selon les experts, il fallait un émetteur puissant, et de vraies compétences.
+bureau | avance | enqueteur |  | Les autorités ont ouvert une enquête criminelle. Elles n'ont jamais trouvé qui c'était.
+tele | recule | sourire:bras@fond | vhs, noir | <whispers> Il est peut-être encore en vie. Et il a peut-être vu cette vidéo.

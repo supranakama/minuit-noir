@@ -1,0 +1,20 @@
+titre: Le col des neuf morts
+annee: 1959
+tags: #dyatlov #mystere
+source: Wikipédia, « Dyatlov Pass incident »
+---
+foret | avance | homme:dos, femme:dos@cote | | Neuf randonneurs découpent leur tente au couteau. De l'intérieur. Et ils s'enfuient, sans chaussures.
+foret | travelling | homme | | Oural, février 1959. Ils sont jeunes, et ce sont des skieurs expérimentés.
+foret | suit | policier:torche | pas | Quand les secours arrivent, la tente est vide. Les vêtements chauds sont restés dedans.
+foret | gros | homme:peur | coeur | Dehors, il faisait moins vingt-cinq. Peut-être moins.
+foret | suit | homme:marche | pas, souffle | Des traces descendent vers la forêt. Certaines sont faites en chaussettes.
+foret | plongee | homme:couche | lampe | Sous un grand arbre, on trouve les deux premiers. En sous-vêtements.
+foret | contre | homme:peur | tremble | Trois autres sont dans la pente. On pense qu'ils essayaient de remonter vers la tente.
+foret | recule | homme:dos | lampe | Les quatre derniers, on ne les retrouve qu'en mai. Sous quatre mètres de neige.
+foret | zoomchoc | ombre:bras@cote | choc, eclair | Et là, les enquêteurs ne comprennent plus rien.
+clinique | gros | medecin |  | L'un a le crâne fracturé. Deux autres ont la poitrine écrasée.
+photo | avance | | glitch | En 1959, l'enquête se ferme sur une phrase étrange. Une force naturelle irrésistible.
+bureau | travelling | juge |  | Soixante ans plus tard, la justice russe conclut à une avalanche.
+foret | orbite | homme:peur, femme:peur@cote | neon | Des chercheurs suisses ont montré que c'était possible, au moins pour une partie des blessures.
+foret | monstre | homme:dos, ombre@fond | souffle | <whispers> Mais imagine leur dernière minute, dans cette tente.
+foret | avance | | noir | Qu'est-ce qu'ils ont entendu, pour préférer la nuit et le froid ? Dis-moi ce que tu en penses.

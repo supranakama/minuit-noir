@@ -1,0 +1,20 @@
+titre: L'enfant qui marchait au mur
+annee: 2011
+tags: #demonhouse #possession #exorcisme
+source: Wikipédia, « Ammons haunting case »
+---
+clinique | avance | garcon:mur, infirmiere:peur@cote | neon, coeur | Dans un hôpital, un enfant monte sur un mur. En marchant à reculons.
+maison | travelling | femme, garcon@cote | | Gary, États-Unis, novembre 2011. Une mère s'installe ici, avec ses trois enfants et leur grand-mère.
+maison | contre | | mouches | En plein mois de décembre, des mouches noires envahissent l'entrée. Ils les tuent. Elles reviennent.
+cave | subjectif | | pas, grince, lampe | La nuit, quelqu'un marche dans la cave.
+cave | gros | vieille:peur | coeur | La grand-mère descend. Elle dit avoir trouvé une empreinte de botte.
+chambre | recule | fille:levite, femme:prie@special | boum, priere | Un soir, ils racontent que la fille de 12 ans flotte au-dessus de son lit. Inconsciente.
+clinique | avance | medecin, possede:convulse | tremble, cri | Au printemps, chez le médecin, le plus jeune hurle et se débat. On appelle la police.
+hopital | travelling | policier, policier@cote | gyro, sirene | Les enfants partent à l'hôpital.
+clinique | orbite | garcon:mur, infirmiere:peur@cote | neon | Là, une employée des services sociaux dit l'avoir vu. Il remonte le mur, à reculons.
+clinique | zoomchoc | possede:penche@cote | choc | Sa grand-mère lui tenait la main.
+cave | avance | policier:torche, policier:dos@cote | souffle | Un capitaine de police visite la maison. Lui aussi finit par y croire.
+eglise | gros | pretre:croix | priere | Un prêtre fait trois exorcismes. Dont un, en latin.
+bureau | travelling | medecin | | Les psychologues, eux, pensent que les enfants jouaient un rôle.
+maison | avance | | noir, boum | La famille est partie. Et en 2016, la maison a été rasée.
+cave | monstre | demon@fond | noir, souffle | <whispers> Tu y serais descendu, toi ?

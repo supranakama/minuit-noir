@@ -24,7 +24,7 @@ Lance le mode **voix** pour recevoir des extraits, puis écris ton choix dans `c
 
 ## Les histoires
 
-12 histoires vraies dans `affaires/`, chacune avec sa source, soit 4 jours. Avec la clé Gemini, le robot en écrit ensuite de nouvelles à partir des articles Wikipédia listés dans `sujets.txt`. Relis-les de temps en temps : une IA peut se tromper. Tu peux aussi ajouter des sujets ou des fichiers toi-même. L'ancien dossier `histoires/` ne sert plus.
+24 histoires tirées de vrais dossiers dans `affaires/` (fichiers qui commencent par `d`), chacune avec sa source, soit 8 jours. Avec la clé Gemini, le robot en écrit ensuite de nouvelles à partir des articles Wikipédia listés dans `sujets.txt`. Relis-les de temps en temps : une IA peut se tromper. Tu peux aussi ajouter des sujets ou des fichiers toi-même. Le dossier `histoires/` et les fichiers d'`affaires/` sans `d` au début ne servent plus.
 
 Les balises `<whispers>`, `<short pause>`, `<gasp>` ou `<sigh>` dans une phrase dirigent la voix Gemini.
 
@@ -32,13 +32,13 @@ Chaque ligne = un plan : `décor | caméra | personnages | effets | phrase`
 
 | Partie | Valeurs possibles |
 |---|---|
-| Décor | couloir hopital hotel chambre foret route cave maison bain cimetiere ascenseur telephone tele bougie photo boite |
+| Décor | couloir hopital hotel chambre clinique cuisine salon grenier cave bain eglise bureau maison foret route cimetiere ascenseur, ou un objet : telephone tele bougie photo boite croix ouija journal horloge vitrine |
 | Caméra | avance recule travelling orbite plongee contre gros suit subjectif monstre zoomchoc fixe |
-| Personnage | homme femme garcon fille vieux vieille, et les monstres ombre dame sourire blafard poupee capuche |
-| Pose (`:`) | debout marche dos fuit assis couche peur bras penche approche |
+| Personnage | homme femme garcon fille vieux vieille policier pretre medecin infirmiere enqueteur juge, et les figures inquiétantes ombre dame sourire blafard poupee capuche demon possede possedee |
+| Pose (`:`) | debout marche dos fuit assis couche peur bras penche approche levite mur croix torche prie convulse telephone |
 | Place (`@`) | centre fond cote special (armoire, bout du couloir, reflet du miroir...) |
-| Effets d'image | neon eclair choc glitch vhs rouge noir tremble pluie porte lampe apparait |
-| Bruitages | toc coeur sonnerie pas souffle grince verre cri comptine |
+| Effets d'image | neon eclair choc glitch vhs rouge noir tremble pluie porte lampe apparait gyro vole chaise mouches visage eau terre lit siege leve |
+| Bruitages | toc coeur sonnerie pas souffle grince verre cri comptine sirene priere boum |
 
 ## Réglages (`config.json`)
 

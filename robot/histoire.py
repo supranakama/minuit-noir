@@ -2,15 +2,19 @@
 import re
 from pathlib import Path
 
-DECORS = ["couloir", "hopital", "hotel", "chambre", "foret", "route", "cave", "maison", "bain", "cimetiere", "ascenseur"]
-OBJETS = ["telephone", "tele", "bougie", "photo", "boite"]
+DECORS = ["couloir", "hopital", "hotel", "chambre", "foret", "route", "cave", "maison", "bain", "cimetiere", "ascenseur", "cuisine", "salon", "grenier", "eglise", "bureau", "clinique"]
+NUM = {"cuisine": 12, "salon": 13, "grenier": 14, "eglise": 15, "bureau": 16, "clinique": 3}
+OBJETS = ["telephone", "tele", "bougie", "photo", "boite", "croix", "ouija", "journal", "horloge", "vitrine"]
 CAMERAS = ["avance", "recule", "travelling", "orbite", "plongee", "contre", "gros", "suit", "subjectif", "zoomchoc", "monstre", "fixe"]
-PERSOS = ["homme", "femme", "garcon", "fille", "vieux", "vieille", "ombre", "dame", "sourire", "blafard", "poupee", "capuche"]
-POSES = ["debout", "marche", "dos", "fuit", "assis", "couche", "peur", "bras", "penche", "approche"]
+PERSOS = ["homme", "femme", "garcon", "fille", "vieux", "vieille", "ombre", "dame", "sourire", "blafard", "poupee", "capuche",
+          "policier", "pretre", "medecin", "infirmiere", "enqueteur", "juge", "demon", "possede", "possedee"]
+MONSTRES = set(PERSOS[6:12] + PERSOS[18:])
+POSES = ["debout", "marche", "dos", "fuit", "assis", "couche", "peur", "bras", "penche", "approche", "levite", "mur", "croix", "torche", "prie", "convulse", "telephone"]
 PLACES = ["centre", "fond", "special", "cote"]
 FX_IMAGE = {"neon": 1, "eclair": 2, "choc": 4, "glitch": 8, "vhs": 16, "rouge": 32, "noir": 64, "tremble": 128,
-            "pluie": 256, "porte": 512, "lampe": 1024, "apparait": 2048}
-FX_SON = {"toc", "coeur", "sonnerie", "pas", "souffle", "grince", "verre", "cri", "comptine", "grave"}
+            "pluie": 256, "porte": 512, "lampe": 1024, "apparait": 2048,
+            "gyro": 8192, "vole": 16384, "chaise": 32768, "mouches": 65536, "visage": 131072, "eau": 262144, "terre": 524288, "lit": 1048576, "leve": 2097152, "siege": 4194304}
+FX_SON = {"toc", "coeur", "sonnerie", "pas", "souffle", "grince", "verre", "cri", "comptine", "grave", "sirene", "priere", "boum"}
 
 
 class Erreur(ValueError):
@@ -67,7 +71,7 @@ def lire_texte(brut, nom="histoire"):
     if len(plans) < 8:
         raise Erreur(f"{nom} : trop court ({len(plans)} plans, il en faut au moins 8)")
     mots = sum(len(re.sub(r"<[^>]+>", "", p["phrase"]).split()) for p in plans)
-    if not 140 <= mots <= 280:
+    if not 140 <= mots <= 300:
         raise Erreur(f"{nom} : {mots} mots, il en faut entre 140 et 280")
     return dict(titre=meta["titre"], legende=meta.get("legende", meta["titre"]), tags=meta.get("tags", ""), annee=meta.get("annee", ""), source=meta.get("source", ""), plans=plans, nom=nom)
 
@@ -78,4 +82,4 @@ def lire(chemin):
 
 
 def toutes(dossier):
-    return sorted(Path(dossier).glob("*.txt"))
+    return sorted(Path(dossier).glob("d[0-9]*.txt"))
