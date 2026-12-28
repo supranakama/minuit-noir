@@ -1,0 +1,71 @@
+"""Montage : illustrations animées + voix en une prise + sous-titres mot à mot -> MP4 vertical 1080x1920."""
+import json
+import re
+import subprocess
+import wave
+import zlib
+from pathlib import Path
+
+import cv2
+import numpy as np
+
+from . import anime as A
+from . import voix as VX
+from .son import SR, mixer
+
+RACINE = Path(__file__).resolve().parent.parent
+
+
+def profondeurs(images):
+    """Carte de profondeur de chaque illustration (Depth Anything V2 Small, libre)."""
+    from PIL import Image
+    from transformers import pipeline
+    d = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf", device="cpu"); out = {}
+    for f in images: out[f] = np.asarray(d(Image.open(f).convert("RGB"))["predicted_depth"].squeeze().cpu(), np.float32)
+    return out
+
+
+def hms(t): c = int(round(max(t, 0) * 100)); return f"{c // 360000}:{c // 6000 % 60:02d}:{c // 100 % 60:02d}.{c % 100:02d}"
+
+
+def sous_titres(h, plans, chemin):
+    """Les mots apparaissent un à un, au moment où ils sont prononcés ; le groupe reste centré et ne bouge pas."""
+    L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {A.L}", f"PlayResY: {A.H}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
+         "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
+         "Style: Mot,Anton,92,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1", "Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1",
+         "Style: Vrai,Anton,46,&H002A2AD8,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,4,0,1,4,2,5,80,80,0,1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
+    L += [f"Dialogue: 2,{hms(0)},{hms(2.5)},Acc,,0,0,0,,{{\\pos(540,470)\\fad(0,300)}}{h['accroche']}", f"Dialogue: 2,{hms(0)},{hms(2.5)},Vrai,,0,0,0,,{{\\pos(540,360)\\fad(0,300)}}INSPIRÉ DE FAITS RÉELS"]
+    M = [(m.replace("{", "(").replace("}", ")"), a, b, i) for i, p in enumerate(plans) for m, a, b in p["mots"]]; G, g = [], []
+    for k, w in enumerate(M):
+        if g and (len(g) >= 4 or sum(len(M[j][0]) + 1 for j in g) + len(w[0]) > 19 or w[1] - M[k - 1][2] > .32 or w[3] != M[k - 1][3] and w[1] - M[k - 1][2] > .12): G.append(g); g = []
+        g.append(k)
+        if re.search(r"[.!?…:]$", w[0]) and not w[0].endswith("..."): G.append(g); g = []
+    if g: G.append(g)
+    for q, g in enumerate(G):
+        fin = min(M[g[-1]][2] + .35, M[G[q + 1][0]][1] - .03 if q + 1 < len(G) else 1e9); fin = max(fin, M[g[-1]][1] + .10); rouge = "choc" in plans[M[g[0]][3]].get("sons", [])
+        for k, i in enumerate(g):
+            a = M[i][1] - .04; b = M[g[k + 1]][1] - .04 if k + 1 < len(g) else fin
+            if hms(a) == hms(b): continue
+            t = " ".join(("" if j <= i else "{\\alpha&HFF&}") + ("{\\c&H2626D8&}" if rouge else "") + M[j][0].upper() for j in g); L.append(f"Dialogue: 0,{hms(a)},{hms(b)},Mot,,0,0,0,,{{\\pos(540,1330)}}{t}")
+    Path(chemin).write_text("\n".join(L) + "\n", encoding="utf-8")
+
+
+def monter(h, images, sortie, x, entendus, prof=None):
+    """x = voix traitée (44,1 kHz), entendus = [(début, fin, mot)]"""
+    sortie = Path(sortie); images = Path(images).resolve(); tmp = sortie.parent / ("_" + sortie.stem); tmp.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 90000
+    P = [dict(p) for p in h["plans"]]; cal = VX.caler(P, entendus, x); AV = .10; tot = AV + len(x) / SR + 1.6; ids = {p["id"]: i for i, p in enumerate(P) if p.get("id")}
+    for i, p in enumerate(P): p["mots"] = [(m, a + AV, b + AV) for m, a, b in cal[i]]; p["t0"] = 0. if i == 0 else p["mots"][0][1] - .10
+    for i, p in enumerate(P): p["t1"] = P[i + 1]["t0"] if i + 1 < len(P) else tot
+    n = [round(p["t0"] * A.FPS) for p in P] + [round(tot * A.FPS)]; son = mixer(tot, (AV, x), P, g)
+    with wave.open(str(tmp / "son.wav"), "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(son.T, -1, 1) * 32000).astype("<i2").tobytes())
+    sous_titres(h, P, tmp / "t.ass"); F = sorted(images.glob("[0-9]*.png")); D = prof if prof is not None else profondeurs(F); atm = A.Atmosphere(g)
+    print(f"« {h['titre']} » : {tot:.1f} s, {len(P)} plans, {n[-1]} images", flush=True)
+    im = lambda k: A.Image(cv2.imread(str(images / f"{k}.png")), D.get(images / f"{k}.png")); deb = int(min(8000, 88e6 * 8 / 1000 / tot - 170))
+    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
+    for i, p in enumerate(P):
+        k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
+        for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if "choc" in p.get("sons", []) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)), p.get("geste", False), p.get("cam", "CUISINE"), i == 0 and False, n[i] / A.FPS): ff.stdin.write(o.tobytes())
+    ff.stdin.close()
+    if ff.wait(): raise RuntimeError("encodage interrompu")
+    (tmp / "v.mp4").replace(sortie); return tot
