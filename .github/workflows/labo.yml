@@ -1,0 +1,41 @@
+name: Labo images
+on:
+  push:
+    branches: [labo]
+permissions:
+  contents: write
+jobs:
+  image:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        n: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/cache@v4
+        id: m
+        with: { path: ~/modeles, key: klein4b-1 }
+      - if: steps.m.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/modeles && cd ~/modeles
+          H=https://huggingface.co
+          curl -fsSL -o klein.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf
+          curl -fsSL -o vae.safetensors $H/Comfy-Org/vae-text-encorder-for-flux-klein-4b/resolve/main/split_files/vae/flux2-vae.safetensors
+          curl -fsSL -o qwen.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+          ls -la
+      - uses: actions/cache@v4
+        id: s
+        with: { path: ~/sd, key: sdcpp-1 }
+      - if: steps.s.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --recursive --depth 1 --shallow-submodules https://github.com/leejet/stable-diffusion.cpp src && cd src
+          cmake -B b -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null && cmake --build b -j4 --target sd-cli 2>&1 | tail -3
+          mkdir -p ~/sd && cp b/bin/sd-cli ~/sd/ && git log -1 --format=%H > ~/sd/version
+      - run: lscpu | grep -i "model name\|avx512f" | cut -c1-120; free -g | head -2; python3 labo.py ${{ matrix.n }}
+      - run: |
+          git config user.name labo && git config user.email labo@users.noreply.github.com
+          git fetch -q origin labo-resultats && git checkout -q -B r origin/labo-resultats || (git checkout -q --orphan r && git rm -rfq --cached . )
+          mkdir -p res && cp ~/sortie/* res/ && git add -f res && git commit -qm "essai ${{ matrix.n }}"
+          for i in 1 2 3 4 5 6 7 8; do git push -q origin HEAD:labo-resultats && break; sleep $((RANDOM % 9 + 2)); git fetch -q origin labo-resultats && git rebase -q origin/labo-resultats || (git rebase --abort; git checkout -q -B r origin/labo-resultats; cp ~/sortie/* res/; git add -f res; git commit -qm x); done
