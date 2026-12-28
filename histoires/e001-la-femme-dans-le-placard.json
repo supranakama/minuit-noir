@@ -11,12 +11,12 @@
  },
  "plans": [
   {
-   "dit": "Cet homme vit seul.",
+   "dit": "Cet homme vit tout seul.",
    "image": "{homme} sits alone at a small kitchen table at night, seen from the front, eating soup under a single hanging lamp. Behind him, a dark corridor.",
    "mv": "avance"
   },
   {
-   "dit": "Et pourtant, quelqu'un mange dans son frigo.",
+   "dit": "Et pourtant, depuis des mois, il y a quelqu'un qui mange dans son frigo.",
    "image": "Dark kitchen at night. The door of an old fridge is wide open, cold light spilling on the floor. A thin pale hand with long dirty fingernails reaches from the shadows into the fridge, only the arm is visible.",
    "mv": "avance",
    "fx": [
@@ -27,17 +27,17 @@
    ]
   },
   {
-   "dit": "Au début, il croit qu'il perd la tête.",
+   "dit": "Au début, il se dit qu'il perd la tête.",
    "image": "{homme} stands in front of an open fridge at night, confused, his worried face lit by the cold fridge light, dark kitchen behind him.",
    "mv": "avance"
   },
   {
-   "dit": "Un yaourt qui disparaît. Puis le pain. Puis les restes de la veille.",
+   "dit": "C'est un yaourt qui disparaît, puis du pain, puis les restes de la veille.",
    "image": "Close-up inside an almost empty old fridge seen from the front, one empty plate with crumbs, an open yogurt cup with a spoon in it, cold light, darkness around.",
    "mv": "gauche"
   },
   {
-   "dit": "Il vérifie tout. La porte est verrouillée. Les fenêtres aussi.",
+   "dit": "Alors il vérifie tout : la porte est bien verrouillée, les fenêtres aussi.",
    "image": "Close-up of an old hand turning the metal lock of a wooden front door at night, chain attached, narrow dark hallway.",
    "mv": "avance",
    "sons": [
@@ -53,12 +53,12 @@
    ]
   },
   {
-   "dit": "Alors, il cache des caméras dans sa maison, reliées à son téléphone.",
+   "dit": "Mais comme ça continue, il finit par cacher des caméras chez lui, reliées à son téléphone.",
    "image": "Extreme close-up of a small hidden black camera lens between old books on a wooden shelf, a tiny red light glowing, dark room.",
    "mv": "avance"
   },
   {
-   "dit": "Et il part, comme d'habitude.",
+   "dit": "Et ce jour-là, il part, comme d'habitude.",
    "image": "{homme} seen from behind, walking away from an old Japanese wooden house at dusk with a bag, grey rain, empty street.",
    "mv": "recule",
    "fx": [
@@ -66,7 +66,7 @@
    ]
   },
   {
-   "dit": "Quelques heures plus tard, le téléphone vibre. Mouvement détecté.",
+   "dit": "Quelques heures plus tard, son téléphone se met à vibrer. Il y a eu un mouvement.",
    "image": "Close-up of an old hand holding a glowing phone in a dark street at night, rain drops, the light of the screen on the fingers. The screen is only a bright grey blur.",
    "mv": "avance",
    "sons": [
@@ -74,7 +74,7 @@
    ]
   },
   {
-   "dit": "Il ouvre l'image. Sa cuisine. Vide.",
+   "dit": "Il ouvre l'image, et il voit sa cuisine, complètement vide.",
    "id": "cam",
    "image": "High angle security camera view from the corner of the ceiling of an empty small old Japanese kitchen at night, table, chairs, fridge, and a completely black open doorway at the back.",
    "mv": "fixe",
@@ -83,7 +83,7 @@
    ]
   },
   {
-   "dit": "Et là... quelqu'un traverse la pièce.",
+   "dit": "Et puis là... il y a quelqu'un qui traverse la pièce.",
    "base": "cam",
    "mv": "fixe",
    "fx": [
@@ -93,10 +93,11 @@
    "bascule": 0.42,
    "sons": [
     "coup_sourd"
-   ]
+   ],
+   "au": "quelqu'un"
   },
   {
-   "dit": "Il appelle la police. Il y a un cambrioleur chez lui, en ce moment même.",
+   "dit": "Il appelle tout de suite la police, parce que quelqu'un est chez lui, en ce moment même.",
    "image": "Close-up portrait of {homme} in a dark rainy street at night, pressing a black smartphone against his ear with his hand, the phone clearly visible, terrified wide eyes, mouth open.",
    "mv": "avance",
    "fx": [
@@ -107,7 +108,7 @@
    ]
   },
   {
-   "dit": "Mais quand les policiers arrivent, tout est encore fermé à clé.",
+   "dit": "Sauf que, quand les policiers arrivent, tout est encore fermé à clé.",
    "image": "Two Japanese police officers in dark navy uniforms seen from behind, standing in front of the closed door of an old Japanese wooden house at night in the rain, holding flashlights.",
    "mv": "avance",
    "fx": [
@@ -118,7 +119,7 @@
    ]
   },
   {
-   "dit": "Personne n'est sorti.",
+   "dit": "Personne n'est ressorti.",
    "image": "Facade of an old dark Japanese wooden house at night in the rain, all the windows black, seen from the street.",
    "mv": "avance",
    "fx": [
@@ -127,7 +128,7 @@
    ]
   },
   {
-   "dit": "Ça veut dire une seule chose. Cette personne est toujours à l'intérieur.",
+   "dit": "Et ça, ça veut dire que cette personne est toujours à l'intérieur.",
    "image": "Looking from inside a pitch-black corridor of an old Japanese house towards the open front door, {policier} stands in the doorway as a silhouette, his flashlight beam pointing into the darkness.",
    "mv": "recule",
    "fx": [
@@ -139,7 +140,7 @@
    ]
   },
   {
-   "dit": "Ils fouillent la cuisine. Rien.",
+   "dit": "Alors ils fouillent la cuisine, et il n'y a rien.",
    "image": "{policier} seen from behind searching a dark old Japanese kitchen with a flashlight, open cupboards, long shadows.",
    "mv": "gauche",
    "fx": [
@@ -150,18 +151,19 @@
    ]
   },
   {
-   "dit": "La salle de bains. Rien.",
+   "dit": "Rien non plus dans la salle de bains.",
    "image": "A small old tiled bathroom at night, bathtub with a dirty shower curtain half closed, seen from the doorway, a flashlight beam on the curtain.",
    "mv": "avance",
    "fx": [
     "lampe"
    ],
    "sons": [
-    "goutte"
+    "goutte",
+    "coup"
    ]
   },
   {
-   "dit": "Sous le lit. Rien.",
+   "dit": "Ni sous le lit.",
    "image": "View from the floor, looking under a low bed in complete darkness, on the other side the face of {policier} crouching and pointing a flashlight under the bed.",
    "mv": "droite",
    "fx": [
@@ -169,7 +171,7 @@
    ]
   },
   {
-   "dit": "Il ne reste qu'un endroit. Le placard de la chambre.",
+   "dit": "Il ne reste plus qu'un seul endroit : le placard de la chambre.",
    "id": "placard",
    "image": "An old dark Japanese bedroom at night with a tatami floor and a futon, and a closed traditional sliding closet with two old paper doors in the wall, seen from the front, moonlight.",
    "mv": "avance",
@@ -182,7 +184,7 @@
    ]
   },
   {
-   "dit": "Si petit que personne n'y avait pensé.",
+   "dit": "Il est tellement petit que personne n'y avait pensé.",
    "image": "Extreme close-up of two old traditional Japanese paper sliding closet doors with round dark handles, stained and torn, with a narrow completely black gap between them, moonlight.",
    "mv": "avance",
    "fx": [
@@ -194,7 +196,7 @@
    ]
   },
   {
-   "dit": "Un policier pose la main sur la porte. Et il la fait glisser.",
+   "dit": "Un policier s'approche, il pose la main sur la porte... et il la fait glisser, tout doucement.",
    "image": "Close-up of the gloved hand of a police officer slowly sliding open an old wooden closet door, only blackness visible inside the gap, a flashlight beam.",
    "mv": "avance",
    "fx": [
@@ -205,7 +207,7 @@
    ]
   },
   {
-   "dit": "<whispers> Dans le noir... deux yeux le regardent.",
+   "dit": "<whispers> Et dans le noir... il y a deux yeux qui le regardent.",
    "id": "yeux",
    "image": "Looking into a completely black open closet, only the edge of an old wooden sliding door is visible on the left side, everything else is pitch-black darkness, a weak flashlight glow.",
    "mv": "vite",
@@ -218,10 +220,11 @@
     "silence",
     "choc"
    ],
-   "alt_neuf": true
+   "alt_neuf": true,
+   "au": "deux"
   },
   {
-   "dit": "C'est une femme. Recroquevillée. Elle ne fait pas un bruit.",
+   "dit": "C'est une femme, recroquevillée, qui ne fait pas un bruit.",
    "image": "Full view of {femme} curled up on her side inside a tiny dark wooden closet shelf, knees pulled against her chest under the nightgown, bony hands, staring at the viewer, lit by a flashlight beam from the front, deep shadows.",
    "mv": "avance",
    "fx": [
@@ -233,7 +236,7 @@
    ]
   },
   {
-   "dit": "Elle s'était installée. Un petit matelas. Des bouteilles d'eau.",
+   "dit": "Elle s'était installée là, avec un petit matelas et des bouteilles d'eau.",
    "image": "Inside a cramped wooden closet: a thin dirty mattress, several plastic water bottles, a small blanket and food wrappers, lit by a flashlight, seen from the front.",
    "mv": "droite",
    "fx": [
@@ -249,7 +252,7 @@
    ]
   },
   {
-   "dit": "Elle n'est pas entrée ce jour-là. Elle vit ici depuis un an.",
+   "dit": "Elle n'est pas entrée ce jour-là. En fait, elle vit ici depuis un an.",
    "id": "dort",
    "image": "{homme} sleeping peacefully on a futon in a dark Japanese bedroom at night, moonlight, a closed sliding closet door in the wall right behind him.",
    "mv": "avance",
@@ -261,10 +264,11 @@
    "sons": [
     "coup_sourd"
    ],
-   "alt_neuf": true
+   "alt_neuf": true,
+   "au": "vit"
   },
   {
-   "dit": "Un an. À quelques mètres de son lit. À attendre qu'il s'en aille.",
+   "dit": "Pendant un an, elle a dormi à quelques mètres de lui, sans qu'il s'en rende compte.",
    "image": "View from inside a dark closet through a narrow vertical gap between two sliding doors, seeing {homme} sleeping on a futon in a moonlit room.",
    "mv": "avance",
    "fx": [
@@ -275,7 +279,7 @@
    ]
   },
   {
-   "dit": "Ça s'est passé au Japon, en 2008. Et ce n'est pas une légende.",
+   "dit": "Ça s'est passé au Japon, en 2008, et ce n'est pas une légende.",
    "image": "Old quiet Japanese residential street at night, wooden houses, one window lit, power lines, fog, a police car parked with its lights off.",
    "mv": "recule",
    "fx": [
@@ -292,11 +296,12 @@
     "souffle"
    ],
    "alt": "Keep exactly the same bedroom, same bed and same wardrobe. In the pitch-black gap of the wardrobe, the pale gaunt face of {femme} is now visible, half hidden by the door, two wide shining eyes staring at the viewer.",
-   "bascule": 0.62,
+   "bascule": 0.7,
    "sons": [
-    "silence",
-    "grince"
-   ]
+    "souffle",
+    "coup_sourd"
+   ],
+   "au": "quand"
   }
  ]
 }

@@ -1,0 +1,283 @@
+{
+ "persos": {
+  "pere": "a tired American man in his late thirties with brown hair and a short beard, wearing a red and black plaid wool shirt",
+  "mere": "an exhausted American woman in her thirties with long brown hair, wearing a long beige knitted cardigan over a dark dress",
+  "fille": "a frightened teenage girl with long blond hair, wearing a thick blue wool sweater and long skirt",
+  "morte": "a tall dead woman with grey rotten skin, black empty eye sockets, long wet black hair and an old torn 19th century black dress"
+ },
+ "titre": "Le chauffage tombait en panne. Et il devait descendre.",
+ "accroche": "NE DESCENDS PAS...",
+ "annee": "États-Unis, 1971",
+ "tags": "#conjuring #maisonhantee",
+ "source": "All That's Interesting, « The Perron Family Haunting »",
+ "plans": [
+  {
+   "dit": "Dans cette maison, il y a une pièce où personne ne veut aller.",
+   "image": "At the end of a dark narrow hallway of an old American farmhouse at night, an old wooden cellar door slightly open onto complete blackness.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et il y a un homme qui est obligé d'y descendre, encore et encore.",
+   "image": "{pere} stands at the top of old wooden cellar stairs at night, seen from below in the darkness, holding a lantern, scared face.",
+   "mv": "avance",
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "C'est l'histoire vraie qui a inspiré le film Conjuring.",
+   "image": "Wide view of an isolated old American farmhouse at night in winter, bare trees, one window lit, fog, full moon.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "En janvier 1971, une famille s'installe ici, avec ses cinq filles.",
+   "image": "{pere} and {mere} seen from behind with five girls in winter coats, standing in the snow in front of an old dark farmhouse at dusk.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et au début, ce ne sont que des détails.",
+   "image": "An old farmhouse kitchen in the evening, a straw broom standing upright alone in the middle of the floor, dim lamp.",
+   "mv": "gauche"
+  },
+  {
+   "dit": "Un balai qui change de place, tout seul.",
+   "image": "Close-up of an old straw broom leaning in a dark corner of a kitchen, long shadow on the wall shaped like a thin standing woman.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Des petits tas de terre, en plein milieu d'une cuisine qu'on vient de laver.",
+   "image": "High angle view of a clean wet kitchen floor at night with several small piles of black dirt in the middle, {mere} standing behind them with a bucket, frightened.",
+   "mv": "avance",
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Et puis, il y a l'odeur. Une odeur de chair pourrie, qui passe d'une chambre à l'autre.",
+   "image": "{fille} sitting up in bed at night covering her nose with her hand, terrified, greenish mist drifting in the dark bedroom.",
+   "mv": "droite",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Les filles racontent que, certaines nuits, leurs lits se soulèvent du sol.",
+   "image": "An old iron bed floating half a meter above the wooden floor in a dark bedroom at night, blankets hanging down, {fille} gripping the mattress in fear.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "grince",
+    "coup"
+   ]
+  },
+  {
+   "dit": "Mais le pire, c'est la cave.",
+   "image": "Looking down old wooden stairs into a pitch-black cellar with a dirt floor and stone walls, cold light from above.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Personne n'y va. Sauf que le chauffage, lui, est en bas.",
+   "image": "An old rusty cast iron furnace in a dark stone cellar with a dirt floor, cold and off, pipes like arms going to the ceiling.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "Et il n'arrête pas de tomber en panne, sans aucune raison.",
+   "image": "Close-up of an old pressure gauge on a rusty furnace, frost on the metal, darkness around.",
+   "mv": "avance",
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Alors le père prend sa lampe, et il descend.",
+   "image": "{pere} seen from behind, walking down old wooden cellar stairs into darkness, holding a flashlight.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas",
+    "grince"
+   ]
+  },
+  {
+   "dit": "Il est seul. Et en bas, il fait noir.",
+   "image": "Wide view of a large dark stone cellar with a dirt floor, {pere} very small in the distance with a flashlight, huge shadows.",
+   "mv": "recule",
+   "fx": [
+    "lampe",
+    "brume"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Il se penche sur la chaudière.",
+   "image": "{pere} kneeling in front of an old rusty furnace in a dark cellar, seen from the side, working with a wrench, flashlight on the ground, total blackness behind him.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ],
+   "id": "chaud"
+  },
+  {
+   "dit": "Et d'un coup, il ne sent plus ses mains, tellement il fait froid.",
+   "image": "Extreme close-up of a man's shaking hands holding a wrench, frost and visible cold breath in the dark.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et là, juste derrière lui, il y a cette odeur.",
+   "image": "Close-up portrait of {pere} in the dark cellar, frozen with fear, eyes looking to the side, cold breath, total blackness behind his shoulder.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Il sait qu'il y a quelqu'un. Il sent une présence, collée à son dos.",
+   "image": "{pere} kneeling in a dark cellar seen from the front, terrified, and behind him in the blackness only a very faint vertical shape is barely visible.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Alors, tout doucement... il se retourne.",
+   "image": "Complete darkness in a stone cellar, only the edge of an old rusty pipe visible on the left, everything else pitch black.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of {morte} emerging from total darkness, mouth open, staring straight at the viewer, lit by a harsh flashlight, terrifying.",
+   "au": "retourne",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Et ça, il dit l'avoir vécu à chaque fois.",
+   "image": "{pere} sitting on the cellar stairs with his head in his hands, flashlight on the step, exhausted, darkness below him.",
+   "mv": "recule",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "Alors un jour, des enquêteurs du paranormal arrivent, et ils organisent une séance.",
+   "image": "Several people sitting in the dark around a round wooden table with a single candle in an old farmhouse living room, faces in shadow.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Cachée, une des filles regarde.",
+   "image": "{fille} hiding behind a half open door, one eye visible through the gap, candle light on her face.",
+   "mv": "avance",
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et elle voit sa mère se mettre à parler, avec une voix qui n'est pas la sienne.",
+   "image": "Close-up of {mere} sitting at a table with a candle, head tilted back, eyes completely white, mouth open.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Puis sa chaise se soulève, et sa mère est projetée à travers la pièce.",
+   "image": "{mere} on a wooden chair floating above the floor in a dark living room, arms spread, objects flying, people around the table falling back in panic.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup",
+    "cri"
+   ]
+  },
+  {
+   "dit": "Rien n'a jamais été prouvé. Mais la famille n'avait pas les moyens de partir.",
+   "image": "The old farmhouse at night under heavy snow seen from far away, a single lit window, dead trees.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Ils sont restés là jusqu'en 1980.",
+   "image": "{fille} standing at a dark upstairs window of an old farmhouse at night, seen from outside, looking down.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... si ton chauffage tombe en panne ce soir, tu descends ?",
+   "image": "A dark modern basement staircase seen from the top at night, descending into total blackness, a light switch on the wall.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "souffle",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same staircase. At the bottom of the stairs in the darkness, {morte} is now standing still, looking up at the viewer.",
+   "au": "descends"
+  }
+ ]
+}
