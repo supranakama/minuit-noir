@@ -1,0 +1,336 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Mot,Anton,104,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1
+Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1
+Style: Vrai,Anton,46,&H00FFFFFF,&H00FFFFFF,&H001A1AB0,&H00000000,0,0,0,0,100,100,4,0,3,14,0,5,80,80,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 2,0:00:00.00,0:00:02.50,Acc,,0,0,0,,{\pos(540,470)\fad(0,300)}IL VIVAIT SEUL...
+Dialogue: 2,0:00:00.00,0:00:02.50,Vrai,,0,0,0,,{\pos(540,360)\fad(0,300)}INSPIRÉ DE FAITS RÉELS
+Dialogue: 0,0:00:00.06,0:00:00.30,Mot,,0,0,0,,{\pos(540,1330)}CET {\alpha&HFF&}HOMME {\alpha&HFF&}VIT
+Dialogue: 0,0:00:00.30,0:00:00.48,Mot,,0,0,0,,{\pos(540,1330)}CET HOMME {\alpha&HFF&}VIT
+Dialogue: 0,0:00:00.48,0:00:00.79,Mot,,0,0,0,,{\pos(540,1330)}CET HOMME VIT
+Dialogue: 0,0:00:00.78,0:00:00.88,Mot,,0,0,0,,{\pos(540,1330)}TOUT {\alpha&HFF&}SEUL.
+Dialogue: 0,0:00:00.88,0:00:01.55,Mot,,0,0,0,,{\pos(540,1330)}TOUT SEUL.
+Dialogue: 0,0:00:02.10,0:00:02.18,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}POURTANT,
+Dialogue: 0,0:00:02.18,0:00:02.57,Mot,,0,0,0,,{\pos(540,1330)}ET POURTANT,
+Dialogue: 0,0:00:02.56,0:00:02.68,Mot,,0,0,0,,{\pos(540,1330)}DEPUIS {\alpha&HFF&}DES {\alpha&HFF&}MOIS,
+Dialogue: 0,0:00:02.68,0:00:02.84,Mot,,0,0,0,,{\pos(540,1330)}DEPUIS DES {\alpha&HFF&}MOIS,
+Dialogue: 0,0:00:02.84,0:00:03.43,Mot,,0,0,0,,{\pos(540,1330)}DEPUIS DES MOIS,
+Dialogue: 0,0:00:03.49,0:00:03.60,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}Y {\alpha&HFF&}A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:03.60,0:00:03.68,Mot,,0,0,0,,{\pos(540,1330)}IL Y {\alpha&HFF&}A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:03.68,0:00:03.80,Mot,,0,0,0,,{\pos(540,1330)}IL Y A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:03.80,0:00:04.15,Mot,,0,0,0,,{\pos(540,1330)}IL Y A QUELQU'UN
+Dialogue: 0,0:00:04.14,0:00:04.30,Mot,,0,0,0,,{\pos(540,1330)}QUI {\alpha&HFF&}MANGE {\alpha&HFF&}DANS
+Dialogue: 0,0:00:04.30,0:00:04.62,Mot,,0,0,0,,{\pos(540,1330)}QUI MANGE {\alpha&HFF&}DANS
+Dialogue: 0,0:00:04.62,0:00:04.76,Mot,,0,0,0,,{\pos(540,1330)}QUI MANGE DANS
+Dialogue: 0,0:00:04.74,0:00:04.90,Mot,,0,0,0,,{\pos(540,1330)}SON {\alpha&HFF&}FRIGO.
+Dialogue: 0,0:00:04.90,0:00:05.59,Mot,,0,0,0,,{\pos(540,1330)}SON FRIGO.
+Dialogue: 0,0:00:06.16,0:00:06.22,Mot,,0,0,0,,{\pos(540,1330)}AU {\alpha&HFF&}DÉBUT, {\alpha&HFF&}IL {\alpha&HFF&}SE
+Dialogue: 0,0:00:06.22,0:00:06.44,Mot,,0,0,0,,{\pos(540,1330)}AU DÉBUT, {\alpha&HFF&}IL {\alpha&HFF&}SE
+Dialogue: 0,0:00:06.44,0:00:06.48,Mot,,0,0,0,,{\pos(540,1330)}AU DÉBUT, IL {\alpha&HFF&}SE
+Dialogue: 0,0:00:06.48,0:00:06.62,Mot,,0,0,0,,{\pos(540,1330)}AU DÉBUT, IL SE
+Dialogue: 0,0:00:06.54,0:00:06.61,Mot,,0,0,0,,{\pos(540,1330)}DIT {\alpha&HFF&}QU'IL {\alpha&HFF&}PERD {\alpha&HFF&}LA
+Dialogue: 0,0:00:06.61,0:00:06.72,Mot,,0,0,0,,{\pos(540,1330)}DIT QU'IL {\alpha&HFF&}PERD {\alpha&HFF&}LA
+Dialogue: 0,0:00:06.72,0:00:06.80,Mot,,0,0,0,,{\pos(540,1330)}DIT QU'IL PERD {\alpha&HFF&}LA
+Dialogue: 0,0:00:06.80,0:00:06.99,Mot,,0,0,0,,{\pos(540,1330)}DIT QU'IL PERD LA
+Dialogue: 0,0:00:06.98,0:00:07.55,Mot,,0,0,0,,{\pos(540,1330)}TÊTE.
+Dialogue: 0,0:00:07.59,0:00:07.78,Mot,,0,0,0,,{\pos(540,1330)}C'EST {\alpha&HFF&}UN {\alpha&HFF&}YAOURT
+Dialogue: 0,0:00:07.78,0:00:08.00,Mot,,0,0,0,,{\pos(540,1330)}C'EST UN {\alpha&HFF&}YAOURT
+Dialogue: 0,0:00:08.00,0:00:08.33,Mot,,0,0,0,,{\pos(540,1330)}C'EST UN YAOURT
+Dialogue: 0,0:00:08.32,0:00:08.53,Mot,,0,0,0,,{\pos(540,1330)}QUI {\alpha&HFF&}DISPARAÎT,
+Dialogue: 0,0:00:08.53,0:00:09.04,Mot,,0,0,0,,{\pos(540,1330)}QUI DISPARAÎT,
+Dialogue: 0,0:00:09.03,0:00:09.14,Mot,,0,0,0,,{\pos(540,1330)}PUIS {\alpha&HFF&}DU {\alpha&HFF&}PAIN,
+Dialogue: 0,0:00:09.14,0:00:09.34,Mot,,0,0,0,,{\pos(540,1330)}PUIS DU {\alpha&HFF&}PAIN,
+Dialogue: 0,0:00:09.34,0:00:09.93,Mot,,0,0,0,,{\pos(540,1330)}PUIS DU PAIN,
+Dialogue: 0,0:00:10.06,0:00:10.14,Mot,,0,0,0,,{\pos(540,1330)}PUIS {\alpha&HFF&}LES {\alpha&HFF&}RESTES
+Dialogue: 0,0:00:10.14,0:00:10.28,Mot,,0,0,0,,{\pos(540,1330)}PUIS LES {\alpha&HFF&}RESTES
+Dialogue: 0,0:00:10.28,0:00:10.51,Mot,,0,0,0,,{\pos(540,1330)}PUIS LES RESTES
+Dialogue: 0,0:00:10.50,0:00:10.58,Mot,,0,0,0,,{\pos(540,1330)}DE {\alpha&HFF&}LA {\alpha&HFF&}VEILLE.
+Dialogue: 0,0:00:10.58,0:00:10.66,Mot,,0,0,0,,{\pos(540,1330)}DE LA {\alpha&HFF&}VEILLE.
+Dialogue: 0,0:00:10.66,0:00:11.23,Mot,,0,0,0,,{\pos(540,1330)}DE LA VEILLE.
+Dialogue: 0,0:00:11.90,0:00:12.02,Mot,,0,0,0,,{\pos(540,1330)}ALORS {\alpha&HFF&}IL {\alpha&HFF&}VÉRIFIE
+Dialogue: 0,0:00:12.02,0:00:12.12,Mot,,0,0,0,,{\pos(540,1330)}ALORS IL {\alpha&HFF&}VÉRIFIE
+Dialogue: 0,0:00:12.12,0:00:12.45,Mot,,0,0,0,,{\pos(540,1330)}ALORS IL VÉRIFIE
+Dialogue: 0,0:00:12.44,0:00:12.81,Mot,,0,0,0,,{\pos(540,1330)}TOUT :
+Dialogue: 0,0:00:12.80,0:00:13.04,Mot,,0,0,0,,{\pos(540,1330)}LA {\alpha&HFF&}PORTE {\alpha&HFF&}EST {\alpha&HFF&}BIEN
+Dialogue: 0,0:00:13.04,0:00:13.20,Mot,,0,0,0,,{\pos(540,1330)}LA PORTE {\alpha&HFF&}EST {\alpha&HFF&}BIEN
+Dialogue: 0,0:00:13.20,0:00:13.26,Mot,,0,0,0,,{\pos(540,1330)}LA PORTE EST {\alpha&HFF&}BIEN
+Dialogue: 0,0:00:13.26,0:00:13.41,Mot,,0,0,0,,{\pos(540,1330)}LA PORTE EST BIEN
+Dialogue: 0,0:00:13.40,0:00:13.86,Mot,,0,0,0,,{\pos(540,1330)}VERROUILLÉE, {\alpha&HFF&}LES
+Dialogue: 0,0:00:13.86,0:00:14.07,Mot,,0,0,0,,{\pos(540,1330)}VERROUILLÉE, LES
+Dialogue: 0,0:00:14.06,0:00:14.28,Mot,,0,0,0,,{\pos(540,1330)}FENÊTRES {\alpha&HFF&}AUSSI.
+Dialogue: 0,0:00:14.28,0:00:14.87,Mot,,0,0,0,,{\pos(540,1330)}FENÊTRES AUSSI.
+Dialogue: 0,0:00:15.26,0:00:15.56,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE {\alpha&HFF&}N'A {\alpha&HFF&}PU
+Dialogue: 0,0:00:15.56,0:00:15.71,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE N'A {\alpha&HFF&}PU
+Dialogue: 0,0:00:15.71,0:00:15.85,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE N'A PU
+Dialogue: 0,0:00:15.76,0:00:16.43,Mot,,0,0,0,,{\pos(540,1330)}ENTRER.
+Dialogue: 0,0:00:17.02,0:00:17.09,Mot,,0,0,0,,{\pos(540,1330)}MAIS {\alpha&HFF&}COMME {\alpha&HFF&}ÇA
+Dialogue: 0,0:00:17.09,0:00:17.20,Mot,,0,0,0,,{\pos(540,1330)}MAIS COMME {\alpha&HFF&}ÇA
+Dialogue: 0,0:00:17.20,0:00:17.34,Mot,,0,0,0,,{\pos(540,1330)}MAIS COMME ÇA
+Dialogue: 0,0:00:17.30,0:00:17.78,Mot,,0,0,0,,{\pos(540,1330)}CONTINUE, {\alpha&HFF&}IL
+Dialogue: 0,0:00:17.78,0:00:17.92,Mot,,0,0,0,,{\pos(540,1330)}CONTINUE, IL
+Dialogue: 0,0:00:17.91,0:00:18.12,Mot,,0,0,0,,{\pos(540,1330)}FINIT {\alpha&HFF&}PAR {\alpha&HFF&}CACHER
+Dialogue: 0,0:00:18.12,0:00:18.26,Mot,,0,0,0,,{\pos(540,1330)}FINIT PAR {\alpha&HFF&}CACHER
+Dialogue: 0,0:00:18.26,0:00:18.51,Mot,,0,0,0,,{\pos(540,1330)}FINIT PAR CACHER
+Dialogue: 0,0:00:18.50,0:00:18.64,Mot,,0,0,0,,{\pos(540,1330)}DES {\alpha&HFF&}CAMÉRAS {\alpha&HFF&}CHEZ
+Dialogue: 0,0:00:18.64,0:00:18.88,Mot,,0,0,0,,{\pos(540,1330)}DES CAMÉRAS {\alpha&HFF&}CHEZ
+Dialogue: 0,0:00:18.88,0:00:19.03,Mot,,0,0,0,,{\pos(540,1330)}DES CAMÉRAS CHEZ
+Dialogue: 0,0:00:19.02,0:00:19.57,Mot,,0,0,0,,{\pos(540,1330)}LUI,
+Dialogue: 0,0:00:19.56,0:00:19.80,Mot,,0,0,0,,{\pos(540,1330)}RELIÉES {\alpha&HFF&}À {\alpha&HFF&}SON
+Dialogue: 0,0:00:19.80,0:00:19.88,Mot,,0,0,0,,{\pos(540,1330)}RELIÉES À {\alpha&HFF&}SON
+Dialogue: 0,0:00:19.88,0:00:20.02,Mot,,0,0,0,,{\pos(540,1330)}RELIÉES À SON
+Dialogue: 0,0:00:19.98,0:00:20.65,Mot,,0,0,0,,{\pos(540,1330)}TÉLÉPHONE.
+Dialogue: 0,0:00:21.37,0:00:21.40,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}CE {\alpha&HFF&}JOUR-LÀ, {\alpha&HFF&}IL
+Dialogue: 0,0:00:21.40,0:00:21.52,Mot,,0,0,0,,{\pos(540,1330)}ET CE {\alpha&HFF&}JOUR-LÀ, {\alpha&HFF&}IL
+Dialogue: 0,0:00:21.52,0:00:21.84,Mot,,0,0,0,,{\pos(540,1330)}ET CE JOUR-LÀ, {\alpha&HFF&}IL
+Dialogue: 0,0:00:21.84,0:00:21.98,Mot,,0,0,0,,{\pos(540,1330)}ET CE JOUR-LÀ, IL
+Dialogue: 0,0:00:21.95,0:00:22.49,Mot,,0,0,0,,{\pos(540,1330)}PART,
+Dialogue: 0,0:00:22.53,0:00:22.62,Mot,,0,0,0,,{\pos(540,1330)}COMME {\alpha&HFF&}D'HABITUDE.
+Dialogue: 0,0:00:22.62,0:00:23.31,Mot,,0,0,0,,{\pos(540,1330)}COMME D'HABITUDE.
+Dialogue: 0,0:00:23.91,0:00:24.10,Mot,,0,0,0,,{\pos(540,1330)}QUELQUES {\alpha&HFF&}HEURES
+Dialogue: 0,0:00:24.10,0:00:24.31,Mot,,0,0,0,,{\pos(540,1330)}QUELQUES HEURES
+Dialogue: 0,0:00:24.30,0:00:24.41,Mot,,0,0,0,,{\pos(540,1330)}PLUS {\alpha&HFF&}TARD, {\alpha&HFF&}SON
+Dialogue: 0,0:00:24.41,0:00:24.52,Mot,,0,0,0,,{\pos(540,1330)}PLUS TARD, {\alpha&HFF&}SON
+Dialogue: 0,0:00:24.52,0:00:24.67,Mot,,0,0,0,,{\pos(540,1330)}PLUS TARD, SON
+Dialogue: 0,0:00:24.66,0:00:24.92,Mot,,0,0,0,,{\pos(540,1330)}TÉLÉPHONE {\alpha&HFF&}SE {\alpha&HFF&}MET
+Dialogue: 0,0:00:24.92,0:00:25.06,Mot,,0,0,0,,{\pos(540,1330)}TÉLÉPHONE SE {\alpha&HFF&}MET
+Dialogue: 0,0:00:25.06,0:00:25.20,Mot,,0,0,0,,{\pos(540,1330)}TÉLÉPHONE SE MET
+Dialogue: 0,0:00:25.18,0:00:25.26,Mot,,0,0,0,,{\pos(540,1330)}À {\alpha&HFF&}VIBRER.
+Dialogue: 0,0:00:25.26,0:00:25.78,Mot,,0,0,0,,{\pos(540,1330)}À VIBRER.
+Dialogue: 0,0:00:25.77,0:00:25.86,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}Y {\alpha&HFF&}A {\alpha&HFF&}EU
+Dialogue: 0,0:00:25.86,0:00:25.94,Mot,,0,0,0,,{\pos(540,1330)}IL Y {\alpha&HFF&}A {\alpha&HFF&}EU
+Dialogue: 0,0:00:25.94,0:00:25.96,Mot,,0,0,0,,{\pos(540,1330)}IL Y A {\alpha&HFF&}EU
+Dialogue: 0,0:00:25.96,0:00:26.10,Mot,,0,0,0,,{\pos(540,1330)}IL Y A EU
+Dialogue: 0,0:00:26.08,0:00:26.18,Mot,,0,0,0,,{\pos(540,1330)}UN {\alpha&HFF&}MOUVEMENT.
+Dialogue: 0,0:00:26.18,0:00:26.83,Mot,,0,0,0,,{\pos(540,1330)}UN MOUVEMENT.
+Dialogue: 0,0:00:27.43,0:00:27.52,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}OUVRE {\alpha&HFF&}L'IMAGE,
+Dialogue: 0,0:00:27.52,0:00:27.74,Mot,,0,0,0,,{\pos(540,1330)}IL OUVRE {\alpha&HFF&}L'IMAGE,
+Dialogue: 0,0:00:27.74,0:00:28.15,Mot,,0,0,0,,{\pos(540,1330)}IL OUVRE L'IMAGE,
+Dialogue: 0,0:00:28.14,0:00:28.72,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}IL {\alpha&HFF&}VOIT {\alpha&HFF&}SA
+Dialogue: 0,0:00:28.72,0:00:28.80,Mot,,0,0,0,,{\pos(540,1330)}ET IL {\alpha&HFF&}VOIT {\alpha&HFF&}SA
+Dialogue: 0,0:00:28.80,0:00:28.92,Mot,,0,0,0,,{\pos(540,1330)}ET IL VOIT {\alpha&HFF&}SA
+Dialogue: 0,0:00:28.92,0:00:29.07,Mot,,0,0,0,,{\pos(540,1330)}ET IL VOIT SA
+Dialogue: 0,0:00:29.06,0:00:29.79,Mot,,0,0,0,,{\pos(540,1330)}CUISINE,
+Dialogue: 0,0:00:29.90,0:00:30.19,Mot,,0,0,0,,{\pos(540,1330)}COMPLÈTEMENT
+Dialogue: 0,0:00:30.18,0:00:30.83,Mot,,0,0,0,,{\pos(540,1330)}VIDE.
+Dialogue: 0,0:00:31.38,0:00:31.52,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}PUIS {\alpha&HFF&}LÀ...
+Dialogue: 0,0:00:31.52,0:00:31.58,Mot,,0,0,0,,{\pos(540,1330)}ET PUIS {\alpha&HFF&}LÀ...
+Dialogue: 0,0:00:31.58,0:00:32.13,Mot,,0,0,0,,{\pos(540,1330)}ET PUIS LÀ...
+Dialogue: 0,0:00:32.29,0:00:32.34,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}Y {\alpha&HFF&}A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:32.34,0:00:32.36,Mot,,0,0,0,,{\pos(540,1330)}IL Y {\alpha&HFF&}A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:32.36,0:00:32.45,Mot,,0,0,0,,{\pos(540,1330)}IL Y A {\alpha&HFF&}QUELQU'UN
+Dialogue: 0,0:00:32.45,0:00:32.67,Mot,,0,0,0,,{\pos(540,1330)}IL Y A QUELQU'UN
+Dialogue: 0,0:00:32.66,0:00:32.77,Mot,,0,0,0,,{\pos(540,1330)}QUI {\alpha&HFF&}TRAVERSE {\alpha&HFF&}LA
+Dialogue: 0,0:00:32.77,0:00:33.00,Mot,,0,0,0,,{\pos(540,1330)}QUI TRAVERSE {\alpha&HFF&}LA
+Dialogue: 0,0:00:33.00,0:00:33.19,Mot,,0,0,0,,{\pos(540,1330)}QUI TRAVERSE LA
+Dialogue: 0,0:00:33.18,0:00:33.77,Mot,,0,0,0,,{\pos(540,1330)}PIÈCE.
+Dialogue: 0,0:00:34.30,0:00:34.36,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}APPELLE {\alpha&HFF&}TOUT
+Dialogue: 0,0:00:34.36,0:00:34.56,Mot,,0,0,0,,{\pos(540,1330)}IL APPELLE {\alpha&HFF&}TOUT
+Dialogue: 0,0:00:34.56,0:00:34.70,Mot,,0,0,0,,{\pos(540,1330)}IL APPELLE TOUT
+Dialogue: 0,0:00:34.66,0:00:34.74,Mot,,0,0,0,,{\pos(540,1330)}DE {\alpha&HFF&}SUITE {\alpha&HFF&}LA
+Dialogue: 0,0:00:34.74,0:00:34.82,Mot,,0,0,0,,{\pos(540,1330)}DE SUITE {\alpha&HFF&}LA
+Dialogue: 0,0:00:34.82,0:00:35.01,Mot,,0,0,0,,{\pos(540,1330)}DE SUITE LA
+Dialogue: 0,0:00:35.00,0:00:35.18,Mot,,0,0,0,,{\pos(540,1330)}POLICE, {\alpha&HFF&}PARCE {\alpha&HFF&}QUE
+Dialogue: 0,0:00:35.18,0:00:35.38,Mot,,0,0,0,,{\pos(540,1330)}POLICE, PARCE {\alpha&HFF&}QUE
+Dialogue: 0,0:00:35.38,0:00:35.65,Mot,,0,0,0,,{\pos(540,1330)}POLICE, PARCE QUE
+Dialogue: 0,0:00:35.64,0:00:35.94,Mot,,0,0,0,,{\pos(540,1330)}QUELQU'UN {\alpha&HFF&}EST
+Dialogue: 0,0:00:35.94,0:00:36.19,Mot,,0,0,0,,{\pos(540,1330)}QUELQU'UN EST
+Dialogue: 0,0:00:36.18,0:00:36.34,Mot,,0,0,0,,{\pos(540,1330)}CHEZ {\alpha&HFF&}LUI, {\alpha&HFF&}EN {\alpha&HFF&}CE
+Dialogue: 0,0:00:36.34,0:00:36.85,Mot,,0,0,0,,{\pos(540,1330)}CHEZ LUI, {\alpha&HFF&}EN {\alpha&HFF&}CE
+Dialogue: 0,0:00:36.85,0:00:36.90,Mot,,0,0,0,,{\pos(540,1330)}CHEZ LUI, EN {\alpha&HFF&}CE
+Dialogue: 0,0:00:36.90,0:00:37.05,Mot,,0,0,0,,{\pos(540,1330)}CHEZ LUI, EN CE
+Dialogue: 0,0:00:37.04,0:00:37.18,Mot,,0,0,0,,{\pos(540,1330)}MOMENT {\alpha&HFF&}MÊME.
+Dialogue: 0,0:00:37.18,0:00:37.83,Mot,,0,0,0,,{\pos(540,1330)}MOMENT MÊME.
+Dialogue: 0,0:00:38.33,0:00:38.54,Mot,,0,0,0,,{\pos(540,1330)}SAUF {\alpha&HFF&}QUE, {\alpha&HFF&}QUAND
+Dialogue: 0,0:00:38.54,0:00:38.68,Mot,,0,0,0,,{\pos(540,1330)}SAUF QUE, {\alpha&HFF&}QUAND
+Dialogue: 0,0:00:38.68,0:00:38.93,Mot,,0,0,0,,{\pos(540,1330)}SAUF QUE, QUAND
+Dialogue: 0,0:00:38.92,0:00:39.08,Mot,,0,0,0,,{\pos(540,1330)}LES {\alpha&HFF&}POLICIERS
+Dialogue: 0,0:00:39.08,0:00:39.37,Mot,,0,0,0,,{\pos(540,1330)}LES POLICIERS
+Dialogue: 0,0:00:39.36,0:00:40.01,Mot,,0,0,0,,{\pos(540,1330)}ARRIVENT,
+Dialogue: 0,0:00:40.24,0:00:40.30,Mot,,0,0,0,,{\pos(540,1330)}TOUT {\alpha&HFF&}EST {\alpha&HFF&}ENCORE
+Dialogue: 0,0:00:40.30,0:00:40.46,Mot,,0,0,0,,{\pos(540,1330)}TOUT EST {\alpha&HFF&}ENCORE
+Dialogue: 0,0:00:40.46,0:00:40.67,Mot,,0,0,0,,{\pos(540,1330)}TOUT EST ENCORE
+Dialogue: 0,0:00:40.66,0:00:40.90,Mot,,0,0,0,,{\pos(540,1330)}FERMÉ {\alpha&HFF&}À {\alpha&HFF&}CLÉ.
+Dialogue: 0,0:00:40.90,0:00:41.03,Mot,,0,0,0,,{\pos(540,1330)}FERMÉ À {\alpha&HFF&}CLÉ.
+Dialogue: 0,0:00:41.03,0:00:41.55,Mot,,0,0,0,,{\pos(540,1330)}FERMÉ À CLÉ.
+Dialogue: 0,0:00:41.98,0:00:42.30,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE {\alpha&HFF&}N'EST
+Dialogue: 0,0:00:42.30,0:00:42.47,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE N'EST
+Dialogue: 0,0:00:42.46,0:00:43.23,Mot,,0,0,0,,{\pos(540,1330)}RESSORTI.
+Dialogue: 0,0:00:43.68,0:00:43.74,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}ÇA, {\alpha&HFF&}ÇA {\alpha&HFF&}VEUT
+Dialogue: 0,0:00:43.74,0:00:43.98,Mot,,0,0,0,,{\pos(540,1330)}ET ÇA, {\alpha&HFF&}ÇA {\alpha&HFF&}VEUT
+Dialogue: 0,0:00:43.98,0:00:44.12,Mot,,0,0,0,,{\pos(540,1330)}ET ÇA, ÇA VEUT
+Dialogue: 0,0:00:44.08,0:00:44.20,Mot,,0,0,0,,{\pos(540,1330)}DIRE {\alpha&HFF&}QUE {\alpha&HFF&}CETTE
+Dialogue: 0,0:00:44.20,0:00:44.30,Mot,,0,0,0,,{\pos(540,1330)}DIRE QUE {\alpha&HFF&}CETTE
+Dialogue: 0,0:00:44.30,0:00:44.48,Mot,,0,0,0,,{\pos(540,1330)}DIRE QUE CETTE
+Dialogue: 0,0:00:44.47,0:00:44.76,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE {\alpha&HFF&}EST
+Dialogue: 0,0:00:44.76,0:00:44.99,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE EST
+Dialogue: 0,0:00:44.98,0:00:45.30,Mot,,0,0,0,,{\pos(540,1330)}TOUJOURS {\alpha&HFF&}À
+Dialogue: 0,0:00:45.30,0:00:45.47,Mot,,0,0,0,,{\pos(540,1330)}TOUJOURS À
+Dialogue: 0,0:00:45.46,0:00:46.13,Mot,,0,0,0,,{\pos(540,1330)}L'INTÉRIEUR.
+Dialogue: 0,0:00:46.67,0:00:46.80,Mot,,0,0,0,,{\pos(540,1330)}ALORS {\alpha&HFF&}ILS
+Dialogue: 0,0:00:46.80,0:00:46.94,Mot,,0,0,0,,{\pos(540,1330)}ALORS ILS
+Dialogue: 0,0:00:46.92,0:00:47.08,Mot,,0,0,0,,{\pos(540,1330)}FOUILLENT {\alpha&HFF&}LA
+Dialogue: 0,0:00:47.08,0:00:47.22,Mot,,0,0,0,,{\pos(540,1330)}FOUILLENT LA
+Dialogue: 0,0:00:47.21,0:00:47.52,Mot,,0,0,0,,{\pos(540,1330)}CUISINE, {\alpha&HFF&}ET {\alpha&HFF&}IL
+Dialogue: 0,0:00:47.52,0:00:48.10,Mot,,0,0,0,,{\pos(540,1330)}CUISINE, ET {\alpha&HFF&}IL
+Dialogue: 0,0:00:48.10,0:00:48.24,Mot,,0,0,0,,{\pos(540,1330)}CUISINE, ET IL
+Dialogue: 0,0:00:48.20,0:00:48.26,Mot,,0,0,0,,{\pos(540,1330)}N'Y A {\alpha&HFF&}RIEN.
+Dialogue: 0,0:00:48.26,0:00:48.79,Mot,,0,0,0,,{\pos(540,1330)}N'Y A RIEN.
+Dialogue: 0,0:00:49.10,0:00:49.24,Mot,,0,0,0,,{\pos(540,1330)}RIEN {\alpha&HFF&}NON {\alpha&HFF&}PLUS
+Dialogue: 0,0:00:49.24,0:00:49.32,Mot,,0,0,0,,{\pos(540,1330)}RIEN NON {\alpha&HFF&}PLUS
+Dialogue: 0,0:00:49.32,0:00:49.46,Mot,,0,0,0,,{\pos(540,1330)}RIEN NON PLUS
+Dialogue: 0,0:00:49.44,0:00:49.54,Mot,,0,0,0,,{\pos(540,1330)}DANS {\alpha&HFF&}LA {\alpha&HFF&}SALLE {\alpha&HFF&}DE
+Dialogue: 0,0:00:49.54,0:00:49.64,Mot,,0,0,0,,{\pos(540,1330)}DANS LA {\alpha&HFF&}SALLE {\alpha&HFF&}DE
+Dialogue: 0,0:00:49.64,0:00:49.76,Mot,,0,0,0,,{\pos(540,1330)}DANS LA SALLE {\alpha&HFF&}DE
+Dialogue: 0,0:00:49.76,0:00:49.90,Mot,,0,0,0,,{\pos(540,1330)}DANS LA SALLE DE
+Dialogue: 0,0:00:49.84,0:00:50.39,Mot,,0,0,0,,{\pos(540,1330)}BAINS.
+Dialogue: 0,0:00:50.38,0:00:50.98,Mot,,0,0,0,,{\pos(540,1330)}NI {\alpha&HFF&}SOUS {\alpha&HFF&}LE {\alpha&HFF&}LIT.
+Dialogue: 0,0:00:50.98,0:00:51.12,Mot,,0,0,0,,{\pos(540,1330)}NI SOUS {\alpha&HFF&}LE {\alpha&HFF&}LIT.
+Dialogue: 0,0:00:51.12,0:00:51.21,Mot,,0,0,0,,{\pos(540,1330)}NI SOUS LE {\alpha&HFF&}LIT.
+Dialogue: 0,0:00:51.21,0:00:51.67,Mot,,0,0,0,,{\pos(540,1330)}NI SOUS LE LIT.
+Dialogue: 0,0:00:51.96,0:00:52.00,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}NE {\alpha&HFF&}RESTE {\alpha&HFF&}PLUS
+Dialogue: 0,0:00:52.00,0:00:52.10,Mot,,0,0,0,,{\pos(540,1330)}IL NE {\alpha&HFF&}RESTE {\alpha&HFF&}PLUS
+Dialogue: 0,0:00:52.10,0:00:52.22,Mot,,0,0,0,,{\pos(540,1330)}IL NE RESTE {\alpha&HFF&}PLUS
+Dialogue: 0,0:00:52.22,0:00:52.36,Mot,,0,0,0,,{\pos(540,1330)}IL NE RESTE PLUS
+Dialogue: 0,0:00:52.34,0:00:52.50,Mot,,0,0,0,,{\pos(540,1330)}QU'UN {\alpha&HFF&}SEUL
+Dialogue: 0,0:00:52.50,0:00:52.65,Mot,,0,0,0,,{\pos(540,1330)}QU'UN SEUL
+Dialogue: 0,0:00:52.64,0:00:53.20,Mot,,0,0,0,,{\pos(540,1330)}ENDROIT :
+Dialogue: 0,0:00:53.19,0:00:53.42,Mot,,0,0,0,,{\pos(540,1330)}LE {\alpha&HFF&}PLACARD {\alpha&HFF&}DE {\alpha&HFF&}LA
+Dialogue: 0,0:00:53.42,0:00:53.74,Mot,,0,0,0,,{\pos(540,1330)}LE PLACARD {\alpha&HFF&}DE {\alpha&HFF&}LA
+Dialogue: 0,0:00:53.74,0:00:53.84,Mot,,0,0,0,,{\pos(540,1330)}LE PLACARD DE {\alpha&HFF&}LA
+Dialogue: 0,0:00:53.84,0:00:53.98,Mot,,0,0,0,,{\pos(540,1330)}LE PLACARD DE LA
+Dialogue: 0,0:00:53.96,0:00:54.25,Mot,,0,0,0,,{\pos(540,1330)}CHAMBRE.
+Dialogue: 0,0:00:54.24,0:00:54.80,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}EST {\alpha&HFF&}TELLEMENT
+Dialogue: 0,0:00:54.80,0:00:54.97,Mot,,0,0,0,,{\pos(540,1330)}IL EST {\alpha&HFF&}TELLEMENT
+Dialogue: 0,0:00:54.97,0:00:55.17,Mot,,0,0,0,,{\pos(540,1330)}IL EST TELLEMENT
+Dialogue: 0,0:00:55.16,0:00:55.42,Mot,,0,0,0,,{\pos(540,1330)}PETIT {\alpha&HFF&}QUE
+Dialogue: 0,0:00:55.42,0:00:55.57,Mot,,0,0,0,,{\pos(540,1330)}PETIT QUE
+Dialogue: 0,0:00:55.56,0:00:55.90,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE {\alpha&HFF&}N'Y
+Dialogue: 0,0:00:55.90,0:00:56.07,Mot,,0,0,0,,{\pos(540,1330)}PERSONNE N'Y
+Dialogue: 0,0:00:56.06,0:00:56.16,Mot,,0,0,0,,{\pos(540,1330)}AVAIT {\alpha&HFF&}PENSÉ.
+Dialogue: 0,0:00:56.16,0:00:56.85,Mot,,0,0,0,,{\pos(540,1330)}AVAIT PENSÉ.
+Dialogue: 0,0:00:57.41,0:00:57.50,Mot,,0,0,0,,{\pos(540,1330)}UN {\alpha&HFF&}POLICIER
+Dialogue: 0,0:00:57.50,0:00:57.79,Mot,,0,0,0,,{\pos(540,1330)}UN POLICIER
+Dialogue: 0,0:00:57.78,0:00:58.59,Mot,,0,0,0,,{\pos(540,1330)}S'APPROCHE,
+Dialogue: 0,0:00:58.61,0:00:58.69,Mot,,0,0,0,,{\pos(540,1330)}IL {\alpha&HFF&}POSE {\alpha&HFF&}LA {\alpha&HFF&}MAIN
+Dialogue: 0,0:00:58.69,0:00:58.78,Mot,,0,0,0,,{\pos(540,1330)}IL POSE {\alpha&HFF&}LA {\alpha&HFF&}MAIN
+Dialogue: 0,0:00:58.78,0:00:58.88,Mot,,0,0,0,,{\pos(540,1330)}IL POSE LA {\alpha&HFF&}MAIN
+Dialogue: 0,0:00:58.88,0:00:59.02,Mot,,0,0,0,,{\pos(540,1330)}IL POSE LA MAIN
+Dialogue: 0,0:00:58.96,0:00:59.08,Mot,,0,0,0,,{\pos(540,1330)}SUR {\alpha&HFF&}LA {\alpha&HFF&}PORTE...
+Dialogue: 0,0:00:59.08,0:00:59.18,Mot,,0,0,0,,{\pos(540,1330)}SUR LA {\alpha&HFF&}PORTE...
+Dialogue: 0,0:00:59.18,0:00:59.75,Mot,,0,0,0,,{\pos(540,1330)}SUR LA PORTE...
+Dialogue: 0,0:01:00.19,0:01:00.24,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}IL {\alpha&HFF&}LA {\alpha&HFF&}FAIT
+Dialogue: 0,0:01:00.24,0:01:00.34,Mot,,0,0,0,,{\pos(540,1330)}ET IL {\alpha&HFF&}LA {\alpha&HFF&}FAIT
+Dialogue: 0,0:01:00.34,0:01:00.44,Mot,,0,0,0,,{\pos(540,1330)}ET IL LA {\alpha&HFF&}FAIT
+Dialogue: 0,0:01:00.44,0:01:00.58,Mot,,0,0,0,,{\pos(540,1330)}ET IL LA FAIT
+Dialogue: 0,0:01:00.54,0:01:01.04,Mot,,0,0,0,,{\pos(540,1330)}GLISSER, {\alpha&HFF&}TOUT
+Dialogue: 0,0:01:01.04,0:01:01.18,Mot,,0,0,0,,{\pos(540,1330)}GLISSER, TOUT
+Dialogue: 0,0:01:01.12,0:01:01.91,Mot,,0,0,0,,{\pos(540,1330)}DOUCEMENT.
+Dialogue: 0,0:01:02.48,0:01:02.55,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}ET {\alpha&HFF&}{\c&H2626D8&}DANS {\alpha&HFF&}{\c&H2626D8&}LE
+Dialogue: 0,0:01:02.55,0:01:02.62,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}ET {\c&H2626D8&}DANS {\alpha&HFF&}{\c&H2626D8&}LE
+Dialogue: 0,0:01:02.62,0:01:02.76,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}ET {\c&H2626D8&}DANS {\c&H2626D8&}LE
+Dialogue: 0,0:01:02.74,0:01:03.43,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}NOIR...
+Dialogue: 0,0:01:03.46,0:01:03.94,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}IL {\alpha&HFF&}{\c&H2626D8&}Y {\alpha&HFF&}{\c&H2626D8&}A {\alpha&HFF&}{\c&H2626D8&}DEUX
+Dialogue: 0,0:01:03.94,0:01:04.00,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}IL {\c&H2626D8&}Y {\alpha&HFF&}{\c&H2626D8&}A {\alpha&HFF&}{\c&H2626D8&}DEUX
+Dialogue: 0,0:01:04.00,0:01:04.03,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}IL {\c&H2626D8&}Y {\c&H2626D8&}A {\alpha&HFF&}{\c&H2626D8&}DEUX
+Dialogue: 0,0:01:04.03,0:01:04.23,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}IL {\c&H2626D8&}Y {\c&H2626D8&}A {\c&H2626D8&}DEUX
+Dialogue: 0,0:01:04.22,0:01:04.46,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}YEUX {\alpha&HFF&}{\c&H2626D8&}QUI {\alpha&HFF&}{\c&H2626D8&}LE
+Dialogue: 0,0:01:04.46,0:01:04.61,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}YEUX {\c&H2626D8&}QUI {\alpha&HFF&}{\c&H2626D8&}LE
+Dialogue: 0,0:01:04.61,0:01:04.75,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}YEUX {\c&H2626D8&}QUI {\c&H2626D8&}LE
+Dialogue: 0,0:01:04.70,0:01:05.43,Mot,,0,0,0,,{\pos(540,1330)}{\c&H2626D8&}REGARDENT.
+Dialogue: 0,0:01:05.95,0:01:06.08,Mot,,0,0,0,,{\pos(540,1330)}C'EST {\alpha&HFF&}UNE {\alpha&HFF&}FEMME,
+Dialogue: 0,0:01:06.08,0:01:06.22,Mot,,0,0,0,,{\pos(540,1330)}C'EST UNE {\alpha&HFF&}FEMME,
+Dialogue: 0,0:01:06.22,0:01:06.77,Mot,,0,0,0,,{\pos(540,1330)}C'EST UNE FEMME,
+Dialogue: 0,0:01:06.76,0:01:07.89,Mot,,0,0,0,,{\pos(540,1330)}RECROQUEVILLÉE,
+Dialogue: 0,0:01:07.88,0:01:07.92,Mot,,0,0,0,,{\pos(540,1330)}QUI {\alpha&HFF&}NE {\alpha&HFF&}FAIT {\alpha&HFF&}PAS
+Dialogue: 0,0:01:07.92,0:01:08.03,Mot,,0,0,0,,{\pos(540,1330)}QUI NE {\alpha&HFF&}FAIT {\alpha&HFF&}PAS
+Dialogue: 0,0:01:08.03,0:01:08.10,Mot,,0,0,0,,{\pos(540,1330)}QUI NE FAIT {\alpha&HFF&}PAS
+Dialogue: 0,0:01:08.10,0:01:08.25,Mot,,0,0,0,,{\pos(540,1330)}QUI NE FAIT PAS
+Dialogue: 0,0:01:08.24,0:01:08.40,Mot,,0,0,0,,{\pos(540,1330)}UN {\alpha&HFF&}BRUIT.
+Dialogue: 0,0:01:08.40,0:01:09.01,Mot,,0,0,0,,{\pos(540,1330)}UN BRUIT.
+Dialogue: 0,0:01:09.40,0:01:09.44,Mot,,0,0,0,,{\pos(540,1330)}ELLE {\alpha&HFF&}S'ÉTAIT
+Dialogue: 0,0:01:09.44,0:01:09.65,Mot,,0,0,0,,{\pos(540,1330)}ELLE S'ÉTAIT
+Dialogue: 0,0:01:09.64,0:01:10.00,Mot,,0,0,0,,{\pos(540,1330)}INSTALLÉE {\alpha&HFF&}LÀ,
+Dialogue: 0,0:01:10.00,0:01:10.47,Mot,,0,0,0,,{\pos(540,1330)}INSTALLÉE LÀ,
+Dialogue: 0,0:01:10.46,0:01:10.65,Mot,,0,0,0,,{\pos(540,1330)}AVEC {\alpha&HFF&}UN {\alpha&HFF&}PETIT
+Dialogue: 0,0:01:10.65,0:01:10.81,Mot,,0,0,0,,{\pos(540,1330)}AVEC UN {\alpha&HFF&}PETIT
+Dialogue: 0,0:01:10.81,0:01:10.95,Mot,,0,0,0,,{\pos(540,1330)}AVEC UN PETIT
+Dialogue: 0,0:01:10.90,0:01:11.20,Mot,,0,0,0,,{\pos(540,1330)}MATELAS {\alpha&HFF&}ET {\alpha&HFF&}DES
+Dialogue: 0,0:01:11.20,0:01:11.32,Mot,,0,0,0,,{\pos(540,1330)}MATELAS ET {\alpha&HFF&}DES
+Dialogue: 0,0:01:11.32,0:01:11.46,Mot,,0,0,0,,{\pos(540,1330)}MATELAS ET DES
+Dialogue: 0,0:01:11.40,0:01:11.68,Mot,,0,0,0,,{\pos(540,1330)}BOUTEILLES {\alpha&HFF&}D'EAU.
+Dialogue: 0,0:01:11.68,0:01:12.17,Mot,,0,0,0,,{\pos(540,1330)}BOUTEILLES D'EAU.
+Dialogue: 0,0:01:12.67,0:01:12.70,Mot,,0,0,0,,{\pos(540,1330)}MAIS {\alpha&HFF&}LE {\alpha&HFF&}PIRE,
+Dialogue: 0,0:01:12.70,0:01:12.89,Mot,,0,0,0,,{\pos(540,1330)}MAIS LE {\alpha&HFF&}PIRE,
+Dialogue: 0,0:01:12.89,0:01:13.47,Mot,,0,0,0,,{\pos(540,1330)}MAIS LE PIRE,
+Dialogue: 0,0:01:13.49,0:01:13.62,Mot,,0,0,0,,{\pos(540,1330)}C'EST {\alpha&HFF&}CE {\alpha&HFF&}QU'ELLE
+Dialogue: 0,0:01:13.62,0:01:13.71,Mot,,0,0,0,,{\pos(540,1330)}C'EST CE {\alpha&HFF&}QU'ELLE
+Dialogue: 0,0:01:13.71,0:01:13.85,Mot,,0,0,0,,{\pos(540,1330)}C'EST CE QU'ELLE
+Dialogue: 0,0:01:13.80,0:01:13.98,Mot,,0,0,0,,{\pos(540,1330)}AVOUE {\alpha&HFF&}ENSUITE.
+Dialogue: 0,0:01:13.98,0:01:14.67,Mot,,0,0,0,,{\pos(540,1330)}AVOUE ENSUITE.
+Dialogue: 0,0:01:15.13,0:01:15.20,Mot,,0,0,0,,{\pos(540,1330)}ELLE {\alpha&HFF&}N'EST {\alpha&HFF&}PAS
+Dialogue: 0,0:01:15.20,0:01:15.38,Mot,,0,0,0,,{\pos(540,1330)}ELLE N'EST {\alpha&HFF&}PAS
+Dialogue: 0,0:01:15.38,0:01:15.52,Mot,,0,0,0,,{\pos(540,1330)}ELLE N'EST PAS
+Dialogue: 0,0:01:15.46,0:01:15.78,Mot,,0,0,0,,{\pos(540,1330)}ENTRÉE {\alpha&HFF&}CE
+Dialogue: 0,0:01:15.78,0:01:16.05,Mot,,0,0,0,,{\pos(540,1330)}ENTRÉE CE
+Dialogue: 0,0:01:16.04,0:01:16.81,Mot,,0,0,0,,{\pos(540,1330)}JOUR-LÀ.
+Dialogue: 0,0:01:17.36,0:01:17.42,Mot,,0,0,0,,{\pos(540,1330)}EN {\alpha&HFF&}FAIT, {\alpha&HFF&}ELLE {\alpha&HFF&}VIT
+Dialogue: 0,0:01:17.42,0:01:17.69,Mot,,0,0,0,,{\pos(540,1330)}EN FAIT, {\alpha&HFF&}ELLE {\alpha&HFF&}VIT
+Dialogue: 0,0:01:17.69,0:01:17.84,Mot,,0,0,0,,{\pos(540,1330)}EN FAIT, ELLE {\alpha&HFF&}VIT
+Dialogue: 0,0:01:17.84,0:01:17.99,Mot,,0,0,0,,{\pos(540,1330)}EN FAIT, ELLE VIT
+Dialogue: 0,0:01:17.98,0:01:18.24,Mot,,0,0,0,,{\pos(540,1330)}ICI {\alpha&HFF&}DEPUIS {\alpha&HFF&}UN {\alpha&HFF&}AN.
+Dialogue: 0,0:01:18.24,0:01:18.48,Mot,,0,0,0,,{\pos(540,1330)}ICI DEPUIS {\alpha&HFF&}UN {\alpha&HFF&}AN.
+Dialogue: 0,0:01:18.48,0:01:18.76,Mot,,0,0,0,,{\pos(540,1330)}ICI DEPUIS UN {\alpha&HFF&}AN.
+Dialogue: 0,0:01:18.76,0:01:19.35,Mot,,0,0,0,,{\pos(540,1330)}ICI DEPUIS UN AN.
+Dialogue: 0,0:01:20.01,0:01:20.37,Mot,,0,0,0,,{\pos(540,1330)}PENDANT {\alpha&HFF&}UN {\alpha&HFF&}AN,
+Dialogue: 0,0:01:20.37,0:01:20.46,Mot,,0,0,0,,{\pos(540,1330)}PENDANT UN {\alpha&HFF&}AN,
+Dialogue: 0,0:01:20.46,0:01:21.07,Mot,,0,0,0,,{\pos(540,1330)}PENDANT UN AN,
+Dialogue: 0,0:01:21.10,0:01:21.16,Mot,,0,0,0,,{\pos(540,1330)}ELLE {\alpha&HFF&}A {\alpha&HFF&}DORMI {\alpha&HFF&}À
+Dialogue: 0,0:01:21.16,0:01:21.30,Mot,,0,0,0,,{\pos(540,1330)}ELLE A {\alpha&HFF&}DORMI {\alpha&HFF&}À
+Dialogue: 0,0:01:21.30,0:01:21.52,Mot,,0,0,0,,{\pos(540,1330)}ELLE A DORMI {\alpha&HFF&}À
+Dialogue: 0,0:01:21.52,0:01:21.74,Mot,,0,0,0,,{\pos(540,1330)}ELLE A DORMI À
+Dialogue: 0,0:01:21.73,0:01:21.96,Mot,,0,0,0,,{\pos(540,1330)}QUELQUES {\alpha&HFF&}MÈTRES
+Dialogue: 0,0:01:21.96,0:01:22.19,Mot,,0,0,0,,{\pos(540,1330)}QUELQUES MÈTRES
+Dialogue: 0,0:01:22.18,0:01:22.28,Mot,,0,0,0,,{\pos(540,1330)}DE {\alpha&HFF&}LUI,
+Dialogue: 0,0:01:22.28,0:01:22.83,Mot,,0,0,0,,{\pos(540,1330)}DE LUI,
+Dialogue: 0,0:01:22.83,0:01:22.98,Mot,,0,0,0,,{\pos(540,1330)}SANS {\alpha&HFF&}QU'IL {\alpha&HFF&}S'EN
+Dialogue: 0,0:01:22.98,0:01:23.14,Mot,,0,0,0,,{\pos(540,1330)}SANS QU'IL {\alpha&HFF&}S'EN
+Dialogue: 0,0:01:23.14,0:01:23.28,Mot,,0,0,0,,{\pos(540,1330)}SANS QU'IL S'EN
+Dialogue: 0,0:01:23.24,0:01:23.46,Mot,,0,0,0,,{\pos(540,1330)}RENDE {\alpha&HFF&}COMPTE.
+Dialogue: 0,0:01:23.46,0:01:23.99,Mot,,0,0,0,,{\pos(540,1330)}RENDE COMPTE.
+Dialogue: 0,0:01:24.37,0:01:24.44,Mot,,0,0,0,,{\pos(540,1330)}ÇA {\alpha&HFF&}S'EST {\alpha&HFF&}PASSÉ {\alpha&HFF&}AU
+Dialogue: 0,0:01:24.44,0:01:24.58,Mot,,0,0,0,,{\pos(540,1330)}ÇA S'EST {\alpha&HFF&}PASSÉ {\alpha&HFF&}AU
+Dialogue: 0,0:01:24.58,0:01:24.72,Mot,,0,0,0,,{\pos(540,1330)}ÇA S'EST PASSÉ {\alpha&HFF&}AU
+Dialogue: 0,0:01:24.72,0:01:24.86,Mot,,0,0,0,,{\pos(540,1330)}ÇA S'EST PASSÉ AU
+Dialogue: 0,0:01:24.80,0:01:25.04,Mot,,0,0,0,,{\pos(540,1330)}JAPON, {\alpha&HFF&}EN {\alpha&HFF&}2008,
+Dialogue: 0,0:01:25.04,0:01:25.36,Mot,,0,0,0,,{\pos(540,1330)}JAPON, EN {\alpha&HFF&}2008,
+Dialogue: 0,0:01:25.36,0:01:25.99,Mot,,0,0,0,,{\pos(540,1330)}JAPON, EN 2008,
+Dialogue: 0,0:01:25.98,0:01:26.68,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}CE {\alpha&HFF&}N'EST {\alpha&HFF&}PAS
+Dialogue: 0,0:01:26.68,0:01:26.89,Mot,,0,0,0,,{\pos(540,1330)}ET CE {\alpha&HFF&}N'EST {\alpha&HFF&}PAS
+Dialogue: 0,0:01:26.89,0:01:26.97,Mot,,0,0,0,,{\pos(540,1330)}ET CE N'EST {\alpha&HFF&}PAS
+Dialogue: 0,0:01:26.97,0:01:27.11,Mot,,0,0,0,,{\pos(540,1330)}ET CE N'EST PAS
+Dialogue: 0,0:01:27.02,0:01:27.18,Mot,,0,0,0,,{\pos(540,1330)}UNE {\alpha&HFF&}LÉGENDE.
+Dialogue: 0,0:01:27.18,0:01:27.89,Mot,,0,0,0,,{\pos(540,1330)}UNE LÉGENDE.
+Dialogue: 0,0:01:28.60,0:01:28.66,Mot,,0,0,0,,{\pos(540,1330)}ET {\alpha&HFF&}TOI...
+Dialogue: 0,0:01:28.66,0:01:29.25,Mot,,0,0,0,,{\pos(540,1330)}ET TOI...
+Dialogue: 0,0:01:29.86,0:01:29.94,Mot,,0,0,0,,{\pos(540,1330)}LA {\alpha&HFF&}DERNIÈRE {\alpha&HFF&}FOIS
+Dialogue: 0,0:01:29.94,0:01:30.10,Mot,,0,0,0,,{\pos(540,1330)}LA DERNIÈRE {\alpha&HFF&}FOIS
+Dialogue: 0,0:01:30.10,0:01:30.27,Mot,,0,0,0,,{\pos(540,1330)}LA DERNIÈRE FOIS
+Dialogue: 0,0:01:30.26,0:01:30.36,Mot,,0,0,0,,{\pos(540,1330)}QUE {\alpha&HFF&}TU {\alpha&HFF&}AS {\alpha&HFF&}REGARDÉ
+Dialogue: 0,0:01:30.36,0:01:30.38,Mot,,0,0,0,,{\pos(540,1330)}QUE TU {\alpha&HFF&}AS {\alpha&HFF&}REGARDÉ
+Dialogue: 0,0:01:30.38,0:01:30.44,Mot,,0,0,0,,{\pos(540,1330)}QUE TU AS {\alpha&HFF&}REGARDÉ
+Dialogue: 0,0:01:30.44,0:01:30.65,Mot,,0,0,0,,{\pos(540,1330)}QUE TU AS REGARDÉ
+Dialogue: 0,0:01:30.64,0:01:30.72,Mot,,0,0,0,,{\pos(540,1330)}DANS {\alpha&HFF&}TON {\alpha&HFF&}PLACARD,
+Dialogue: 0,0:01:30.72,0:01:30.84,Mot,,0,0,0,,{\pos(540,1330)}DANS TON {\alpha&HFF&}PLACARD,
+Dialogue: 0,0:01:30.84,0:01:31.61,Mot,,0,0,0,,{\pos(540,1330)}DANS TON PLACARD,
+Dialogue: 0,0:01:31.88,0:01:32.02,Mot,,0,0,0,,{\pos(540,1330)}C'ÉTAIT {\alpha&HFF&}QUAND ?
+Dialogue: 0,0:01:32.02,0:01:32.57,Mot,,0,0,0,,{\pos(540,1330)}C'ÉTAIT QUAND ?
