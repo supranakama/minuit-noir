@@ -1,0 +1,4 @@
+s3_cave 410s code 0
+s3_visage 409s code 0
+s3_vide 409s code 0
+s3_apparition 808s code 0
