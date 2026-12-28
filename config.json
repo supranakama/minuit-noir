@@ -1,0 +1,29 @@
+{
+  "fuseau": "Europe/Paris",
+  "heures": [
+    "12:30",
+    "18:30",
+    "21:30"
+  ],
+  "tags": "#histoirevraie #horreur #paranormal #animation3d #pourtoi",
+  "credit": "",
+  "duree_min": 63,
+  "largeur_3d": 720,
+  "publication": "automatic",
+  "etiquette_ia": true,
+  "voix": {
+    "voix_gemini": "Charon",
+    "modeles_gemini": [
+      "gemini-3.8-flash-tts",
+      "gemini-3.8-flash-lite-tts",
+      "gemini-3.1-flash-tts-preview"
+    ],
+    "voix_kyutai": "estelle",
+    "style": "a grave, unsettling horror storyteller speaking French, lips almost touching the microphone: deep, low and restrained, as if afraid of being overheard, slow dread that tightens line after line, sudden cold intensity on the shocking moments, real pauses before revelations, breathy whispers, natural human delivery, never cheerful, never like an announcer"
+  },
+  "modeles_texte": [
+    "gemini-flash-latest",
+    "gemini-3.5-flash",
+    "gemini-3.1-flash-lite"
+  ]
+}
