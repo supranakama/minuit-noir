@@ -11,14 +11,13 @@ R = Path(__file__).resolve().parent.parent
 CFG = json.loads((R / "config.json").read_text(encoding="utf-8")); ETAT = R / "etat.json"; LOTS = CFG.get("machines_par_video", 6)
 
 
-def creneaux(maintenant, dernier, cfg, marge=14, horizon=60):
-    tz = ZoneInfo(cfg["fuseau"]); mini = maintenant + timedelta(hours=marge); out, jour = [], maintenant.astimezone(tz).date()
-    if dernier: mini = max(mini, dernier + timedelta(minutes=1))
-    for j in range(6):
-        for h in sorted(cfg["heures"]):
-            hh, mm = map(int, h.split(":")); d = datetime(jour.year, jour.month, jour.day, hh, mm, tzinfo=tz) + timedelta(days=j); d = d.astimezone(timezone.utc)
-            if mini <= d <= maintenant + timedelta(hours=horizon): out.append(d)
-    return out[:len(cfg["heures"])]
+def creneaux(maintenant, dernier, cfg):
+    """Toujours la veille pour le lendemain : les heures de demain (fuseau de config.json) qui ne sont pas déjà prises."""
+    tz = ZoneInfo(cfg["fuseau"]); j = maintenant.astimezone(tz).date() + timedelta(days=1); out = []
+    for h in sorted(cfg["heures"]):
+        hh, mm = map(int, h.split(":")); d = datetime(j.year, j.month, j.day, hh, mm, tzinfo=tz).astimezone(timezone.utc)
+        if d > maintenant + timedelta(hours=2) and (not dernier or d > dernier): out.append(d)
+    return out
 
 
 def donner(**v):
