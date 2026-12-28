@@ -1,0 +1,18 @@
+titre: La baby-sitter
+tags: #babysitter #clown
+---
+maison | avance | femme:dos | | Je gardais deux enfants, dans une grande maison isolée.
+chambre | avance | fille:couche | | À vingt-deux heures, ils dormaient. Tout était calme.
+couloir | travelling | femme | | Il y avait juste une chose qui me gênait. La statue, dans le couloir.
+couloir | subjectif | sourire@fond | neon | Un homme en costume noir, grandeur nature, avec un sourire énorme.
+telephone | avance | | sonnerie | J'ai appelé les parents. J'ai demandé si je pouvais la couvrir avec un drap.
+couloir | gros | femme | | Il y a eu un long silence.
+couloir | contre | femme:peur | coeur | Le père a dit : prenez les enfants. Sortez de la maison. Tout de suite.
+couloir | recule | femme:peur | tremble | Nous n'avons pas de statue.
+couloir | avance | | neon, souffle | J'ai regardé vers le fond du couloir. Il n'y avait plus personne.
+chambre | travelling | femme:fuit | pas, tremble | J'ai couru dans la chambre des petits.
+chambre | gros | fille:peur | | La plus grande était assise. Elle m'a dit : il vient toutes les nuits.
+chambre | plongee | femme:peur, fille:assis | neon | Il reste immobile, et il attend qu'on ferme les yeux.
+chambre | orbite | femme:peur | coeur | J'ai demandé où il était maintenant.
+chambre | contre | fille:assis | porte, grince | Elle a montré l'armoire, tout doucement.
+chambre | zoomchoc | sourire:penche@special | choc, cri | Et cette fois, il a bougé.

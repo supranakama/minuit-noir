@@ -1,0 +1,17 @@
+titre: Elle dort sous mon lit
+tags: #lit #enfant
+---
+chambre | avance | garcon:couche | | Mon fils de six ans refuse de dormir depuis trois nuits.
+chambre | gros | garcon:assis | | Il dit qu'une dame respire sous son lit.
+chambre | plongee | homme@cote, garcon:assis | | Alors ce soir, pour le rassurer, je suis venu vérifier.
+chambre | contre | homme:peur | lampe | Je me suis mis à genoux, avec la lampe du téléphone.
+chambre | subjectif | | lampe, coeur | Il n'y avait rien. Juste de la poussière, et une vieille chaussure.
+chambre | gros | homme | | J'ai souri. J'ai dit : tu vois, il n'y a personne.
+chambre | orbite | garcon:assis | neon | Il ne m'a pas répondu. Il regardait le plafond.
+chambre | gros | garcon:peur | souffle | Il a chuchoté : elle est sortie quand tu t'es baissé.
+chambre | recule | homme:peur | neon, coeur | J'ai senti un souffle froid, juste derrière ma nuque.
+chambre | monstre | homme, dame@fond | neon | Dans le reflet de la fenêtre, une femme se tenait dans l'angle.
+chambre | travelling | homme:fuit | tremble | J'ai pris mon fils dans mes bras et j'ai couru.
+maison | avance | homme:dos | pas | Dehors, je l'ai serré très fort. Il était glacé.
+telephone | avance | | sonnerie | Mon téléphone a sonné. C'était ma femme. Elle disait : je suis chez maman, avec le petit.
+chambre | zoomchoc | dame:bras@cote | choc | Alors, qui est-ce que je portais ?

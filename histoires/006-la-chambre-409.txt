@@ -1,0 +1,18 @@
+titre: La chambre 409
+tags: #hotel #paranormal
+---
+hotel | avance | homme:dos | | J'ai travaillé une seule nuit dans cet hôtel. Voici pourquoi.
+hotel | travelling | homme | neon | On m'avait dit : si la chambre quatre cent neuf appelle, ne réponds pas.
+telephone | avance | | sonnerie | À deux heures, le téléphone a sonné. Chambre quatre cent neuf.
+hotel | gros | homme | | J'ai pensé que c'était une blague de bizutage. J'ai répondu.
+telephone | recule | | comptine | Une petite fille m'a demandé si je pouvais lui monter un verre d'eau.
+ascenseur | avance | homme | neon | Alors je suis monté. Au quatrième, toutes les lampes clignotaient.
+hotel | suit | homme:marche | neon, pas | Quatre cent sept. Quatre cent huit. Et puis, un mur.
+hotel | gros | homme:peur | coeur | Il n'y avait pas de chambre quatre cent neuf. Elle avait brûlé il y a vingt ans.
+hotel | contre | homme:peur | comptine | Alors j'ai entendu chanter, derrière le mur.
+hotel | recule | homme:dos | toc | Et quelqu'un a frappé. De l'intérieur.
+hotel | subjectif | poupee@fond | rouge, glitch | Le verre d'eau était vide. Pourtant, je ne l'avais pas renversé.
+hotel | travelling | homme:fuit | pas, tremble | J'ai couru jusqu'à la réception.
+telephone | avance | | sonnerie, rouge | Le téléphone sonnait encore. La petite voix a dit : merci.
+hotel | gros | homme:peur | souffle | Et puis : mon amie a soif aussi.
+hotel | zoomchoc | poupee:bras@cote | choc | Elle est juste derrière toi.

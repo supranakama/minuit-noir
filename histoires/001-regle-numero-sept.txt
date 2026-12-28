@@ -1,0 +1,17 @@
+titre: Règle numéro sept
+tags: #ascenseur #immeuble
+---
+couloir | avance | homme:dos | neon | Dans mon immeuble, il y a sept règles affichées près de l'ascenseur.
+ascenseur | gros | homme | | Les six premières sont normales. La septième dit : ne montez jamais seul après minuit.
+ascenseur | fixe | homme | neon | Hier soir, il était minuit douze. J'étais fatigué. J'ai appuyé sur le quatre.
+ascenseur | contre | homme:peur | tremble, neon | Au deuxième étage, l'ascenseur s'est arrêté tout seul.
+ascenseur | recule | homme:dos | porte | Les portes se sont ouvertes sur un couloir complètement noir.
+ascenseur | subjectif | sourire@fond | neon | Au bout, un homme en costume me regardait. Il souriait.
+ascenseur | gros | homme:peur | coeur | J'ai appuyé sur fermer. Encore. Encore. Rien.
+ascenseur | monstre | homme:dos, sourire:approche@fond | pas, neon | Il marchait vers moi, sans jamais cligner des yeux.
+ascenseur | avance | homme:peur | tremble | Les portes se sont enfin refermées. J'ai respiré.
+couloir | travelling | homme:fuit | pas | J'ai couru jusqu'à ma porte, et j'ai tout verrouillé.
+telephone | avance | | sonnerie | Ce matin, le gardien m'a envoyé la vidéo de la caméra.
+ascenseur | plongee | homme, sourire@cote | vhs, glitch | On me voit monter seul. Puis les portes se referment. Et il est à l'intérieur, avec moi.
+couloir | suit | homme:dos, sourire:dos@cote | vhs | On me voit rentrer chez moi. On le voit entrer aussi.
+couloir | zoomchoc | sourire:penche@cote | choc, neon | La vidéo ne montre personne ressortir.

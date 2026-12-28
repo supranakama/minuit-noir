@@ -1,0 +1,18 @@
+titre: Le message sur la buée
+tags: #douche #fantome
+---
+bain | avance | femme:dos | | Je vis seule. C'est important pour la suite.
+bain | gros | femme | | Un matin, en sortant de la douche, il y avait un mot sur le miroir. Dans la buée.
+bain | contre | femme:dos | neon | Bonjour. Juste bonjour.
+couloir | travelling | femme | | J'ai pensé à l'ancien locataire. Une vieille trace de doigt, rien de plus.
+bain | avance | femme:dos | | Le lendemain, c'était : tu dors mal.
+bain | gros | femme:peur | coeur | Le troisième jour : j'aime bien quand tu chantes.
+couloir | recule | femme:peur | tremble | J'ai changé les serrures. J'ai dormi chez une amie pendant une semaine.
+bain | avance | femme:dos | lampe | Quand je suis revenue, le miroir était propre. J'ai pris une douche.
+bain | subjectif | | neon, souffle | La buée est montée doucement. Rien. Aucun mot.
+bain | gros | femme | | J'ai presque ri. J'ai passé ma main sur la glace.
+bain | recule | femme:dos, dame@special | neon | Alors j'ai compris pourquoi je n'avais jamais vu personne.
+bain | gros | femme:peur | tremble, coeur | Les lettres n'étaient pas écrites sur le miroir.
+bain | contre | femme:peur | toc | Elles étaient écrites à l'envers. Depuis l'autre côté.
+bain | avance | femme:dos, dame@special | glitch, toc | Et une main s'est posée, de l'intérieur, juste en face de la mienne.
+bain | zoomchoc | dame:bras@cote | choc, verre | Bonjour.

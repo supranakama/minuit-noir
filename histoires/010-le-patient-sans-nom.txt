@@ -1,0 +1,18 @@
+titre: Le patient sans nom
+tags: #hopital #garde
+---
+hopital | avance | femme:dos | | Je suis infirmière de nuit. Il y a un patient dont personne ne parle.
+hopital | travelling | femme | neon | Il n'a ni nom, ni dossier. On m'a juste dit de ne pas entrer après deux heures.
+hopital | suit | femme:marche | pas | Cette nuit, à deux heures dix, sa sonnette a retenti.
+hopital | gros | femme | sonnerie | Ça a sonné une fois, puis dix, puis sans s'arrêter.
+hopital | recule | femme:dos | porte | Alors j'ai poussé la porte. Le lit était vide.
+hopital | contre | femme:peur | neon, coeur | Sur le drap, il y avait une forme. Encore chaude.
+hopital | subjectif | | neon, souffle | Au plafond, des traces de mains. Des dizaines de mains.
+hopital | gros | femme:peur | tremble | J'ai reculé dans le couloir, sans tourner le dos à la chambre.
+hopital | avance | femme:peur | neon, toc | C'était mon erreur. J'aurais dû regarder derrière moi.
+hopital | monstre | femme, ombre@fond | neon | Il était là. Si grand que sa tête touchait presque les néons.
+hopital | travelling | femme:fuit | pas, tremble | J'ai couru jusqu'au bureau des infirmières.
+hopital | gros | vieux | | Le docteur m'a regardée, très calme. Il a pris un dossier vide.
+hopital | orbite | vieux, femme:peur@cote | | Il m'a demandé mon nom. J'ai ouvert la bouche. Rien n'est sorti.
+hopital | avance | femme:assis | glitch | Je ne m'en souvenais plus.
+hopital | zoomchoc | ombre:bras@cote | choc, sonnerie | Depuis, c'est moi qui sonne, à deux heures dix.

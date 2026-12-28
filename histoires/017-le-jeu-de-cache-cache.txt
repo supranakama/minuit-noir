@@ -1,0 +1,18 @@
+titre: Le jeu de cache-cache
+tags: #enfants #jeu
+---
+maison | avance | fille:dos, garcon:dos@cote | | On jouait à cache-cache, dans la maison vide au bout de la rue.
+couloir | gros | fille | | C'était à moi de compter. Un, deux, trois.
+couloir | travelling | fille:dos | comptine | À dix, j'ai commencé à chercher mon frère.
+chambre | avance | fille:dos | pas | J'ai entendu un petit rire, dans l'armoire de la chambre.
+chambre | contre | fille | grince | J'ai dit : trouvé ! Et j'ai tendu la main.
+chambre | subjectif | | neon, souffle | Des doigts ont attrapé les miens. Ils étaient minces. Ils étaient glacés.
+maison | gros | garcon | | Et j'ai entendu mon frère crier, depuis le jardin : tu m'as pas encore trouvé !
+chambre | gros | fille:peur | coeur | Je tenais toujours la main.
+chambre | recule | fille:peur | porte, grince | La porte de l'armoire s'est ouverte toute seule.
+chambre | monstre | fille:peur, blafard@special | neon | Un garçon m'a regardée. Il avait l'air si heureux.
+chambre | orbite | blafard@cote | glitch, grave | Il a dit : ça fait quarante ans que je suis caché.
+couloir | travelling | fille:fuit | pas, tremble | J'ai crié, j'ai couru, et on n'est plus jamais revenus.
+chambre | avance | fille:couche | | Mais hier soir, avant de dormir, j'ai entendu compter.
+chambre | plongee | fille:couche | comptine, noir | Huit. Neuf. Dix.
+chambre | zoomchoc | blafard:penche@special | choc | À mon tour de te chercher.

@@ -1,0 +1,18 @@
+titre: Le trésor du grenier
+tags: #cle #coffret
+---
+boite | avance | | | Il y a un coffret, chez moi, que personne n'a le droit d'ouvrir.
+couloir | avance | vieux | | Mon grand-père répétait : ce n'est pas pour garder quelque chose dedans.
+couloir | gros | garcon | | J'avais dix ans. Alors, forcément, je l'ai ouvert.
+boite | avance | | porte, grince | Il était vide. Complètement vide. J'étais déçu.
+chambre | travelling | garcon | | J'ai refermé, et je n'ai rien dit à personne.
+chambre | plongee | garcon:couche | souffle | Cette nuit-là, quelqu'un a chuchoté mon prénom.
+couloir | gros | vieux:peur | coeur | Mon grand-père est entré, très pâle. Il a demandé : tu l'as ouvert ?
+chambre | gros | garcon:peur | | J'ai menti. J'ai dit non.
+bougie | avance | | | Il a allumé une bougie, et il s'est assis près de moi jusqu'à l'aube.
+chambre | orbite | garcon:assis, vieux@cote | neon | Il a dit : ça ne pouvait pas sortir. Il fallait que quelqu'un l'invite.
+chambre | recule | garcon:peur | noir | La bougie s'est éteinte. Quand la lumière est revenue, il n'était plus là.
+boite | recule | | glitch, toc | Et dans le coffret fermé, quelque chose frappait.
+chambre | avance | homme | | J'ai quarante ans, aujourd'hui. Je ne l'ai jamais rouvert.
+boite | avance | | toc, coeur | Mais chaque soir, j'entends la voix de mon grand-père. Il me supplie.
+boite | zoomchoc | capuche@cote | choc, rouge | Et hier, mon fils m'a demandé où était la clé.

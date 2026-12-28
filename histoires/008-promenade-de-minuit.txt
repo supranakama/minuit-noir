@@ -1,0 +1,18 @@
+titre: Promenade de minuit
+tags: #foret #randonnee
+---
+foret | avance | femme:dos | lampe | Si tu te perds dans cette forêt, ne suis jamais la lumière.
+foret | travelling | femme | | C'est ce que répètent les anciens du village. Moi, je trouvais ça drôle.
+foret | suit | femme:marche | lampe, pas | Il était minuit, et je ne retrouvais plus le sentier.
+foret | gros | femme | | Alors j'ai vu une lampe, au loin, entre les arbres.
+foret | avance | femme:dos, capuche@fond | | Quelqu'un avançait lentement, avec un long manteau.
+foret | contre | femme | | J'ai crié. La silhouette s'est arrêtée. Puis elle est repartie, plus profond.
+foret | suit | femme:marche, capuche:dos@fond | pas, lampe | Je l'ai suivie pendant une heure. Elle gardait toujours la même distance.
+foret | gros | femme:peur | coeur | Et puis j'ai regardé le sol. Il n'y avait qu'une seule trace de pas. La mienne.
+foret | plongee | femme:peur | lampe, tremble | Je tournais en rond. Depuis le début.
+foret | recule | femme:peur | souffle | Toutes les lumières se sont éteintes, sauf une. Derrière moi.
+foret | monstre | femme:peur, capuche:approche@special | rouge | Elle ne m'avait jamais guidée. Elle attendait que je sois fatiguée.
+foret | travelling | femme:fuit | tremble, pas | J'ai couru sans me retourner, jusqu'au lever du jour.
+maison | avance | vieille | | Au village, une vieille femme m'a demandé si j'étais bien rentrée seule.
+foret | gros | vieille | | J'ai répondu oui. Elle a regardé par-dessus mon épaule.
+foret | zoomchoc | capuche:bras@cote | choc | Et elle a refermé sa porte à clé.

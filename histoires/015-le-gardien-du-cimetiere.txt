@@ -1,0 +1,18 @@
+titre: Le gardien du cimetière
+tags: #cimetiere #gardien
+---
+cimetiere | avance | vieux | | Je garde ce cimetière depuis trente ans. J'ai une seule consigne à donner.
+cimetiere | travelling | vieux | | Si une cloche sonne sous la terre, comptez les coups.
+cimetiere | subjectif | | lampe | Autrefois, on attachait une cloche aux cercueils. Au cas où quelqu'un se réveillait.
+cimetiere | gros | vieux | | Un coup, c'est le vent. Deux coups, c'est un animal.
+cimetiere | contre | vieux:peur | coeur | Trois coups, c'est quelqu'un qui demande de l'aide.
+cimetiere | suit | homme:marche | lampe, pas | Le nouveau gardien a entendu trois coups, un soir de brouillard.
+cimetiere | gros | homme | | Il était courageux. Il a pris une pelle, et il a creusé toute la nuit.
+cimetiere | plongee | homme:peur | lampe | Il a ouvert le cercueil. Il était vide.
+cimetiere | recule | homme:peur | toc, tremble | Et la cloche a sonné encore. Mais cette fois, derrière lui.
+cimetiere | monstre | homme:peur, dame@special | eclair | Il ne connaissait pas la fin de la consigne.
+cimetiere | gros | vieux | | Trois coups, on n'ouvre pas. Jamais. Ce n'est pas pour sortir qu'ils appellent.
+cimetiere | orbite | vieux | souffle | C'est pour que quelqu'un prenne leur place.
+bougie | recule | | noir | Je l'ai cherché longtemps, ce pauvre garçon.
+cimetiere | avance | vieux:dos | | Et chaque soir, à minuit, j'entends sa cloche.
+cimetiere | zoomchoc | dame:bras@cote | choc, eclair | Trois coups.

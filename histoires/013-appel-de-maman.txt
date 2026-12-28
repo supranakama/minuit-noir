@@ -1,0 +1,17 @@
+titre: Appel de maman
+tags: #maman #creepypasta
+---
+chambre | avance | garcon | | Maman m'a appelé depuis la cuisine. Elle a crié : descends, c'est prêt !
+couloir | suit | garcon:marche | pas | Je suis sorti de ma chambre, et j'ai commencé à avancer.
+couloir | gros | garcon:peur | | Une main m'a attrapé par le bras. C'était maman. Elle était cachée derrière la porte.
+couloir | contre | femme:peur, garcon:peur@cote | coeur | Elle a chuchoté : n'y va pas. Moi aussi, je l'ai entendue.
+couloir | avance | | neon | En bas, la voix a répété : descends, c'est prêt.
+chambre | orbite | femme:peur, garcon:peur@cote | neon | Maman m'a poussé dans la chambre, et elle a bloqué la porte.
+chambre | gros | garcon:peur | toc | Il y a eu trois coups. Ouvre-moi, mon chéri, disait la voix.
+chambre | contre | femme:peur | tremble | Je tremblais. Maman me tenait très fort. Un peu trop fort.
+chambre | gros | garcon | souffle | Et puis, j'ai remarqué ses mains. Elles étaient froides. Et beaucoup trop longues.
+telephone | avance | | sonnerie | Mon téléphone a vibré. Un message de maman.
+telephone | recule | | rouge | Je suis derrière ta porte. Pourquoi tu t'es enfermé ?
+chambre | gros | garcon:peur | coeur, tremble | Je n'ai pas osé lever la tête.
+chambre | monstre | garcon:peur, ombre@cote | noir | Au-dessus de moi, quelque chose a souri.
+chambre | zoomchoc | dame:bras@cote | choc, grave | Descends, c'est prêt.

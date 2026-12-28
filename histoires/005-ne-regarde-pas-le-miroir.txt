@@ -1,0 +1,17 @@
+titre: Ne regarde pas le miroir
+tags: #miroir #challenge
+---
+bain | avance | femme:dos | | Il existe un jeu interdit. Il faut un miroir, une bougie, et du silence.
+bougie | avance | | | À minuit pile, tu allumes la bougie. Et tu te regardes sans cligner des yeux.
+bain | gros | femme | | Au bout d'une minute, ton visage se déforme. C'est normal, c'est ton cerveau.
+bain | contre | femme:dos | neon | Au bout de deux minutes, tu dois arrêter. C'est la seule règle.
+bain | gros | femme | neon, coeur | Moi, j'ai continué.
+bain | avance | femme:dos | neon | À trois minutes, mon reflet a cligné des yeux. Pas moi.
+bain | gros | femme:peur | tremble | J'ai reculé. Mon reflet n'a pas bougé.
+bain | recule | femme:dos, dame@special | neon, souffle | Derrière lui, il y avait quelqu'un. Mais dans la pièce, j'étais seule.
+bougie | recule | | noir | La bougie s'est éteinte.
+bain | gros | femme:peur | lampe, tremble | J'ai allumé mon téléphone. Le miroir était vide. Complètement vide.
+couloir | travelling | femme:fuit | pas | J'ai fui la salle de bain, et je n'y suis jamais retournée.
+telephone | avance | | | Mais depuis hier, mes amis m'envoient des messages étranges.
+hotel | avance | femme:penche | glitch | Ils disent qu'ils m'ont croisée en ville. Que je souriais bizarrement.
+bain | zoomchoc | poupee:penche@cote | choc, verre | Mon reflet n'est pas resté dans le miroir.

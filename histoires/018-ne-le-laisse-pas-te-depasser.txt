@@ -1,0 +1,18 @@
+titre: Ne le laisse pas te dépasser
+tags: #nuit #boucle
+---
+route | avance | homme:dos | | Il y a une route, près de chez moi, qu'on ne peut prendre que dans un sens.
+route | contre | homme | | Je marchais, vers trois heures. J'ai croisé un homme qui courait.
+route | travelling | homme:fuit | pas, tremble | Il hurlait : ne le laisse pas te dépasser !
+route | gros | homme | | J'ai cru qu'il était ivre. J'ai continué.
+route | subjectif | | lampe | Et puis, j'ai entendu marcher derrière moi. Au même rythme que moi.
+route | recule | homme:peur | pas, coeur | J'ai accéléré. Les pas ont accéléré.
+route | monstre | homme:peur, capuche@fond | eclair | Je me suis retourné. Il était loin. Il ne bougeait pas.
+route | contre | homme:marche | pas | J'ai repris ma marche. Les pas aussi. Plus proches.
+route | gros | homme:peur | souffle, tremble | J'ai senti une respiration. Alors je me suis mis à courir.
+foret | travelling | homme:fuit | pas, tremble | J'ai couru si longtemps que je ne savais plus où j'étais.
+route | avance | homme:dos | | Et devant moi, sous le lampadaire, j'ai vu un homme qui marchait tranquillement.
+route | gros | homme:peur | coeur | Il avait ma veste. Il avait mon visage.
+route | travelling | homme:fuit | glitch, tremble | J'ai hurlé : ne le laisse pas te dépasser !
+route | recule | homme | | Il m'a regardé comme si j'étais ivre. Et il a continué.
+route | zoomchoc | capuche:bras@cote | choc | Ça recommence chaque nuit.

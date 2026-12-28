@@ -1,0 +1,18 @@
+titre: La photo de famille
+tags: #photo #malediction
+---
+photo | avance | | | Sur cette photo, il y a trois personnes. Enfin, il y en avait trois.
+couloir | avance | homme | | Je l'ai trouvée dans l'entrée de notre nouvelle maison. Une famille d'inconnus.
+photo | recule | | glitch | Un matin, ma femme m'a appelé. Il y avait une silhouette noire derrière eux.
+couloir | gros | homme | | J'ai ri. J'ai dit que c'était l'humidité.
+photo | avance | | apparait | Le lendemain, la silhouette s'était rapprochée.
+couloir | contre | homme:peur | coeur | Et le troisième jour, le père avait disparu de la photo.
+couloir | travelling | homme:dos | pas, neon | J'ai cherché les anciens propriétaires. Le père était mort. Trois jours plus tôt.
+maison | avance | homme:dos | rouge | J'ai brûlé la photo dans le jardin.
+bougie | avance | | souffle | Elle a brûlé pendant une heure. Sans jamais noircir.
+couloir | recule | homme:peur | toc | Quand je suis rentré, elle était de nouveau au mur.
+photo | avance | | glitch, rouge | Mais la famille avait changé.
+couloir | gros | homme:peur | tremble | C'était nous. Ma femme, mon fils, et moi.
+couloir | monstre | homme:dos, ombre@fond | neon | Et derrière nous, la silhouette souriait.
+chambre | avance | femme:couche | noir | Cette nuit, ma femme m'a demandé pourquoi je n'étais plus sur la photo.
+couloir | zoomchoc | ombre:bras@cote | choc | J'ai compris qu'il me restait trois jours.

@@ -1,0 +1,18 @@
+titre: La vidéosurveillance
+tags: #camera #vhs
+---
+tele | avance | | vhs | J'ai installé une caméra dans mon salon, à cause de bruits la nuit.
+couloir | plongee | | vhs, neon | La première nuit, il ne s'est rien passé.
+couloir | plongee | homme:marche | vhs, pas | La deuxième nuit, on me voit me lever à trois heures. Je ne suis pas somnambule.
+couloir | plongee | homme:dos | vhs, glitch | Je reste debout, face au mur. Pendant quatre heures.
+chambre | gros | homme:peur | coeur | Le matin, je ne me souvenais de rien. Mes pieds étaient couverts de terre.
+tele | avance | | vhs, glitch | J'ai regardé la troisième nuit en accéléré.
+couloir | plongee | homme, ombre@fond | vhs | Cette fois, je n'étais pas seul. Quelqu'un me tenait par la main.
+couloir | monstre | ombre:penche@fond | vhs, neon | Quelqu'un de très grand, avec des yeux blancs.
+maison | avance | homme:dos, ombre:dos@cote | vhs | Nous sortions ensemble, dans le jardin. Et nous creusions.
+maison | orbite | homme:peur | lampe | Alors j'ai pris une pelle. J'ai creusé au même endroit.
+boite | avance | | porte, grince | J'ai trouvé une boîte. Dedans, il y avait une cassette.
+tele | avance | | vhs, glitch | Dessus, on voit un homme qui dort. C'est moi. Dans cette maison.
+tele | recule | ombre@fond | vhs | Mais la date indique dix-neuf cent quatre-vingt-six.
+chambre | gros | homme:peur | tremble | Et au dos, il y a mon écriture : ne le laisse pas te réveiller.
+tele | zoomchoc | ombre:bras@cote | choc, glitch | Debout.

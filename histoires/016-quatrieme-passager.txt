@@ -1,0 +1,18 @@
+titre: Quatrième passager
+tags: #voiture #amis
+---
+route | avance | homme:dos, femme:dos@cote | | Nous étions trois amis dans la voiture. Je le jure. Nous étions trois.
+route | contre | homme | | On rentrait d'une fête, sur une route de forêt que je connais par cœur.
+route | recule | homme, femme@cote | | À la station, le caissier nous a donné quatre cafés.
+route | gros | homme | | J'ai dit : non, trois. Il a regardé la voiture. Et il n'a pas répondu.
+route | subjectif | | pluie | On a repris la route. Plus personne ne parlait.
+route | gros | femme:peur | pluie, coeur | Léa m'a envoyé un message, depuis le siège passager.
+telephone | avance | | rouge | Ne te retourne pas. Compte les ceintures attachées.
+route | contre | homme:peur | pluie | Sur le tableau de bord, il y avait quatre voyants allumés.
+route | travelling | homme:peur, femme:peur@cote | pluie, eclair | Je me suis arrêté sous un lampadaire. On est sortis tous les trois.
+route | plongee | homme, femme@cote, garcon@fond | pluie | J'ai compté. Moi. Léa. Et Tom, qui regardait la forêt.
+route | gros | femme:peur | tremble | Léa pleurait. Elle a dit : tu te rappelles comment on a rencontré Tom ?
+route | orbite | homme:peur | souffle, pluie | J'ai cherché. Je n'avais aucun souvenir. Aucun.
+route | recule | homme:peur, femme:peur@cote, blafard@fond | pluie, eclair | Alors Tom s'est retourné, très lentement.
+route | monstre | blafard:approche@fond | pluie, grave | Il a dit : d'habitude, ils ne comptent pas.
+route | zoomchoc | blafard:penche@cote | choc, pluie | Et le lampadaire s'est éteint.

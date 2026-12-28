@@ -1,0 +1,17 @@
+titre: Le bruit dans la cave
+tags: #cave #maison
+---
+maison | avance | homme:dos | | J'ai acheté cette maison pour presque rien. J'aurais dû demander pourquoi.
+cave | avance | homme:dos | grince | La première nuit, j'ai entendu gratter dans la cave.
+cave | subjectif | | lampe | Je suis descendu. Des étagères, un tonneau, de la poussière.
+cave | orbite | homme | lampe | Et sur le mur, des traits. Des centaines de petits traits, comme un calendrier.
+cave | gros | homme:peur | coeur | Quelqu'un avait compté des jours ici. Pendant des années.
+cave | contre | homme:dos | neon | J'ai compté aussi. Le dernier trait était tout frais.
+cave | plongee | homme:peur | noir | C'est là que l'ampoule s'est éteinte.
+cave | recule | homme:peur | lampe, souffle | Dans le noir, j'ai entendu une respiration qui n'était pas la mienne.
+cave | monstre | homme:dos, blafard@special | grince | En haut des marches, un enfant me regardait. Il tenait la clé.
+cave | gros | homme:peur | tremble | Je l'ai supplié de laisser la porte ouverte.
+cave | avance | blafard@special | glitch, grave | Il a répondu : moi aussi, je l'avais supplié.
+cave | recule | homme:peur | porte | Et la porte s'est refermée. Lentement.
+cave | orbite | homme:assis | | Au matin, sa voix m'a demandé de tracer un trait sur le mur.
+cave | zoomchoc | blafard:penche@cote | choc | C'était il y a onze ans.

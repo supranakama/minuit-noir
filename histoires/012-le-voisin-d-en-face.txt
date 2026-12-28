@@ -1,0 +1,17 @@
+titre: Le voisin d'en face
+tags: #voisin #fenetre
+---
+maison | avance | femme:dos | | Mon voisin d'en face me fait signe chaque soir, depuis sa fenêtre.
+chambre | gros | femme | | C'est un vieux monsieur. Il lève la main, je lève la main. C'est notre petit rituel.
+chambre | travelling | femme | | Hier, j'ai croisé sa fille devant la maison. Je lui ai dit que son père était adorable.
+maison | gros | femme | | Elle est devenue blanche.
+maison | recule | femme:peur | souffle | Mon père est mort en janvier, m'a-t-elle dit. La maison est vide depuis.
+chambre | avance | femme:peur | coeur | Le soir même, je me suis approchée de la fenêtre. Il était là.
+maison | monstre | vieux@special | rouge | Il a levé la main. Je n'ai pas bougé.
+maison | contre | vieux:bras@special | glitch | Alors il a levé l'autre main. Il me montrait quelque chose.
+chambre | gros | femme:peur | tremble | Il ne me disait pas bonjour. Il ne m'avait jamais dit bonjour.
+chambre | plongee | femme:peur | neon | Il me montrait la chambre. Derrière moi.
+chambre | contre | femme:peur | grince, coeur | Depuis neuf mois, chaque soir, il essayait de me prévenir.
+chambre | recule | femme:peur | porte | J'ai entendu la porte de l'armoire s'ouvrir.
+chambre | monstre | femme:peur, sourire@special | neon | Et j'ai vu deux grands yeux noirs entre mes robes.
+chambre | zoomchoc | sourire:penche@special | choc, grave | Il t'a tout dit, n'est-ce pas ?

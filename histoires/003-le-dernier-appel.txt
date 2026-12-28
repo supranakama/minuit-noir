@@ -1,0 +1,17 @@
+titre: Le dernier appel
+tags: #telephone #nuit
+---
+telephone | avance | | sonnerie | À trois heures du matin, mon téléphone a sonné. C'était mon propre numéro.
+chambre | gros | femme:assis | | J'ai cru à un bug. J'ai décroché en riant.
+chambre | orbite | femme:assis | souffle, neon | Au bout du fil, j'ai entendu ma voix. Elle pleurait.
+chambre | contre | femme:peur | grave | Elle disait : ne va pas dans la cuisine. S'il te plaît, n'y va pas.
+telephone | recule | | glitch | Puis la ligne a coupé.
+couloir | avance | femme:dos | toc | Et au même moment, un verre s'est brisé dans la cuisine.
+couloir | gros | femme:peur | coeur, neon | Je suis restée dans le couloir, sans bouger.
+couloir | monstre | femme:dos, ombre@fond | neon | La lumière du fond s'est éteinte. Quelque chose de très grand se tenait là.
+couloir | travelling | femme:fuit | pas, tremble | Je me suis enfermée dans la chambre.
+chambre | avance | femme:peur | toc | Ça frappait doucement. Trois coups. Toujours trois coups.
+telephone | avance | | rouge | J'ai voulu appeler la police. Mais mes doigts ont composé mon propre numéro.
+chambre | gros | femme:peur | tremble | Une voix a répondu en riant. C'était moi, dix minutes plus tôt.
+chambre | recule | femme:peur, ombre@fond | noir | J'ai hurlé : ne va pas dans la cuisine !
+chambre | zoomchoc | ombre:bras@fond | choc | Et la ligne a coupé.

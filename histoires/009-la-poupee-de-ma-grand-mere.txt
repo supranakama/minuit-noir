@@ -1,0 +1,18 @@
+titre: La poupée de ma grand-mère
+tags: #poupee #grenier
+---
+boite | avance | | porte, comptine | Quand ma grand-mère est morte, elle m'a laissé une boîte. Et un mot.
+chambre | avance | fille, poupee@cote | | Dedans, il y avait une poupée. Le mot disait : dis-lui bonne nuit. Chaque soir.
+chambre | gros | fille | | Ma fille a trouvé ça drôle. Elle l'a fait pendant une semaine.
+chambre | orbite | fille:couche, poupee@cote | | Bonne nuit, poupée. Et chaque matin, la poupée était au même endroit.
+couloir | travelling | femme | | Et puis, un soir, nous sommes rentrées tard. Nous avons oublié.
+chambre | plongee | fille:couche | pas | À trois heures, j'ai entendu de petits pas dans le couloir.
+couloir | subjectif | | neon, pas | J'ai pensé que ma fille allait boire. J'ai ouvert ma porte.
+couloir | monstre | poupee@fond | neon | La poupée était debout, au milieu du tapis.
+couloir | gros | femme:peur | coeur | J'ai dit bonne nuit. Je l'ai répété dix fois.
+couloir | recule | poupee:dos@centre | grince | Elle s'est retournée, tout doucement, et elle est repartie dans la chambre.
+chambre | avance | femme:peur | lampe | Je l'ai suivie. Ma fille dormait. La poupée était dans sa boîte.
+boite | recule | | glitch | Mais sous le mot de ma grand-mère, il y avait une deuxième phrase.
+chambre | gros | femme:peur | tremble | Elle disait : si tu oublies une seule fois, elle choisit quelqu'un.
+chambre | orbite | fille:assis | comptine | Le lendemain, ma fille a ouvert les yeux. Elle ne clignait plus.
+chambre | zoomchoc | poupee:penche@cote | choc, grave | Bonne nuit, maman.

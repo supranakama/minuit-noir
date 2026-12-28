@@ -1,0 +1,18 @@
+titre: L'auto-stoppeuse du kilomètre 13
+tags: #route #legende
+---
+route | avance | homme:dos | pluie | Tous les routiers connaissent le kilomètre treize. Aucun ne s'y arrête.
+route | subjectif | | pluie | Moi, je ne crois pas à ces histoires. Et cette nuit-là, il pleuvait fort.
+route | recule | dame@fond | pluie, eclair | Une femme en blanc marchait seule au bord de la route.
+route | contre | homme | pluie | Je me suis arrêté. Je lui ai proposé de monter.
+route | travelling | dame, homme@cote | pluie | Elle s'est assise à l'arrière, sans un mot. L'eau coulait de ses cheveux.
+route | gros | homme | pluie | Je lui ai demandé où elle allait. Elle a répondu : à la maison.
+foret | subjectif | | lampe | Elle m'a guidé sur un petit chemin, entre les arbres.
+cimetiere | avance | homme:dos | | Le chemin s'arrêtait devant un cimetière.
+route | gros | homme:peur | coeur | Je me suis retourné. La banquette était vide. Et trempée.
+cimetiere | orbite | homme:peur | lampe | Sur la première tombe, il y avait sa photo.
+photo | avance | | | Morte il y a trente ans, au kilomètre treize. Renversée par un chauffeur jamais retrouvé.
+cimetiere | gros | homme:peur | souffle | Mon père faisait cette route, il y a trente ans.
+route | recule | homme:peur | pluie, glitch | Je suis remonté en voiture. Le moteur a démarré tout seul.
+route | monstre | homme, dame:approche@fond | pluie, eclair | Et sa voix a dit, tout près de mon oreille :
+route | zoomchoc | dame:bras@cote | choc, pluie, grave | Tu as ses yeux.
