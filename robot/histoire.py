@@ -18,7 +18,7 @@ def verifier(h):
         if not h.get(k): raise Erreur(f"« {k} » manque")
     P = h["plans"]; ids = {p.get("id"): i for i, p in enumerate(P) if p.get("id")}; n = sum(len(nue(p.get("dit", "")).split()) for p in P)
     if not 14 <= len(P) <= 34: raise Erreur(f"{len(P)} plans (il en faut 14 à 34)")
-    if not 150 <= n <= 300: raise Erreur(f"{n} mots (il en faut 150 à 300)")
+    if not 150 <= n <= 340: raise Erreur(f"{n} mots (il en faut 150 à 340)")
     if len(h["accroche"]) > 30: raise Erreur("accroche trop longue (30 caractères maximum)")
     for i, p in enumerate(P):
         if not nue(p.get("dit", "")): raise Erreur(f"plan {i + 1} sans texte")

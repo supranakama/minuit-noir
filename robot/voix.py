@@ -30,7 +30,7 @@ def energie(x, pas=441):
 def gemini(textes, cfg):
     cle = os.environ.get("GEMINI_API_KEY", "").strip()
     if not cle: raise RuntimeError("pas de secret GEMINI_API_KEY")
-    plein = "\n\n".join(textes); att = len(nue(plein)) / 15; err = ""
+    plein = " ".join(textes); att = len(nue(plein)) / 15; err = ""
     for m in cfg["modeles_gemini"] * 2:
         corps = {"model": m, "input": [{"type": "user_input", "content": [{"type": "text", "text": plein, "annotations": [{"type": "speech_metadata", "style": cfg["style"]}]}]}],
                  "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": cfg["voix_gemini"]}]}}
@@ -52,18 +52,18 @@ def gemini(textes, cfg):
 
 
 def traiter(x, sr, tempo=1.0):
-    """Débit un peu plus vif, blancs trop longs raccourcis, voix plus proche et plus grave."""
+    """Retouche la voix le moins possible : seuls les très longs blancs sont raccourcis."""
     af = f"atempo={tempo:.3f}," if abs(tempo - 1) > .01 else ""
     p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", af + "aresample=44100:resampler=swr", "-f", "f32le", "-ac", "1", "-"], input=np.asarray(x, np.float32).tobytes(), capture_output=True, check=True)
     x = np.frombuffer(p.stdout, np.float32); e = energie(x); act = np.flatnonzero(e > max(.008, e.max() * .03)); a, b = max(act[0] - 6, 0), min(act[-1] + 25, len(e)); out, der = [], a
     for i, j in zip(act[:-1], act[1:]):
-        if j - i > 85: out.append(x[der * 441:(i + 42) * 441]); der = j - 38  # plus de 0,85 s de silence -> 0,8 s
+        if j - i > 115: out.append(x[der * 441:(i + 50) * 441]); der = j - 45  # plus de 1,15 s de silence -> 0,95 s
     out.append(x[der * 441:b * 441]); f = 441; r = [out[0].copy()]
     for s in out[1:]:  # raccords fondus dans le silence
         s = s.copy(); k = np.linspace(0, 1, f, dtype=np.float32); r[-1][-f:] *= k[::-1]; s[:f] *= k; r.append(s)
     x = np.concatenate(r); x = sosfilt(butter(2, 70, "high", fs=SR, output="sos"), x)
-    x = x + .28 * sosfilt(butter(1, [110, 230], "band", fs=SR, output="sos"), x) + .14 * sosfilt(butter(1, 5200, "high", fs=SR, output="sos"), x)
-    n = np.sqrt(np.convolve(x ** 2, np.ones(SR // 2) / (SR // 2), "same")) + 1e-4; ref = np.percentile(n, 70); x = x * np.clip((ref / n) ** .38, .7, 2.0)  # chuchotements audibles
+    x = x + .12 * sosfilt(butter(1, [110, 230], "band", fs=SR, output="sos"), x) + .05 * sosfilt(butter(1, 5200, "high", fs=SR, output="sos"), x)
+    n = np.sqrt(np.convolve(x ** 2, np.ones(SR // 2) / (SR // 2), "same")) + 1e-4; ref = np.percentile(n, 70); x = x * np.clip((ref / n) ** .18, .85, 1.5)  # chuchotements audibles
     return (x / np.abs(x).max() * .92).astype(np.float32)
 
 
