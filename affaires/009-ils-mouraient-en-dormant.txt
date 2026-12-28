@@ -1,0 +1,20 @@
+titre: Ils mouraient en dormant
+annee: 1981
+tags: #freddy #sommeil
+source: Wikipédia, « Sudden unexplained death syndrome »
+---
+chambre | avance | homme:couche | | Ils étaient jeunes. En bonne santé. Ils se couchaient. Et ils ne se réveillaient pas.
+hopital | avance | vieux:dos | neon | États-Unis, début des années 80. Les médecins ne comprennent pas.
+photo | avance | | | Les victimes sont presque toutes des hommes. Des réfugiés, qui ont fui la guerre au Laos.
+hopital | gros | vieux | | L'âge médian : 33 ans. Aucune maladie connue.
+chambre | plongee | homme:couche | souffle | Tous sont morts la nuit. Pendant leur sommeil.
+bougie | avance | | | Leurs familles, elles, ont une explication. Un esprit. Il vient quand on dort.
+chambre | recule | homme:couche | neon, coeur | Il s'assoit sur ta poitrine. Tu es réveillé, mais tu ne peux plus bouger.
+chambre | zoomchoc | ombre:penche@cote | choc | Et il appuie. Jusqu'à ce que ton cœur s'arrête.
+chambre | gros | homme:peur | tremble | Avant, un chaman pouvait les protéger. Mais dans ce nouveau pays, beaucoup n'en avaient plus.
+hopital | travelling | vieux | | Aujourd'hui, on pense à une anomalie du cœur, qui frappe pendant le sommeil. Le syndrome de Brugada.
+hopital | contre | vieux:dos | neon | Mais pour ces hommes-là, la cause exacte n'a pas toujours été prouvée.
+tele | avance | | vhs, glitch | Et cette histoire vraie a inspiré un film. Tu le connais.
+couloir | monstre | capuche:approche@fond | rouge | C'est l'histoire d'un homme brûlé, qui te tue dans tes rêves.
+tele | recule | | glitch | Freddy. Les Griffes de la nuit.
+chambre | orbite | homme:couche, ombre@cote | noir, souffle | <whispers> Bonne nuit.

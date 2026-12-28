@@ -1,0 +1,21 @@
+titre: La dernière vampire
+annee: 1892
+tags: #vampire #legende
+source: Wikipédia, « Mercy Brown vampire incident »
+---
+cimetiere | avance | homme:dos, vieux:dos@cote | lampe | En 1892, un village a ouvert la tombe d'une fille de 19 ans. Pour vérifier si elle était vraiment morte.
+maison | travelling | vieux | | On est à Exeter, aux États-Unis. Dans la famille Brown, les gens meurent l'un après l'autre.
+photo | avance | | | La mère d'abord. Puis la grande sœur. Et en janvier, Mercy.
+chambre | gros | homme:couche | souffle | Maintenant, c'est Edwin, le frère, qui s'éteint. Chaque jour, il est plus faible.
+bougie | avance | | | Les voisins ont une explication. L'un des morts n'est pas vraiment mort. Et la nuit, il vient se nourrir.
+maison | gros | vieux:peur | coeur | Le père regarde son dernier fils mourir. Alors il accepte. On va ouvrir les tombes.
+cimetiere | subjectif | | lampe | Le 17 mars, ils sortent les trois cercueils.
+cimetiere | contre | homme, vieux@cote | | La mère et la sœur se sont décomposées. Normal, après tant d'années.
+cimetiere | recule | homme:peur | grince | Puis ils ouvrent celui de Mercy.
+cimetiere | zoomchoc | dame:bras@cote | choc, eclair | Son corps est presque intact. Et dans son cœur, il y a encore du sang.
+cimetiere | gros | vieux | | Le médecin leur dit que c'est normal. Elle est morte en plein hiver, il y a deux mois.
+bougie | recule | | rouge | Personne ne l'écoute. Ils brûlent son cœur, et son foie.
+chambre | contre | homme:assis | | Et les cendres... ils les mélangent à de l'eau. Et ils les donnent à boire à son frère.
+chambre | orbite | homme:couche | noir | <whispers> Edwin est mort deux mois plus tard.
+hopital | avance | vieux | | Ce n'était pas un vampire. C'était la tuberculose.
+cimetiere | monstre | dame@special | eclair | Mais la tombe de Mercy, elle, existe toujours. Tu irais la voir, toi, la nuit ?

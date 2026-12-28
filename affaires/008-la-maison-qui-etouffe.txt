@@ -1,0 +1,21 @@
+titre: La maison qui étouffe
+annee: 1912
+tags: #maisonhantee #mystere
+source: W. H. Wilmer, American Journal of Ophthalmology, 1921
+---
+maison | avance | femme:dos | | Cette maison hantée est décrite dans une vraie revue médicale. Et la fin est pire qu'un fantôme.
+maison | travelling | femme, homme@cote | | Novembre 1912. Une famille emménage dans une grande maison, vide depuis des années.
+couloir | gros | femme | | Au bout de quelques jours, ils se sentent tristes. Épuisés. Sans raison.
+couloir | subjectif | | pas, neon | Puis la mère entend marcher, juste au-dessus de sa tête.
+chambre | recule | femme:peur | | Elle monte en courant. La pièce est vide.
+couloir | plongee | femme:peur | grince, coeur | La nuit, des portes claquent. Des casseroles tombent. Il n'y a personne.
+chambre | gros | fille:couche | souffle | Les enfants deviennent pâles. Même les plantes meurent, l'une après l'autre.
+chambre | contre | homme:couche | tremble | Une nuit, le père se réveille en sursaut. Il sent des doigts autour de sa gorge.
+chambre | zoomchoc | dame:bras@cote | choc | Et tout le monde commence à voir des silhouettes.
+couloir | monstre | femme:peur, dame@fond | neon | Un homme. Une femme. Ils sont là, dans la pièce. Et la seconde d'après, plus rien.
+telephone | avance | | | Un jour, le beau-frère entend parler de tout ça. Il a lu une histoire qui y ressemble.
+cave | avance | homme:dos | lampe | Il leur dit : ne cherchez pas un fantôme. Regardez votre chaudière.
+cave | orbite | homme:peur | rouge | Elle était cassée. Elle rejetait du monoxyde de carbone. Dans toutes les chambres.
+cave | gros | homme | | Un gaz sans odeur, sans couleur. Il te fait entendre des choses. Et puis il te tue.
+chambre | plongee | femme:couche | noir | <whispers> Et chaque nuit, ils s'endormaient dedans.
+maison | recule | | | Si ta maison te semble hantée, pense au détecteur de monoxyde. Il pourrait te sauver la vie.

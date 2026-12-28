@@ -1,12 +1,29 @@
 {
   "fuseau": "Europe/Paris",
-  "heures": ["12:30", "18:30", "21:30"],
-  "tags": "#horreur #histoirehorreur #creepypasta #animation3d #pourtoi",
-  "credit": "Voix : Piper/UPMC (CC BY-SA 4.0)",
+  "heures": [
+    "12:30",
+    "18:30",
+    "21:30"
+  ],
+  "tags": "#histoirevraie #horreur #truecrime #animation3d #pourtoi",
+  "credit": "",
   "duree_min": 63,
   "largeur_3d": 720,
   "publication": "automatic",
   "etiquette_ia": true,
-  "voix": {"modele": "fr_FR-upmc-medium", "locuteur": "pierre", "lenteur": 1.05, "grave": 0.96},
-  "gemini": ["gemini-flash-latest", "gemini-3.8-flash", "gemini-3.5-flash-lite"]
+  "voix": {
+    "voix_gemini": "Algenib",
+    "modeles_gemini": [
+      "gemini-3.8-flash-tts",
+      "gemini-3.8-flash-lite-tts",
+      "gemini-3.1-flash-tts-preview"
+    ],
+    "voix_kyutai": "estelle",
+    "style": "a gripping true-crime storyteller speaking French, very close to the microphone: low, intimate and tense, natural like a friend telling a terrifying secret, brisk pace, lots of variation, building dread, sudden urgency at the shocking moments, never monotone, never like an announcer"
+  },
+  "modeles_texte": [
+    "gemini-flash-latest",
+    "gemini-3.5-flash",
+    "gemini-3.1-flash-lite"
+  ]
 }

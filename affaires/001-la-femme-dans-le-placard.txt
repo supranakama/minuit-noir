@@ -1,0 +1,21 @@
+titre: La femme dans le placard
+annee: 2008
+tags: #japon #faitdivers
+source: NBC News / AP, mai 2008
+---
+chambre | avance | homme:dos | | Cet homme vit seul. Pourtant, depuis des mois, quelqu'un mange dans son frigo.
+couloir | travelling | homme | neon | On est au Japon, en 2008. Il a 57 ans, et de la nourriture disparaît de sa cuisine.
+couloir | gros | homme | | Pas de porte forcée. Aucun objet volé. Juste... de la nourriture.
+tele | avance | | vhs | Alors il installe des caméras, reliées à son téléphone. Et il sort de chez lui.
+telephone | avance | | sonnerie | Et un jour, il regarde l'écran.
+couloir | plongee | femme:marche | vhs, pas | Quelqu'un marche. Chez lui. En ce moment.
+route | gros | homme:peur | coeur | Il appelle la police. Il est persuadé que c'est un cambrioleur.
+maison | avance | homme:dos | | Mais quand les policiers arrivent, tout est verrouillé. Portes, fenêtres. Tout.
+maison | contre | homme:peur | souffle | <whispers> Donc la personne... n'est jamais ressortie.
+chambre | subjectif | | lampe | Ils fouillent chaque pièce. Chaque recoin où un corps pourrait tenir.
+chambre | recule | homme:dos | porte, grince | Il reste un placard. Un policier fait glisser la porte.
+chambre | zoomchoc | dame:penche@special | choc | Une femme est là. Recroquevillée sur le côté. Elle les regarde.
+chambre | orbite | femme:assis | | Elle a 58 ans. Elle avait installé un matelas, des bouteilles d'eau. Elle prenait même des douches.
+maison | recule | homme | | Un jour, il avait oublié de fermer sa porte à clé. Elle était entrée.
+chambre | plongee | homme:couche, dame@special | neon, souffle | C'était un an plus tôt. Un an à dormir à quelques mètres d'elle.
+chambre | monstre | homme:couche, dame:penche@special | noir | Et toi... c'est quand, la dernière fois que tu as ouvert tous tes placards ?

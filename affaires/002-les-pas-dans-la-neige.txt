@@ -1,0 +1,20 @@
+titre: Les pas dans la neige
+annee: 1922
+tags: #hinterkaifeck #allemagne
+source: Wikipédia, « Hinterkaifeck murders »
+---
+foret | subjectif | | lampe, pas | Des traces de pas sortent de la forêt, et vont jusqu'à sa ferme. Au bout, il n'y a personne.
+maison | avance | vieux:dos | | Allemagne, mars 1922. Andreas vit dans une ferme isolée, avec sa famille.
+maison | gros | vieux | | Il raconte ça à ses voisins. Il a cherché partout. Il n'a trouvé personne.
+chambre | plongee | vieux:couche | pas | La même nuit, ils entendent marcher. Au-dessus d'eux. Dans le grenier.
+cave | subjectif | | lampe, grince | Il monte avec une lampe. Le grenier est vide.
+boite | avance | | porte | Une clé de la maison a disparu. Et il a trouvé un journal que personne n'a acheté.
+maison | gros | vieux:peur | coeur | Il ne prévient pas la police.
+maison | recule | femme:dos | | Le 31 mars, une nouvelle servante arrive. C'est son premier jour.
+couloir | avance | femme | noir | Ce sera le dernier. Cette nuit-là, les six habitants de la ferme sont tués.
+maison | zoomchoc | capuche:bras@cote | choc | Mais le pire, c'est ce qui se passe après.
+maison | orbite | | rouge | Pendant des jours, la cheminée fume. Les bêtes sont nourries. Quelqu'un mange dans la cuisine.
+maison | monstre | capuche@special | souffle | <whispers> Le tueur vit là. Avec eux.
+maison | avance | homme:dos, homme@cote | | Quatre jours passent avant que des voisins poussent enfin la porte.
+photo | avance | | | Plus de cent ans après, personne n'a jamais été condamné.
+foret | recule | capuche:dos@centre | eclair | Et une question reste. Les pas dans la neige... depuis combien de temps il était là-haut ?

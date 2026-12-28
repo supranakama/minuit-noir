@@ -9,6 +9,7 @@ import numpy as np
 
 from . import histoire as H
 from .son import SR, mixer
+from .voix import nue
 
 RACINE = Path(__file__).resolve().parent.parent
 FPS = 24
@@ -25,9 +26,9 @@ def compiler():
 
 def chronologie(h, voix, mini):
     """Place les phrases dans le temps et garantit la durée minimale."""
-    sons = [voix.dire(p["phrase"], "grave" in p["effets"]) for p in h["plans"]]
+    sons = voix.lire([p["phrase"] for p in h["plans"]])
     avant = [.32 if "choc" in p["effets"] else .06 for p in h["plans"]]
-    apres = [.95 if "choc" in p["effets"] else .24 for p in h["plans"]]
+    apres = [.95 if "choc" in p["effets"] else .16 for p in h["plans"]]
     apres[-1] = 2.2
     total = sum(len(s) / SR for s in sons) + sum(avant) + sum(apres)
     manque = max(0, mini - total)
@@ -97,16 +98,18 @@ def hms(t):
 
 
 def propre(s):
-    return s.replace("{", "(").replace("}", ")").replace("\\", "")
+    return nue(s).replace("{", "(").replace("}", ")").replace("\\", "")
 
 
 def sous_titres(h, plans, total, chemin):
     L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {LARG}", f"PlayResY: {HAUT}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
          "Style: Mot,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00080808,&H96000000,0,0,0,0,100,100,1,0,1,8,4,5,90,90,0,1",
-         "Style: Titre,Anton,92,&H00FFFFFF,&H00FFFFFF,&H001414B4,&H00000000,0,0,0,0,100,100,1,0,3,20,0,5,110,110,0,1", "", "[Events]",
+         "Style: Titre,Anton,92,&H00FFFFFF,&H00FFFFFF,&H001414B4,&H00000000,0,0,0,0,100,100,1,0,3,20,0,5,110,110,0,1",
+         "Style: Vrai,Anton,54,&H0028D7FF,&H0028D7FF,&H00080808,&H96000000,0,0,0,0,100,100,2,0,1,6,2,5,90,90,0,1", "", "[Events]",
          "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
-         f"Dialogue: 1,{hms(0)},{hms(2.6)},Titre,,0,0,0,,{{\\pos(540,400)\\fad(0,250)\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{propre(h['titre']).upper()}"]
+         f"Dialogue: 1,{hms(0)},{hms(2.6)},Titre,,0,0,0,,{{\\pos(540,400)\\fad(0,250)\\fscx70\\fscy70\\t(0,140,\\fscx100\\fscy100)}}{propre(h['titre']).upper()}",
+         f"Dialogue: 2,{hms(0)},{hms(2.6)},Vrai,,0,0,0,,{{\\pos(540,285)\\fad(0,250)}}HISTOIRE VRAIE{' • ' + propre(h['annee']) if h.get('annee') else ''}"]
     for p in plans:
         t0, d = p["voix"]
         # une ponctuation isolée (« ! », « ? », « : ») reste collée au mot précédent

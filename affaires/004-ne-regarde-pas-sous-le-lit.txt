@@ -1,0 +1,20 @@
+titre: Ne regarde pas sous le lit
+annee: 2010
+tags: #hotel #faitdivers
+source: RTÉ News et CBS News, mars 2010
+---
+hotel | avance | femme:dos, homme:dos@cote | | Tu as peut-être déjà dormi au-dessus d'un mort. Je ne plaisante pas.
+hotel | travelling | homme | neon | Memphis, États-Unis, 2010. Un couple prend une chambre dans un petit motel.
+chambre | gros | femme | | Dès l'entrée, il y a une odeur. Une odeur horrible.
+chambre | contre | homme | | Quelqu'un a posé des lingettes parfumées, un peu partout. Comme pour la cacher.
+hotel | gros | homme | | Ils préviennent la réception. Rien ne se passe. Alors ils restent.
+chambre | plongee | femme:couche | souffle | Une nuit. Deux nuits. Trois nuits.
+photo | avance | | | Au même moment, une famille cherche une jeune femme. Disparue depuis la fin janvier.
+hotel | recule | femme:peur | coeur | Elle logeait dans ce motel. Dans cette chambre.
+hotel | subjectif | | neon | Mais la chambre est relouée. Une fois. Deux fois. Cinq fois.
+chambre | orbite | homme:couche | | Des gens arrivent, posent leur valise, et s'endorment.
+hotel | avance | homme:dos | porte, grince | Il faut attendre la mi-mars pour que quelqu'un vérifie enfin d'où vient l'odeur.
+chambre | subjectif | | lampe, coeur | On soulève le matelas.
+chambre | zoomchoc | dame:bras@cote | choc | Elle était là depuis six semaines. Dans le cadre du lit. Juste sous les dormeurs.
+hotel | gros | homme | | Et ce n'est pas un cas unique. Des affaires comme ça, il y en a eu plusieurs.
+chambre | monstre | dame@special | noir | <whispers> Alors, ce soir, à l'hôtel... tu regarderas sous le lit ?

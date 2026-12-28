@@ -66,10 +66,10 @@ def lire_texte(brut, nom="histoire"):
         plans.append(dict(decor=decor, cam=cam, acteurs=acteurs, effets=effets, phrase=phrase))
     if len(plans) < 8:
         raise Erreur(f"{nom} : trop court ({len(plans)} plans, il en faut au moins 8)")
-    mots = sum(len(p["phrase"].split()) for p in plans)
-    if not 95 <= mots <= 260:
-        raise Erreur(f"{nom} : {mots} mots, il en faut entre 95 et 260")
-    return dict(titre=meta["titre"], legende=meta.get("legende", meta["titre"]), tags=meta.get("tags", ""), plans=plans, nom=nom)
+    mots = sum(len(re.sub(r"<[^>]+>", "", p["phrase"]).split()) for p in plans)
+    if not 140 <= mots <= 280:
+        raise Erreur(f"{nom} : {mots} mots, il en faut entre 140 et 280")
+    return dict(titre=meta["titre"], legende=meta.get("legende", meta["titre"]), tags=meta.get("tags", ""), annee=meta.get("annee", ""), source=meta.get("source", ""), plans=plans, nom=nom)
 
 
 def lire(chemin):
