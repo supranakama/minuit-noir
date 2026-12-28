@@ -5,25 +5,18 @@
     "18:30",
     "21:30"
   ],
-  "tags": "#histoirevraie #horreur #paranormal #animation3d #pourtoi",
-  "credit": "",
-  "duree_min": 63,
-  "largeur_3d": 720,
+  "tags": "#histoirevraie #horreur #histoirequifaitpeur #creepy #pourtoi",
   "publication": "automatic",
   "etiquette_ia": true,
   "voix": {
-    "voix_gemini": "Charon",
+    "voix_gemini": "Algieba",
     "modeles_gemini": [
       "gemini-3.8-flash-tts",
       "gemini-3.8-flash-lite-tts",
       "gemini-3.1-flash-tts-preview"
     ],
-    "voix_kyutai": "estelle",
-    "style": "a grave, unsettling horror storyteller speaking French, lips almost touching the microphone: deep, low and restrained, as if afraid of being overheard, slow dread that tightens line after line, sudden cold intensity on the shocking moments, real pauses before revelations, breathy whispers, natural human delivery, never cheerful, never like an announcer"
+    "style": "A real person quietly telling a friend, late at night, something that truly happened and still scares him. Spontaneous everyday spoken French, not read aloud: words run together naturally, relaxed articulation, audible breaths, uneven rhythm, small hesitations, pitch moving a lot. Starts almost casual, then the voice tightens, speeds up with fear during the search, almost stops breathing before the discovery. Never a narrator, never an announcer, never theatrical, no equal pauses between sentences.",
+    "tempo": 1.0
   },
-  "modeles_texte": [
-    "gemini-flash-latest",
-    "gemini-3.5-flash",
-    "gemini-3.1-flash-lite"
-  ]
+  "machines_par_video": 6
 }

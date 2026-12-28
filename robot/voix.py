@@ -1,10 +1,13 @@
-"""Voix off gratuite : Gemini (conteur expressif, clé gratuite) puis Kyutai Pocket TTS (sans clé, sur la machine)."""
+"""Voix off gratuite, lue EN UNE SEULE PRISE et jamais redécoupée : les images et les sous-titres se calent sur elle, pas l'inverse."""
 import base64
+import difflib
 import io
 import json
 import os
 import re
+import subprocess
 import time
+import unicodedata
 import urllib.error
 import urllib.request
 import wave
@@ -17,150 +20,95 @@ API = "https://generativelanguage.googleapis.com/v1beta/interactions"
 
 
 def nue(t):
-    """Texte sans les balises de jeu comme <whispers>."""
     return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", t)).strip()
 
 
-def poids(t):
-    t = nue(t)
-    return len(t) + 5 * len(re.findall(r"[.!?…]", t)) + 2.5 * len(re.findall(r"[,;:]", t)) + 6 * len(re.findall(r"\d", t))
-
-
-UN = "zéro un deux trois quatre cinq six sept huit neuf dix onze douze treize quatorze quinze seize dix-sept dix-huit dix-neuf".split()
-DIX = {2: "vingt", 3: "trente", 4: "quarante", 5: "cinquante", 6: "soixante"}
-
-
-def en_lettres(n):
-    if n < 20: return UN[n]
-    if n < 70:
-        d, u = divmod(n, 10); return DIX[d] + ("" if not u else " et un" if u == 1 else "-" + UN[u])
-    if n < 80: return "soixante et onze" if n == 71 else "soixante-" + UN[n - 60]
-    if n < 100: return "quatre-vingts" if n == 80 else "quatre-vingt-" + UN[n - 80]
-    if n < 1000:
-        c, r = divmod(n, 100); return ("cent" if c == 1 else UN[c] + " cent" + ("s" if not r else "")) + (" " + en_lettres(r) if r else "")
-    m, r = divmod(n, 1000); t = "" if m == 1 else re.sub(r"(cent|vingt)s$", r"\1", en_lettres(m)) + " "
-    return t + "mille" + (" " + en_lettres(r) if r else "")
-
-
-def nombres(t):
-    t = re.sub(r"(\d) (\d{3})\b", r"\1\2", t)
-    return re.sub(r"\d+", lambda m: en_lettres(int(m[0])) if int(m[0]) < 10**6 else m[0], t)
-
-
 def energie(x, pas=441):
-    n = len(x) // pas
-    return np.sqrt((x[:n * pas].reshape(n, pas) ** 2).mean(1)) if n else np.zeros(1)
+    n = len(x) // pas; return np.sqrt((x[:n * pas].reshape(n, pas) ** 2).mean(1)) if n else np.zeros(1)
 
 
-def traiter(x, sr):
-    """Coupe les blancs, raccourcit les pauses trop longues et donne du corps à la voix."""
-    x = np.asarray(x, np.float32)
-    if sr != SR: x = resample_poly(x, SR, sr)
-    e = energie(x); act = np.flatnonzero(e > max(.012, e.max() * .035))
-    if not act.size: return np.zeros(SR // 2, np.float32)
-    a, b = max(act[0] - 4, 0), min(act[-1] + 12, len(e)); morceaux, der = [], a
+def gemini(textes, cfg):
+    cle = os.environ.get("GEMINI_API_KEY", "").strip()
+    if not cle: raise RuntimeError("pas de secret GEMINI_API_KEY")
+    plein = " ".join(textes); att = len(nue(plein)) / 15; err = ""
+    for m in cfg["modeles_gemini"] * 2:
+        corps = {"model": m, "input": [{"type": "user_input", "content": [{"type": "text", "text": plein, "annotations": [{"type": "speech_metadata", "style": cfg["style"]}]}]}],
+                 "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": cfg["voix_gemini"]}]}}
+        try:
+            req = urllib.request.Request(API, json.dumps(corps).encode(), {"Content-Type": "application/json", "x-goog-api-key": cle})
+            with urllib.request.urlopen(req, timeout=400) as r: rep = json.loads(r.read())
+            d = [c["data"] for s in rep.get("steps", []) if s.get("type") == "model_output" for c in s.get("content", []) if c.get("type") == "audio"]
+            if not d: raise ValueError("réponse sans audio")
+            d = base64.b64decode(d[-1]); sr = 24000
+            if d[:4] == b"RIFF":
+                with wave.open(io.BytesIO(d)) as w: sr = w.getframerate(); d = w.readframes(w.getnframes())
+            x = np.frombuffer(d[:len(d) // 2 * 2], "<i2").astype(np.float32) / 32768
+            if not .5 * att < len(x) / sr < 2.6 * att: raise ValueError(f"durée anormale ({len(x) / sr:.0f} s)")
+            print(f"Voix Gemini « {cfg['voix_gemini']} » ({m}), {len(x) / sr:.0f} s", flush=True); return x, sr
+        except urllib.error.HTTPError as e: err = f"{e.code} {e.read().decode('utf-8', 'replace')[:300]}"
+        except Exception as e: err = str(e)
+        print(f"Gemini {m} : {err}", flush=True); time.sleep(25)
+    raise RuntimeError(err)
+
+
+def traiter(x, sr, tempo=1.0):
+    """Retouche la voix le moins possible : seuls les très longs blancs sont raccourcis."""
+    af = f"atempo={tempo:.3f}," if abs(tempo - 1) > .01 else ""
+    p = subprocess.run(["ffmpeg", "-v", "error", "-f", "f32le", "-ar", str(sr), "-ac", "1", "-i", "-", "-af", af + "aresample=44100:resampler=swr", "-f", "f32le", "-ac", "1", "-"], input=np.asarray(x, np.float32).tobytes(), capture_output=True, check=True)
+    x = np.frombuffer(p.stdout, np.float32); e = energie(x); act = np.flatnonzero(e > max(.008, e.max() * .03)); a, b = max(act[0] - 6, 0), min(act[-1] + 25, len(e)); out, der = [], a
     for i, j in zip(act[:-1], act[1:]):
-        if j - i > 52:  # plus d'une demi-seconde de silence
-            morceaux.append(x[der * 441:(i + 26) * 441]); der = j - 22
-    morceaux.append(x[der * 441:b * 441]); x = np.concatenate(morceaux)
-    x = sosfilt(butter(2, 75, "high", fs=SR, output="sos"), x)
-    x = x + .22 * sosfilt(butter(1, [120, 240], "band", fs=SR, output="sos"), x) + .12 * sosfilt(butter(1, 5000, "high", fs=SR, output="sos"), x)
-    return x.astype(np.float32)
+        if j - i > 115: out.append(x[der * 441:(i + 50) * 441]); der = j - 45  # plus de 1,15 s de silence -> 0,95 s
+    out.append(x[der * 441:b * 441]); f = 441; r = [out[0].copy()]
+    for s in out[1:]:  # raccords fondus dans le silence
+        s = s.copy(); k = np.linspace(0, 1, f, dtype=np.float32); r[-1][-f:] *= k[::-1]; s[:f] *= k; r.append(s)
+    x = np.concatenate(r); x = sosfilt(butter(2, 70, "high", fs=SR, output="sos"), x)
+    x = x + .12 * sosfilt(butter(1, [110, 230], "band", fs=SR, output="sos"), x) + .05 * sosfilt(butter(1, 5200, "high", fs=SR, output="sos"), x)
+    n = np.sqrt(np.convolve(x ** 2, np.ones(SR // 2) / (SR // 2), "same")) + 1e-4; ref = np.percentile(n, 70); x = x * np.clip((ref / n) ** .18, .85, 1.5)  # chuchotements audibles
+    return (x / np.abs(x).max() * .92).astype(np.float32)
 
 
-def niveau(sons):
-    """Volume homogène entre les phrases, en laissant les chuchotements un peu plus bas."""
-    f = [np.sqrt((s ** 2).mean()) + 1e-6 for s in sons]; ref = np.median(f)
-    return [np.tanh(s * .13 / (ref ** .35 * r ** .65)).astype(np.float32) for s, r in zip(sons, f)]
+def lettres(s):
+    s = unicodedata.normalize("NFKD", s.lower().replace("œ", "oe")).encode("ascii", "ignore").decode(); return re.sub(r"[^a-z0-9]", "", s)
 
 
-def decouper(x, sr, textes):
-    """Retrouve chaque phrase dans l'enregistrement complet grâce aux silences (programmation dynamique)."""
-    n = len(textes)
-    if n == 1: return [x], 1.0
-    pas = sr // 100; e = energie(x, pas); actif = e > max(.012, np.percentile(e, 95) * .07); idx = np.flatnonzero(actif)
-    if idx.size < n: raise ValueError("enregistrement vide")
-    deb, fin = idx[0], idx[-1] + 1; cand = [(i + 1, j) for i, j in zip(idx[:-1], idx[1:]) if j - i > 12]
-    if len(cand) < n - 1: raise ValueError("pas assez de silences")
-    mil = np.array([deb] + [(a + b) / 2 for a, b in cand] + [fin]); lg = np.array([0] + [b - a for a, b in cand] + [0]) / 100
-    p = np.array([poids(t) for t in textes]); att = p / p.sum() * (fin - deb); K = len(mil); INF = 1e18
-    C = np.full((n + 1, K), INF); P = np.zeros((n + 1, K), int); C[0, 0] = 0
-    for k in range(1, n + 1):
-        for j in range(k, K):
-            if (k == n) != (j == K - 1): continue
-            d = mil[j] - mil[:j]; c = C[k - 1, :j] + (d - att[k - 1]) ** 2 / (att[k - 1] * 30) - 5.0 * min(lg[j], 1.2)
-            q = int(np.argmin(c)); C[k, j], P[k, j] = c[q], q
-    if C[n, K - 1] >= INF / 2: raise ValueError("découpage impossible")
-    b, j = [K - 1], K - 1
-    for k in range(n, 0, -1): j = P[k, j]; b.append(j)
-    b = mil[b[::-1]]; r = np.diff(b) / att
-    return [x[int(u * pas):int(v * pas)] for u, v in zip(b[:-1], b[1:])], float(max(r.max(), 1 / r.min()))
+def mots_de(phrase):
+    return re.sub(r"\s+([!?:;»])", "\u00a0\\1", re.sub(r"«\s+", "«\u00a0", nue(phrase))).split(" ")
 
 
-class Gemini:
-    nom = "gemini"
-
-    def __init__(self, cfg, voix=None):
-        self.cle = os.environ.get("GEMINI_API_KEY", "").strip()
-        if not self.cle: raise RuntimeError("pas de secret GEMINI_API_KEY")
-        self.modeles, self.voix, self.style = cfg["modeles_gemini"], voix or cfg["voix_gemini"], cfg["style"]
-
-    def _appel(self, modele, texte):
-        corps = {"model": modele, "input": [{"type": "user_input", "content": [{"type": "text", "text": texte, "annotations": [{"type": "speech_metadata", "style": self.style}]}]}],
-                 "response_format": {"type": "audio"}, "generation_config": {"speech_config": [{"voice": self.voix}]}}
-        req = urllib.request.Request(API, json.dumps(corps).encode(), {"Content-Type": "application/json", "x-goog-api-key": self.cle})
-        with urllib.request.urlopen(req, timeout=400) as r: rep = json.loads(r.read())
-        audio = [c["data"] for s in rep.get("steps", []) if s.get("type") == "model_output" for c in s.get("content", []) if c.get("type") == "audio"]
-        if not audio: raise ValueError("réponse sans audio")
-        d = base64.b64decode(audio[-1])
-        if d[:4] != b"RIFF": return np.frombuffer(d[:len(d) // 2 * 2], "<i2").astype(np.float32) / 32768, 24000
-        with wave.open(io.BytesIO(d)) as w: return np.frombuffer(w.readframes(w.getnframes()), "<i2").astype(np.float32) / 32768, w.getframerate()
-
-    def lire(self, textes):
-        plein = "\n<long pause>\n".join(textes); err = None
-        for essai, m in enumerate(self.modeles):
-            try:
-                x, sr = self._appel(m, plein); d = len(x) / sr; att = sum(poids(t) for t in textes) / 17
-                if not .45 * att < d < 2.8 * att: raise ValueError(f"durée anormale ({d:.0f} s)")
-                morceaux, ecart = decouper(x, sr, textes); print(f"Voix Gemini « {self.voix} » ({m}), {d:.0f} s, écart {ecart:.1f}", flush=True)
-                if ecart > 3.2: raise ValueError("phrases mal séparées")
-                return [traiter(s, sr) for s in morceaux]
-            except urllib.error.HTTPError as e: err = f"{e.code} {e.read().decode('utf-8', 'replace')[:300]}"
-            except Exception as e: err = str(e)
-            print(f"Gemini {m} : {err}", flush=True)
-            if essai < len(self.modeles) - 1: time.sleep(25)
-        raise RuntimeError(err)
+def ecouter(x, texte):
+    """Réécoute l'enregistrement complet et donne l'heure de chaque mot prononcé."""
+    from faster_whisper import WhisperModel
+    y = resample_poly(x, 160, 441).astype(np.float32); y /= np.abs(y).max() + 1e-6
+    m = WhisperModel("large-v3-turbo", device="cpu", compute_type="int8"); S, _ = m.transcribe(y, language="fr", word_timestamps=True, beam_size=5, condition_on_previous_text=False, vad_filter=False)
+    return [(w.start, w.end, w.word) for s in S for w in (s.words or [])]
 
 
-class Kyutai:
-    nom = "kyutai"
-
-    def __init__(self, cfg, voix=None):
-        from pocket_tts import TTSModel
-        self.m = TTSModel.load_model(language="french_24l"); self.etat = self.m.get_state_for_audio_prompt(voix or cfg["voix_kyutai"])
-
-    def lire(self, textes):
-        out = []
-        for t in textes:
-            x = self.m.generate_audio(self.etat, nombres(nue(t))).detach().cpu().numpy().astype(np.float32).reshape(-1); out.append(traiter(x, self.m.sample_rate))
-        print("Voix Kyutai", flush=True)
-        return out
-
-
-class Muette:
-    def lire(self, textes): return [np.zeros(int(max(poids(t) / 17.5, .6) * SR), np.float32) for t in textes]
-
-
-class Voix:
-    """Essaie la meilleure voix, puis se replie sur la suivante pour ne jamais bloquer le robot."""
-    def __init__(self, cfg): self.cfg = cfg
-
-    def lire(self, textes):
-        for C in (Gemini, Kyutai):
-            try: return niveau(C(self.cfg).lire(textes))
-            except Exception as e: print(f"::warning::Voix {C.nom} indisponible : {str(e)[:250]}", flush=True)
-        raise RuntimeError("aucune voix disponible")
-
-
-def ecrire_wav(chemin, x):
-    with wave.open(str(chemin), "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(x, -1, 1) * 32000).astype("<i2").tobytes())
+def caler(plans, entendus, x):
+    """Aligne le texte ENTIER sur l'enregistrement ENTIER -> par plan : [(mot, début, fin)]. Refuse un alignement douteux."""
+    mots = [(i, m) for i, p in enumerate(plans) for m in mots_de(p["dit"])]; A = [(c, k) for k, (_, m) in enumerate(mots) for c in lettres(m)]; B = []
+    for d, f, w in entendus: l = lettres(w); B += [(c, d + (f - d) * k / len(l), d + (f - d) * (k + 1) / len(l)) for k, c in enumerate(l)]
+    T = [None] * len(mots); vus = [0] * len(mots)
+    for b in difflib.SequenceMatcher(None, [c for c, _ in A], [c for c, *_ in B], autojunk=False).get_matching_blocks():
+        if b.size < 2: continue
+        for k in range(b.size): i = A[b.a + k][1]; _, d, f = B[b.b + k]; T[i] = (min(T[i][0], d), max(T[i][1], f)) if T[i] else (d, f); vus[i] += 1
+    T = [t if t and vus[i] >= .5 * max(len(lettres(mots[i][1])), 1) and t[1] - t[0] < 2.5 else None for i, t in enumerate(T)]; der = -1.
+    for i, t in enumerate(T):  # l'ordre du temps doit être respecté
+        if t and t[0] < der - .02: T[i] = None
+        elif t: der = t[0]
+    bons = sum(t is not None for t in T); print(f"Sous-titres : {bons}/{len(T)} mots entendus et placés", flush=True)
+    if bons < .85 * len(T): raise RuntimeError("la voix ne correspond pas assez au texte")
+    pas = 441; e = energie(x, pas); seuil = max(.012, np.percentile(e, 95) * .07); i = 0
+    while i < len(T):
+        if T[i]: i += 1; continue
+        j = i
+        while j < len(T) and not T[j]: j += 1
+        a = T[i - 1][1] if i else 0.; b = T[j][0] if j < len(T) else len(x) / SR; p = np.cumsum([0] + [len(lettres(mots[k][1])) + 1.5 for k in range(i, j)]); p = p / p[-1]
+        for k in range(i, j): T[k] = (a + (b - a) * p[k - i], a + (b - a) * p[k - i + 1])
+        i = j
+    out = [[] for _ in plans]
+    for (i, m), (d, f) in zip(mots, T):
+        k = int(d * 100)
+        if k + 1 < len(e) and e[k] < seuil:  # début annoncé dans un silence : on avance jusqu'au vrai son
+            q = np.flatnonzero(e[k:k + 35] > seuil); d = d + q[0] / 100 if q.size and d + q[0] / 100 < f else d
+        out[i].append((m, d, max(f, d + .06)))
+    return out

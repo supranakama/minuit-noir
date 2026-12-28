@@ -1,201 +1,154 @@
-"""Musique et bruitages 100 % synthétisés : aucun droit d'auteur, aucun fichier à télécharger."""
+"""Ambiance et bruitages 100 % synthétisés : nappes sourdes, silences avant les révélations, aucun droit d'auteur."""
 import numpy as np
 from scipy.signal import butter, fftconvolve, sosfilt
 
 SR = 44100
 
 
-def filt(x, f, kind, o=2):
-    return sosfilt(butter(o, f, kind, fs=SR, output="sos"), x)
-
-
-def tps(d):
-    return np.arange(int(d * SR)) / SR
+def filt(x, f, k, o=2): return sosfilt(butter(o, f, k, fs=SR, output="sos"), x)
+def tps(d): return np.arange(int(d * SR)) / SR
 
 
 def env(n, a, r):
-    e = np.ones(n)
-    a, r = min(int(a * SR), n), min(int(r * SR), n)
+    e = np.ones(n); a, r = min(int(a * SR), n), min(int(r * SR), n)
     if a: e[:a] = np.linspace(0, 1, a)
     if r: e[-r:] *= np.linspace(1, 0, r)
     return e
 
 
 class Bruits:
-    def __init__(self, graine):
-        self.r = np.random.default_rng(graine)
-
-    def bruit(self, d):
-        return self.r.standard_normal(int(d * SR))
+    def __init__(self, g): self.r = np.random.default_rng(g)
+    def b(self, d): return self.r.standard_normal(int(d * SR))
 
     def choc(self):
-        t = tps(2.6)
-        s = sum(np.sign(np.sin(2 * np.pi * f * t * (1 + 0.03 * np.sin(2 * np.pi * 7 * t)))) for f in (233, 247, 370, 392, 523, 554, 831)) / 7
-        s = filt(s, 5200, "low") * np.exp(-t * 2.1)
-        boum = np.sin(2 * np.pi * (38 * t + 26 * (1 - np.exp(-t * 9)) / 9 * 3)) * np.exp(-t * 2.4)
-        return 0.75 * s + 0.95 * boum + 0.5 * filt(self.bruit(2.6), 1800, "high") * np.exp(-t * 9)
+        t = tps(3.4); s = sum(np.sin(2 * np.pi * np.cumsum(f * (1 + .10 * np.exp(-t * 3) + .012 * np.sin(2 * np.pi * (5 + k) * t))) / SR + 2.2 * np.sin(2 * np.pi * f * 1.41 * t) * np.exp(-t * 2)) for k, f in enumerate((311, 329, 466, 494, 622, 659, 932, 988))) / 6
+        return .62 * filt(s, 6000, "low") * np.exp(-t * 1.5) + 1.0 * np.sin(2 * np.pi * (34 * t + 9 * (1 - np.exp(-t * 8)))) * np.exp(-t * 1.7) + .5 * filt(self.b(3.4), 1500, "high") * np.exp(-t * 10)
 
-    def montee(self, d=1.6):
-        t = tps(d); k = t / d
-        ph = 2 * np.pi * np.cumsum(180 * 2 ** (k * 2.2)) / SR
-        return (0.35 * np.sin(ph) + 0.35 * np.sin(ph * 1.06) + 0.30 * filt(self.bruit(d), 2500, "high")) * k ** 2.6
+    def montee(self, d=2.2):
+        t = tps(d); k = t / d; return (filt(self.b(d), [300, 5000], "band") * .6 + .3 * np.sin(2 * np.pi * np.cumsum(90 * 2 ** (k * 2.6)) / SR) + .3 * np.sin(2 * np.pi * np.cumsum(95 * 2 ** (k * 2.6)) / SR)) * k ** 3
 
-    def souffle_coupe(self):
-        t = tps(0.45)
-        return filt(self.bruit(0.45), [500, 4200], "band") * np.sin(np.pi * t / 0.45) ** 3
+    def coup(self):
+        t = tps(2.8); return np.sin(2 * np.pi * (31 * t + 5 * (1 - np.exp(-t * 11)))) * np.exp(-t * 1.6) + .25 * filt(self.b(2.8), 260, "low") * 4 * np.exp(-t * 5)
 
-    def boum(self):
-        t = tps(1.6)
-        return np.sin(2 * np.pi * (44 * t - 8 * t * t)) * np.exp(-t * 2.8)
-
-    def toc(self):
-        s = np.zeros(int(1.6 * SR))
-        for k in (0.0, 0.32, 0.64):
-            t = tps(0.25); c = (np.sin(2 * np.pi * 145 * t) + 0.6 * np.sin(2 * np.pi * 231 * t)) * np.exp(-t * 26) + 0.4 * filt(self.bruit(0.25), [300, 1800], "band") * np.exp(-t * 60)
-            i = int(k * SR); s[i:i + len(c)] += c
-        return s
+    def coup_sourd(self):
+        t = tps(3.2); s = sum(np.sin(2 * np.pi * f * t * (1 - .015 * t) + k) for k, f in enumerate((58, 61.5, 87, 116, 123))) / 5; return s * np.minimum(t / .03, 1) * np.exp(-t * 1.1) + .10 * filt(self.b(3.2), [1200, 3800], "band") * np.exp(-t * 2.4)
 
     def coeur(self, d):
-        s = np.zeros(int(d * SR) + SR); k = 0.1
+        s = np.zeros(int((d + 1) * SR)); k = .06
         while k < d:
-            for dt, g in ((0, 1), (0.23, 0.7)):
-                t = tps(0.28); c = np.sin(2 * np.pi * (58 * t - 40 * t * t)) * np.exp(-t * 15) * g
-                i = int((k + dt) * SR); s[i:i + len(c)] += c
-            k += 0.86
+            for dt, g in ((0, 1), (.23, .7)): t = tps(.3); c = np.sin(2 * np.pi * (56 * t - 38 * t * t)) * np.exp(-t * 14) * g; i = int((k + dt) * SR); s[i:i + len(c)] += c
+            k += .86
         return s
 
-    def sonnerie(self):
-        t = tps(2.2); g = ((t % 1.1) < 0.7) * 1.0
-        return filt((np.sin(2 * np.pi * 440 * t) + np.sin(2 * np.pi * 554 * t) * (np.sin(2 * np.pi * 11 * t) > 0)) * g, 3000, "low") * 0.45
+    def vibre(self):
+        t = tps(1.7); g = ((t % .85) < .5).astype(float); g = np.convolve(g, np.ones(600) / 600, "same"); return filt(np.sign(np.sin(2 * np.pi * 152 * t)) * (.7 + .3 * np.sin(2 * np.pi * 27 * t)), [110, 1500], "band") * g
+
+    def verrou(self):
+        s = np.zeros(int(1.1 * SR))
+        for k, f in ((.05, 1900), (.17, 1300), (.62, 900)):
+            t = tps(.16); c = (np.sin(2 * np.pi * f * t) + .7 * np.sin(2 * np.pi * f * 1.73 * t) + filt(self.b(.16), 1500, "high")) * np.exp(-t * 48); i = int(k * SR); s[i:i + len(c)] += c
+        return s
 
     def pas(self, d):
-        s = np.zeros(int(d * SR) + SR); k = 0.15
+        s = np.zeros(int((d + 1) * SR)); k = .1
         while k < d:
-            t = tps(0.16); c = filt(self.bruit(0.16), [90, 900], "band") * np.exp(-t * 34) + 0.7 * np.sin(2 * np.pi * 82 * t) * np.exp(-t * 30)
-            i = int(k * SR); s[i:i + len(c)] += c * (0.8 + 0.3 * self.r.random()); k += 0.52
+            t = tps(.2); c = filt(self.b(.2), [70, 700], "band") * np.exp(-t * 28) + .8 * np.sin(2 * np.pi * 74 * t) * np.exp(-t * 26); i = int(k * SR); s[i:i + len(c)] += c * (.7 + .4 * self.r.random())
+            if self.r.random() < .3: t = tps(.35); c = np.sin(2 * np.pi * np.cumsum(420 + 260 * t) / SR) * np.sign(np.sin(2 * np.pi * 38 * t)) * env(len(t), .05, .2) * .12; s[i:i + len(c)] += c
+            k += .58
+        return s
+
+    def goutte(self):
+        s = np.zeros(int(2.4 * SR))
+        for k in (.1, 1.15): t = tps(.25); c = np.sin(2 * np.pi * (900 * t + 1400 * t * t)) * np.exp(-t * 26); i = int(k * SR); s[i:i + len(c)] += c
         return s
 
     def souffle(self, d):
-        t = tps(d)
-        return filt(self.bruit(d), [450, 2600], "band") * (0.5 - 0.5 * np.cos(2 * np.pi * t / 1.7)) ** 2 * env(len(t), .1, .3)
+        t = tps(d); return filt(self.b(d), [380, 2300], "band") * (.5 - .5 * np.cos(2 * np.pi * t / 2.1)) ** 2 * env(len(t), .2, .4)
+
+    def glisse(self):
+        t = tps(2.1); return filt(self.b(2.1), [160, 1500], "band") * (.6 + .4 * np.sin(2 * np.pi * 17 * t) * np.sin(2 * np.pi * 2.3 * t)) * env(len(t), .3, .3)
 
     def grince(self):
-        t = tps(1.9); f = 260 + 170 * np.sin(2 * np.pi * 0.45 * t) + 25 * np.sin(2 * np.pi * 6 * t)
-        ph = 2 * np.pi * np.cumsum(f) / SR; g = 0.5 + 0.5 * np.sign(np.sin(2 * np.pi * np.cumsum(17 + 14 * np.sin(2 * np.pi * .6 * t)) / SR))
-        return filt(np.sign(np.sin(ph)) * filt(g, 220, "low"), [400, 3800], "band") * env(len(t), .15, .5)
+        t = tps(2.4); f = 210 + 150 * np.sin(2 * np.pi * .33 * t) + 18 * np.sin(2 * np.pi * 5 * t); g = np.maximum(0, np.sin(2 * np.pi * np.cumsum(15 + 12 * np.sin(2 * np.pi * .5 * t)) / SR)) ** 3
+        return filt(np.sign(np.sin(2 * np.pi * np.cumsum(f) / SR)) * g, [300, 3200], "band") * env(len(t), .2, .8)
 
-    def verre(self):
-        t = tps(1.3); s = filt(self.bruit(1.3), 3000, "high") * np.exp(-t * 11)
-        for _ in range(16):
-            f, k = self.r.uniform(2200, 7800), self.r.uniform(0, .4); s += 0.25 * np.sin(2 * np.pi * f * t) * np.exp(-np.maximum(t - k, 0) * 17) * (t > k)
+    def sirene(self):
+        t = tps(4); return filt(np.sin(2 * np.pi * np.cumsum(560 + 250 * np.sin(2 * np.pi * .3 * t)) / SR), 1100, "low") * env(len(t), 1, 1.8)
+
+    def toc(self):
+        s = np.zeros(int(1.6 * SR))
+        for k in (0, .36, .72): t = tps(.25); c = (np.sin(2 * np.pi * 128 * t) + .6 * np.sin(2 * np.pi * 214 * t)) * np.exp(-t * 26) + .4 * filt(self.b(.25), [300, 1800], "band") * np.exp(-t * 60); i = int(k * SR); s[i:i + len(c)] += c
         return s
 
     def cri(self):
-        t = tps(1.5); f = 820 + 340 * np.exp(-((t - .35) / .25) ** 2) + 45 * np.sin(2 * np.pi * 9 * t) + 30 * filt(self.bruit(1.5), 60, "low") * 20
-        ph = 2 * np.pi * np.cumsum(f) / SR; s = sum(np.sin(ph * k) / k for k in range(1, 7))
-        return filt(s + .6 * self.bruit(1.5), [700, 5200], "band") * env(len(t), .05, .8)
+        t = tps(1.7); f = 760 + 380 * np.exp(-((t - .4) / .3) ** 2) + 50 * np.sin(2 * np.pi * 9 * t); ph = 2 * np.pi * np.cumsum(f) / SR; return filt(sum(np.sin(ph * k) / k for k in range(1, 7)) + .7 * self.b(1.7), [700, 5200], "band") * env(len(t), .05, 1)
 
-    def tonnerre(self):
-        t = tps(3.2)
-        return filt(self.bruit(3.2), 170, "low", 3) * 5 * (np.exp(-t * 1.5) + .6 * np.exp(-((t - .7) / .25) ** 2)) + .35 * filt(self.bruit(3.2), 1500, "high") * np.exp(-t * 15)
-
-    def pluie(self, d):
-        return filt(self.bruit(d), [900, 7500], "band") * env(int(d * SR), .5, .5)
-
-    def sirene(self):
-        t = tps(3.4); f = 620 + 330 * np.sin(2 * np.pi * .42 * t); ph = 2 * np.pi * np.cumsum(f) / SR
-        return filt(np.sin(ph) + .4 * np.sin(2 * ph), 1700, "low") * env(len(t), .6, 1.2)
-
-    def priere(self, d):
-        """Murmure de prière lointain : voix soufflées, sans mots."""
-        t = tps(d); s = np.zeros(len(t))
-        for f0, k in ((98, 5.1), (110, 4.3), (131, 5.7)):
-            syl = np.maximum(0, np.sin(2 * np.pi * k * t / 2 + self.r.uniform(0, 6))) ** 1.5 * (.6 + .4 * np.sin(2 * np.pi * .23 * t + f0)); ph = 2 * np.pi * np.cumsum(f0 * (1 + .02 * np.sin(2 * np.pi * .9 * t))) / SR
-            s += sum(np.sin(ph * h) / h ** .7 for h in range(1, 14)) * syl
-        return filt(filt(s, [260, 1100], "band") + .5 * filt(self.bruit(d), [1500, 3500], "band") * .2, 1800, "low") * env(len(t), .3, .5)
-
-    def comptine(self):
-        s = np.zeros(int(4.2 * SR))
-        for i, n in enumerate([76, 72, 74, 71, 72, 69, 68, 69]):
-            c = carillon(n, 1.6); j = int(i * .33 * SR); s[j:j + len(c)] += c[:len(s) - j]
-        return s
+    def pluie(self, d): return filt(self.b(d), [900, 7000], "band") * env(int(d * SR), .5, .6)
 
 
-def carillon(note, d):
-    t = tps(d); f = 440 * 2 ** ((note - 69) / 12)
-    return (np.sin(2 * np.pi * f * t) + .45 * np.sin(2 * np.pi * f * 3.01 * t) * np.exp(-t * 5) + .2 * np.sin(2 * np.pi * f * 5.4 * t) * np.exp(-t * 11)) * np.exp(-t * 2.6)
+def courbe(t, duree, choc):
+    """Tension de 0 à 1 : elle monte sans relâche jusqu'à la révélation, retombe à peine, puis remonte jusqu'à la fin."""
+    t = np.asarray(t, float); c = choc if choc else duree * .75; a = .12 + .88 * np.clip(t / c, 0, 1) ** 1.7; b = .42 + .50 * np.clip((t - c) / max(duree - c, 1), 0, 1) ** 1.2
+    return np.where(t < c, a, b)
 
 
-def musique(d, graine, chocs):
-    """Petite musique de fond : nappe grave + boîte à musique en mineur, qui monte jusqu'à la chute."""
-    r = np.random.default_rng(graine); n = int(d * SR); t = np.arange(n) / SR; base = r.choice([45, 43, 47, 40])
-    f0 = 440 * 2 ** ((base - 12 - 69) / 12)
-    nappe = sum(np.sin(2 * np.pi * f0 * m * t + r.uniform(0, 6) + 1.5 * np.sin(2 * np.pi * .07 * k * t)) / (1 + k) for k, m in enumerate((1, 1.005, 2.0, 2.99, 3.18, 4.02), 1))
-    vent = filt(r.standard_normal(n), [180, 700], "band") * (.6 + .4 * np.sin(2 * np.pi * .09 * t))
-    fond = np.stack([nappe * .16 + vent * .05, np.roll(nappe, 500) * .16 + np.roll(vent, 9000) * .05])
-    gamme = [0, 2, 3, 5, 7, 8, 11, 12, 14, 15]; mel = np.zeros((2, n + 3 * SR)); pas = 60 / r.uniform(66, 80) / 2
-    motif = [int(r.choice([0, 2, 4, 5, 7, 6])) if r.random() > .3 else None for _ in range(8)]; k = 0; x = .4
-    while x < d - 1:
-        deg = motif[k % 8]
-        if k % 32 >= 24 and deg is not None: deg = min(deg + 1, 9)
-        if deg is not None:
-            c = carillon(base + 24 + gamme[deg] + (1 if r.random() < .05 else 0), 2.2) * r.uniform(.5, .9); j = int(x * SR); p = r.uniform(.3, .7)
-            mel[0, j:j + len(c)] += c[:mel.shape[1] - j] * (1 - p); mel[1, j:j + len(c)] += c[:mel.shape[1] - j] * p
-        if k % 8 == 0:
-            c = carillon(base + (0 if k % 16 == 0 else -4), 2.4); j = int(x * SR); mel[:, j:j + len(c)] += c[:mel.shape[1] - j] * .7
-        k += 1; x += pas
-    tension = t / d; puls = np.sin(2 * np.pi * f0 * t) * np.maximum(0, np.sin(2 * np.pi * (.8 + .5 * tension) * t)) ** 6 * tension ** 1.5
-    s = fond * (.7 + .6 * tension) + mel[:, :n] * .13 + puls * .22
-    for c in chocs:  # silence juste avant chaque frayeur
-        g = np.ones(n); a, b = int(max(c - .55, 0) * SR), int(min(c + .05, d) * SR); g[a:b] = .06; g = np.convolve(g, np.ones(1500) / 1500, "same"); s = s * g
-    return s * env(n, 1, 2)
+def battements(duree, choc, silences):
+    """Heures des battements de cœur : discrets puis de plus en plus rapides (58 à 135 par minute)."""
+    out, t = [], 6.0
+    while t < duree - .5:
+        k = float(courbe(t, duree, choc))
+        if not any(a <= t < b for a, b in silences): out.append(t)
+        t += 60 / (56 + 80 * k ** 1.3)
+    return out
 
 
-def reverb(x, d=1.6, g=.25, graine=1):
-    r = np.random.default_rng(graine); t = tps(d); out = []
+def nappe(d, g, silences, choc, coeur):
+    """Bourdon, cordes dissonantes qui grimpent, cœur qui accélère, tic-tac : tout se coupe net juste avant la révélation."""
+    r = np.random.default_rng(g); n = int(d * SR); t = np.arange(n) / SR; f = r.choice([43.65, 46.25, 41.2, 49.0]); k = courbe(t, d, choc); out = []; c0 = choc if choc else d * .75
+    ph = 2 * np.pi * np.cumsum(1 + .30 * np.clip((t - c0 + 24) / 24, 0, 1) ** 2 * (t < c0)) / SR  # la dernière montée : les cordes glissent vers l'aigu
     for c in range(2):
-        ir = filt(r.standard_normal(len(t)), 4200, "low") * np.exp(-t * 4.2); ir /= np.sqrt((ir ** 2).sum())
-        out.append(x[c] + g * fftconvolve(x[c], ir)[:x.shape[1]])
-    return np.stack(out)
+        s = sum(np.sin(2 * np.pi * f * m * t + r.uniform(0, 6) + 1.2 * np.sin(2 * np.pi * r.uniform(.03, .09) * t)) * a for m, a in ((1, 1), (1.006, .8), (1.498, .35), (2.003, .4), (3.0, .12)))
+        v = filt(r.standard_normal(n), [140, 520], "band") * (.55 + .45 * np.sin(2 * np.pi * .07 * t + c)) * .9
+        trem = .62 + .38 * np.sin(2 * np.pi * np.cumsum(5 + 6 * k) / SR + c)
+        cordes = sum((np.sin(ph * f * m + q) + .5 * np.sin(2 * ph * f * m) + .3 * np.sin(3 * ph * f * m)) * a for q, (m, a) in enumerate(((8, 1), (8.476, .9), (11.31, .7), (16.05, .5), (16.95, .45)))) * trem * k ** 2.4 * .105
+        aigu = sum(np.sin(ph * f * m + 3 * np.sin(2 * np.pi * .13 * t + m)) for m in (48.0, 50.9, 53.8)) * np.clip((k - .55) / .45, 0, 1) ** 2 * .035
+        out.append(s * .30 * (.7 + .55 * k) + v * (.22 + .22 * k) + filt(cordes, 3200, "low") + aigu)
+    s = np.stack(out)
+    for b in coeur:
+        kb = float(courbe(b, d, choc))
+        for dt, a in ((0, 1.), (.17 + .06 * (1 - kb), .65)): q = tps(.32); w = np.sin(2 * np.pi * (52 * q - 34 * q * q)) * np.exp(-q * 13) * a * (.18 + .95 * kb); i = int((b + dt) * SR); w = w[:max(n - i, 0)]; s[:, i:i + len(w)] += w
+    x = 9.0  # tic-tac d'horloge, à peine audible au début
+    while x < c0 - .3:
+        kb = float(courbe(x, d, choc)); q = tps(.05); w = (np.sin(2 * np.pi * 2300 * q) + .6 * np.sin(2 * np.pi * 3700 * q)) * np.exp(-q * 160) * (.03 + .10 * kb); i = int(x * SR); s[int(x * 2) % 2, i:i + len(w)] += w; x += .5
+    p = np.ones(n)
+    for a, b in silences: i, j = int(max(a, 0) * SR), int(min(b, d) * SR); p[i:j] = .0
+    p = np.convolve(p, np.ones(2600) / 2600, "same"); return s * p * env(n, .6, 1.4)
 
 
-def mixer(duree, voix, plans, graine):
-    """voix = [(début, signal)], plans = [dict(debut, duree, effets, nouveau, premier)]"""
-    n = int(duree * SR); B = Bruits(graine); sfx = np.zeros((2, n)); v = np.zeros(n)
+def reverb(x, d, g, gr):
+    r = np.random.default_rng(gr); t = tps(d); o = []
+    for c in range(2): ir = filt(r.standard_normal(len(t)), 3600, "low") * np.exp(-t * 6.9 / d); ir /= np.sqrt((ir ** 2).sum()); o.append(x[c] + g * fftconvolve(x[c], ir)[:x.shape[1]])
+    return np.stack(o)
 
-    def poser(s, quand, g, pan=0.):
-        i = int(quand * SR)
+
+VOL = dict(coup=.85, coup_sourd=.85, coeur=.30, vibre=.26, verrou=.22, pas=.30, goutte=.12, souffle=.15, glisse=.26, grince=.17, sirene=.07, toc=.45, cri=.28, pluie=.08)
+
+
+def mixer(duree, voix, plans, graine, choc=None, coeur=(), silences=()):
+    n = int(duree * SR); B = Bruits(graine); fx = np.zeros((2, n)); v = np.zeros(n); i = int(voix[0] * SR); v[i:i + len(voix[1])] = voix[1][:n - i]
+
+    def poser(s, q, g, pan=0.):
+        i = int(q * SR); s = np.asarray(s, float)
         if i < 0: s, i = s[-i:], 0
-        s = np.asarray(s)[:max(n - i, 0)]; m = np.abs(s).max() if len(s) else 0
-        if m > 0:
-            s = s / m * g; sfx[0, i:i + len(s)] += s * (1 - max(pan, 0)); sfx[1, i:i + len(s)] += s * (1 + min(pan, 0))
-    for d, s in voix:
-        i = int(d * SR); s = s[:max(n - i, 0)]; v[i:i + len(s)] += s
-    chocs = []
+        s = s[:max(n - i, 0)]; m = np.abs(s).max() if len(s) else 0
+        if m > 0: s = s / m * g; fx[0, i:i + len(s)] += s * (1 - max(pan, 0)); fx[1, i:i + len(s)] += s * (1 + min(pan, 0))
     for p in plans:
-        d, L, e = p["debut"], p["duree"], p["effets"]; pan = B.r.uniform(-.5, .5)
-        if "choc" in e:
-            chocs.append(d); poser(B.montee(), d - 1.6, .22); poser(B.choc(), d, .80)
-        elif p["nouveau"]: poser(B.boum(), d, .42); poser(B.souffle_coupe(), d - .22, .16, pan)
-        else: poser(B.souffle_coupe(), d - .2, .09, pan)
-        if "toc" in e: poser(B.toc(), d + .1, .5, pan)
-        if "coeur" in e: poser(B.coeur(L), d, .5)
-        if "sonnerie" in e: poser(B.sonnerie(), d, .2, pan)
-        if "pas" in e: poser(B.pas(L), d, .3, pan)
-        if "souffle" in e: poser(B.souffle(L), d, .17, pan)
-        if "grince" in e or ("porte" in e and p["premier"]): poser(B.grince(), d + .3, .15, pan)
-        if "verre" in e: poser(B.verre(), d + .05, .35, pan)
-        if "cri" in e: poser(B.cri(), d + .05, .3)
-        if "eclair" in e: poser(B.tonnerre(), d + .3, .5)
-        if "pluie" in e: poser(B.pluie(L + .6), d - .3, .10)
-        if "sirene" in e: poser(B.sirene(), d, .16, pan)
-        if "priere" in e: poser(B.priere(L), d, .13)
-        if "boum" in e: poser(B.boum(), d + .15, .55); poser(B.toc()[:int(.3 * SR)], d + .15, .35, pan)
-        if "comptine" in e: poser(B.comptine(), d, .22, pan)
-        if "apparait" in e and "choc" not in e: poser(B.boum(), d + L * .42, .6)
-        if "noir" in e: poser(B.boum(), d + L * .45, .5)
-    mus = musique(duree, graine, chocs); niv = np.sqrt(np.convolve(v ** 2, np.ones(6000) / 6000, "same")); duck = 1 - .55 * np.clip(niv / .08, 0, 1)
-    duck = np.convolve(duck, np.ones(9000) / 9000, "same")
-    voie = reverb(np.stack([v, v]), 1.1, .10, 3)
-    m = voie + mus * .55 * duck + reverb(sfx, 1.8, .3, 5)
-    return np.tanh(m * 1.05).astype(np.float32)
+        d, l = p["t0"], p["t1"] - p["t0"]; q = d + l * p.get("bascule", .5) if p.get("alt") else d + .05
+        for s in p.get("sons", []):
+            if s == "silence": continue
+            elif s == "choc": poser(B.montee(), q - 2.2, .26); poser(B.choc(), q, 1.7)
+            elif s in ("coeur", "pas", "souffle", "pluie"): poser(getattr(B, s)(l), d, VOL[s], B.r.uniform(-.35, .35))
+            elif s in ("coup", "coup_sourd"): poser(getattr(B, s)(), q, VOL[s])
+            elif s in VOL: poser(getattr(B, s)(), q if p.get("alt") and s == "grince" else d + .1, VOL[s], B.r.uniform(-.4, .4))
+    niv = np.sqrt(np.convolve(v ** 2, np.ones(8000) / 8000, "same")); duck = np.convolve(1 - .42 * np.clip(niv / .08, 0, 1), np.ones(12000) / 12000, "same")
+    return np.tanh(reverb(np.stack([v, v]), .9, .07, 3) * 1.0 + nappe(duree, graine, silences, choc, coeur) * .52 * duck + reverb(fx, 2.4, .32, 5)).astype(np.float32)

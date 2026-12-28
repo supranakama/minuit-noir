@@ -5,74 +5,107 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "voix = extraits pour choisir la voix ; test = 1 vidéo sans publier ; programmer = envoie à Buffer"
+        description: "test = 1 vidéo sans publier ; programmer = envoie à Buffer (puis chaque jour tout seul)"
         type: choice
-        options: [voix, test, programmer]
-        default: voix
+        options: [test, programmer]
+        default: test
+      histoire:
+        description: "Pour un test : nom ou numéro de l'histoire (facultatif), par exemple e003"
+        type: string
+        default: ""
 permissions:
   contents: write
 concurrency:
   group: robot
 jobs:
-  voix:
-    if: inputs.mode == 'voix'
+  preparer:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 45
+    outputs:
+      videos: ${{ steps.p.outputs.videos }}
+      lots: ${{ steps.p.outputs.lots }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - run: pip install -q -r requirements.txt
-      - run: python -m robot voix
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-      - uses: actions/upload-artifact@v4
-        with:
-          name: extraits-de-voix
-          path: sortie/*.wav
-  preparer:
-    if: inputs.mode != 'voix'
-    runs-on: ubuntu-latest
-    timeout-minutes: 30
-    outputs:
-      liste: ${{ steps.p.outputs.liste }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: { python-version: "3.12" }
       - id: p
-        run: python -m robot preparer --mode "$MODE"
+        run: python -m robot preparer --mode "$MODE" --histoire "$HISTOIRE"
         env:
           MODE: ${{ inputs.mode || 'programmer' }}
+          HISTOIRE: ${{ inputs.histoire }}
           DECLENCHEUR: ${{ github.event_name }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Modèle d'images (gardé en mémoire)
+        if: steps.p.outputs.videos != '[]'
+        id: m
+        uses: actions/cache@v4
+        with: { path: ~/modeles, key: klein4b-1 }
+      - if: steps.p.outputs.videos != '[]' && steps.m.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p ~/modeles && cd ~/modeles && H=https://huggingface.co
+          curl -fsSL --retry 4 -o klein.gguf $H/unsloth/FLUX.2-klein-4B-GGUF/resolve/main/flux-2-klein-4b-Q4_K_M.gguf
+          curl -fsSL --retry 4 -o vae.safetensors $H/Comfy-Org/vae-text-encorder-for-flux-klein-4b/resolve/main/split_files/vae/flux2-vae.safetensors
+          curl -fsSL --retry 4 -o qwen.gguf $H/unsloth/Qwen3-4B-GGUF/resolve/main/Qwen3-4B-Q4_K_M.gguf
+      - name: Outil de dessin (gardé en mémoire)
+        if: steps.p.outputs.videos != '[]'
+        id: s
+        uses: actions/cache@v4
+        with: { path: ~/sd, key: sdcpp-1 }
+      - if: steps.p.outputs.videos != '[]' && steps.s.outputs.cache-hit != 'true'
+        run: |
+          git clone -q --recursive --depth 1 --shallow-submodules https://github.com/leejet/stable-diffusion.cpp /tmp/src && cd /tmp/src
+          cmake -B b -DCMAKE_BUILD_TYPE=Release -DGGML_NATIVE=OFF -DGGML_AVX2=ON -DGGML_FMA=ON -DGGML_F16C=ON > /dev/null && cmake --build b -j4 --target sd-cli 2>&1 | tail -3
+          mkdir -p ~/sd && cp b/bin/sd-cli ~/sd/
       - name: Mémoriser l'avancement
         run: |
           git config user.name "robot-horreur"
           git config user.email "robot@users.noreply.github.com"
-          git add -A affaires
           if [ -f etat.json ]; then git add etat.json; fi
           git diff --cached --quiet || (git commit -m "Histoires programmées" && git push)
-  video:
+  dessiner:
     needs: preparer
-    if: needs.preparer.result == 'success' && needs.preparer.outputs.liste != '[]'
+    if: needs.preparer.outputs.lots != '[]'
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        v: ${{ fromJSON(needs.preparer.outputs.liste) }}
+        v: ${{ fromJSON(needs.preparer.outputs.lots) }}
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/cache/restore@v4
+        with: { path: ~/modeles, key: klein4b-1, fail-on-cache-miss: true }
+      - uses: actions/cache/restore@v4
+        with: { path: ~/sd, key: sdcpp-1, fail-on-cache-miss: true }
+      - run: python3 -m robot illustrer "$HISTOIRE" --lot "$LOT"
+        env:
+          HISTOIRE: ${{ matrix.v.histoire }}
+          LOT: ${{ matrix.v.lot }}
+      - uses: actions/upload-artifact@v4
         with:
-          ref: ${{ github.ref_name }}
+          name: images-${{ matrix.v.histoire }}-${{ matrix.v.lot }}
+          path: images/*.png
+          retention-days: 3
+  video:
+    needs: [preparer, dessiner]
+    if: ${{ !cancelled() && needs.preparer.result == 'success' && needs.preparer.outputs.videos != '[]' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        v: ${{ fromJSON(needs.preparer.outputs.videos) }}
+    steps:
+      - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - uses: actions/cache@v4
-        with: { path: ~/.cache/huggingface, key: voix-kyutai-1 }
-      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg gcc
+        with: { path: ~/.cache/huggingface, key: ecoute-1 }
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg > /dev/null
       - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { pattern: "images-${{ matrix.v.histoire }}-*", path: images, merge-multiple: true }
       - name: Fabriquer la vidéo et l'envoyer
         run: python -m robot fabriquer "$HISTOIRE" --quand "$QUAND"
         env:
@@ -83,7 +116,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with:
-          name: ${{ matrix.v.histoire }}
+          name: video-${{ matrix.v.histoire }}
           path: sortie/*.mp4
           retention-days: 7
           if-no-files-found: ignore
