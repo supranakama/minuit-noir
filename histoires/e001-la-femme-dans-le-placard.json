@@ -256,11 +256,12 @@
    "fx": [
     "brume"
    ],
-   "alt": "Keep exactly the same room, same man sleeping, same light. The sliding door behind him is now half open onto total darkness, and the pale gaunt face of an old woman with long black and grey hair and wide staring eyes leans out of the darkness, clearly visible, looking down at the sleeping man.",
+   "alt": "{homme} sleeping peacefully on a futon in the foreground of a dark Japanese bedroom at night, faint moonlight. Right behind him the closet door is open onto total darkness, and {femme} crouches in the black opening, leaning forward, her wide eyes staring down at the sleeping man.",
    "bascule": 0.55,
    "sons": [
     "coup_sourd"
-   ]
+   ],
+   "alt_neuf": true
   },
   {
    "dit": "Un an. À quelques mètres de son lit. À attendre qu'il s'en aille.",
@@ -290,7 +291,7 @@
     "sombre",
     "souffle"
    ],
-   "alt": "Keep exactly the same room and the same wardrobe. Pale thin fingers are now holding the edge of the wardrobe door from the inside.",
+   "alt": "Keep exactly the same bedroom, same bed and same wardrobe. In the pitch-black gap of the wardrobe, the pale gaunt face of {femme} is now visible, half hidden by the door, two wide shining eyes staring at the viewer.",
    "bascule": 0.62,
    "sons": [
     "silence",
