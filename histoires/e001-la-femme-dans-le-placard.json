@@ -292,10 +292,10 @@
     "souffle"
    ],
    "alt": "Keep exactly the same bedroom, same bed and same wardrobe. In the pitch-black gap of the wardrobe, the pale gaunt face of {femme} is now visible, half hidden by the door, two wide shining eyes staring at the viewer.",
-   "bascule": 0.62,
+   "bascule": 0.7,
    "sons": [
-    "silence",
-    "grince"
+    "souffle",
+    "coup_sourd"
    ]
   }
  ]

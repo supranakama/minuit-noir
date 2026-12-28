@@ -32,12 +32,12 @@ def sous_titres(h, plans, chemin):
     """Les mots apparaissent un à un, au moment où ils sont prononcés ; le groupe reste centré et ne bouge pas."""
     L = ["[Script Info]", "ScriptType: v4.00+", f"PlayResX: {A.L}", f"PlayResY: {A.H}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "", "[V4+ Styles]",
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-         "Style: Mot,Anton,92,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1", "Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1",
+         "Style: Mot,Anton,104,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1", "Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1",
          "Style: Vrai,Anton,46,&H002A2AD8,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,4,0,1,4,2,5,80,80,0,1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     L += [f"Dialogue: 2,{hms(0)},{hms(2.5)},Acc,,0,0,0,,{{\\pos(540,470)\\fad(0,300)}}{h['accroche']}", f"Dialogue: 2,{hms(0)},{hms(2.5)},Vrai,,0,0,0,,{{\\pos(540,360)\\fad(0,300)}}INSPIRÉ DE FAITS RÉELS"]
     M = [(m.replace("{", "(").replace("}", ")"), a, b, i) for i, p in enumerate(plans) for m, a, b in p["mots"]]; G, g = [], []
     for k, w in enumerate(M):
-        if g and (len(g) >= 4 or sum(len(M[j][0]) + 1 for j in g) + len(w[0]) > 19 or w[1] - M[k - 1][2] > .32 or w[3] != M[k - 1][3] and w[1] - M[k - 1][2] > .12): G.append(g); g = []
+        if g and (len(g) >= 4 or sum(len(M[j][0]) + 1 for j in g) + len(w[0]) > 17 or w[1] - M[k - 1][2] > .32 or w[3] != M[k - 1][3] and w[1] - M[k - 1][2] > .12): G.append(g); g = []
         g.append(k)
         if re.search(r"[.!?…:]$", w[0]) and not w[0].endswith("..."): G.append(g); g = []
     if g: G.append(g)
@@ -60,12 +60,16 @@ def monter(h, images, sortie, x, entendus, prof=None):
     with wave.open(str(tmp / "son.wav"), "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(son.T, -1, 1) * 32000).astype("<i2").tobytes())
     sous_titres(h, P, tmp / "t.ass"); F = sorted(images.glob("[0-9]*.png")); D = prof if prof is not None else profondeurs(F); atm = A.Atmosphere(g)
     print(f"« {h['titre']} » : {tot:.1f} s, {len(P)} plans, {n[-1]} images", flush=True)
-    im = lambda k: A.Image(cv2.imread(str(images / f"{k}.png")), D.get(images / f"{k}.png")); deb = int(min(8000, 88e6 * 8 / 1000 / tot - 170))
+    im = lambda k: A.Image(cv2.imread(str(images / f"{k}.png")), D.get(images / f"{k}.png")); deb = int(min(6800, 88e6 * 8 / 1000 / tot - 170))
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
+                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", "loudnorm=I=-14:TP=-1.5:LRA=11", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
     for i, p in enumerate(P):
         k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
-        for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if "choc" in p.get("sons", []) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)), p.get("geste", False), p.get("cam", "CUISINE"), i == 0 and False, n[i] / A.FPS): ff.stdin.write(o.tobytes())
+        c = None
+        if not p.get("alt") and p.get("coupe", True) and "video" not in p.get("fx", []) and p["t1"] - p["t0"] > 3.3:  # coupe à la fin d'une phrase, vers le milieu
+            Q = [b_ for (m, _, _), (_, b_, _) in zip(p["mots"], p["mots"][1:]) if m[-1:] in ".!?,…"]; Q = [q for q in Q if q - p["t0"] > 1.1 and p["t1"] - q > 1.1]
+            if Q: c = round((min(Q, key=lambda q: abs(q - (p["t0"] + p["t1"]) / 2)) - .08) * A.FPS) - n[i]
+        for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if "choc" in p.get("sons", []) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)), p.get("geste", False), p.get("cam", "CUISINE"), False, n[i] / A.FPS, c): ff.stdin.write(o.tobytes())
     ff.stdin.close()
     if ff.wait(): raise RuntimeError("encodage interrompu")
     (tmp / "v.mp4").replace(sortie); return tot

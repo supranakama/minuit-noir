@@ -41,14 +41,14 @@ class Image:
 
 MOUV = {  # zoom début, zoom fin, décalage x début->fin, y début->fin, avancée 3D début->fin
     "avance": (1.00, 1.07, 0, 0, 0, 0, 0, .17), "recule": (1.08, 1.00, 0, 0, 0, 0, .17, 0), "gauche": (1.05, 1.07, 46, -46, 0, 0, .05, .08), "droite": (1.05, 1.07, -46, 46, 0, 0, .05, .08),
-    "haut": (1.05, 1.08, 0, 0, 52, -40, .04, .08), "bas": (1.05, 1.08, 0, 0, -40, 52, .04, .08), "fixe": (1.02, 1.035, 6, -6, 0, 0, .02, .04), "vite": (1.00, 1.16, 0, 0, 0, 0, 0, .34),
+    "haut": (1.05, 1.08, 0, 0, 52, -40, .04, .08), "bas": (1.05, 1.08, 0, 0, -40, 52, .04, .08), "fixe": (1.02, 1.035, 6, -6, 0, 0, .02, .04), "vite": (1.00, 1.18, 0, 0, 0, 0, 0, .18),
 }
 _gy, _gx = np.mgrid[0:H // 4, 0:L // 4].astype(np.float32); _gx = _gx * 4 + 1.5 - L / 2; _gy = _gy * 4 + 1.5 - H / 2
 
 
-def camera(im, bgr, mv, u, t, g, fx, foyer):
+def camera(im, bgr, mv, u, t, g, fx, foyer, serre=1.0):
     z0, z1, x0, x1, y0, y1, a0, a1 = MOUV[mv]; e = .35 * adoucir(u) + .65 * u if mv != "vite" else adoucir(min(u * 1.6, 1)) ** .7
-    z = z0 + (z1 - z0) * e; ox = x0 + (x1 - x0) * e; oy = y0 + (y1 - y0) * e; av = a0 + (a1 - a0) * e
+    z = (z0 + (z1 - z0) * e) * serre; ox = x0 + (x1 - x0) * e; oy = y0 + (y1 - y0) * e; av = a0 + (a1 - a0) * e
     m = 1.0 if "tremble" not in fx else 3.4; v = 1.0 if "tremble" not in fx else 5.5
     px = bruit1(t, g, v) * 7 * m; py = bruit1(t, g + 40, v * 1.1) * 8 * m; ox += bruit1(t, g + 9, .6) * 9
     if "choc" in fx: k = np.exp(-t * 5.5); px += 42 * k * np.sin(t * 71 + g); py += 36 * k * np.sin(t * 83); z *= 1 + .16 * (1 - np.exp(-t * 9)); av += .10 * (1 - np.exp(-t * 9))
@@ -69,9 +69,9 @@ class Atmosphere:
     def __init__(self, graine):
         r = np.random.default_rng(graine); self.n1, self.n2 = nuage(H // 4, L // 2, graine), nuage(H // 4, L // 2, graine + 1, 9)
         self.grain = [np.clip(cv2.GaussianBlur(r.normal(0, 1, (H // 2 + 64, L // 2 + 64)).astype(np.float32), (0, 0), .7) * 11 + 128, 0, 255).astype(np.uint8) for _ in range(5)]
-        y, x = np.mgrid[0:H // 4, 0:L // 4].astype(np.float32); q = ((x / (L / 4) - .5) / .74) ** 2 + ((y / (H / 4) - .47) / .70) ** 2; self.vig = np.clip(1.06 - .95 * q ** 1.25, .10, 1).astype(np.float32)
+        y, x = np.mgrid[0:H // 4, 0:L // 4].astype(np.float32); q = ((x / (L / 4) - .5) / .74) ** 2 + ((y / (H / 4) - .47) / .70) ** 2; self.vig = np.clip(1.08 - .62 * q ** 1.4, .30, 1).astype(np.float32)
         self.x, self.y = x * 4, y * 4; self.p = r.random((70, 5)); self.r = r
-        t = np.arange(256) / 255; c = np.clip(t ** 1.10, 0, 1); c = c * c * (3 - 2 * c) * .45 + c * .55  # contraste, noirs profonds légèrement bleutés
+        t = np.arange(256) / 255; c = np.clip(t ** .74 * 1.06, 0, 1); c = c * c * (3 - 2 * c) * .35 + c * .65  # contraste, noirs profonds légèrement bleutés
         self.lut = np.stack([np.clip(c * .97 + .020 * (1 - c), 0, 1), np.clip(c * .975 + .006 * (1 - c), 0, 1), np.clip(c * 1.02, 0, 1)], -1)[None] * 255
         self.lut = self.lut.astype(np.uint8)
 
@@ -88,7 +88,8 @@ def poussiere(img, atm, t, lum):
         if g > 14: cv2.circle(img, (int(x * 8), int(y * 8)), int(s * 8), (g * .75, g * .9, g), -1, cv2.LINE_AA, 3)
 
 
-def surveillance(img, t, texte, r):
+def surveillance(img, t0, t, texte, r):
+    t = t + t0
     """Image de caméra cachée : basse définition, vert-gris, lignes, date incrustée."""
     p = cv2.resize(img, (L // 5, H // 5), interpolation=cv2.INTER_AREA); g = cv2.cvtColor(p, cv2.COLOR_BGR2GRAY); g = cv2.LUT(g, np.clip((np.arange(256) / 255) ** .72 * 235 + 12, 0, 255).astype(np.uint8))
     g = np.clip(g.astype(np.int16) + r.normal(0, 13, g.shape).astype(np.int16), 0, 255).astype(np.uint8)
@@ -113,7 +114,7 @@ def flux(a, b):
     y, x = np.mgrid[0:h, 0:l].astype(np.float32); return g(c.calc(A, B, None)), g(c.calc(B, A, None)), x, y
 
 
-def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), geste=False, texte="CUISINE", debut_noir=False, t_abs=0.):
+def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), geste=False, texte="CUISINE", debut_noir=False, t_abs=0., coupe=None):
     """Produit les n images d'un plan. alt = variante de l'image qui apparaît au moment « bascule » (0 à 1)."""
     r = np.random.default_rng(graine); g = graine % 97; tb = int(n * bascule); fl = flux(im.bgr, alt.bgr) if alt is not None and geste else None; D = min(16, max(n - tb - 2, 2))
     for i in range(n):
@@ -125,13 +126,18 @@ def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), gest
                 q = i - tb
                 if q >= 0: src = alt.bgr if q not in (3, 4) else im.bgr
                 if -7 <= q < 9: lum = (.55, .9, .12, .5, .05, .02, .02, 1.25, 1.1, .9, .04, .04, .95, .35, 1.05, 1.0)[q + 7]
-        if "neon" in fx: v = np.sin(t * 13 + g) + np.sin(t * 31.7 + g * 2) + np.sin(t * 5.3); lum *= .30 if v > 1.55 else .72 if v > 1.1 else 1.0
-        o, d = camera(prof, src, mv, u, t, g, fx, foyer); M = atm.vig * lum
+        if "neon" in fx: v = np.sin(t * 13 + g) + np.sin(t * 31.7 + g * 2) + np.sin(t * 5.3); lum *= .45 if v > 1.7 else .8 if v > 1.25 else 1.08
+        if alt is not None and not geste and src is alt.bgr: prof = alt
+        m2, u2, z2 = mv, u, 1.0
+        if coupe:  # plan long : on recadre plus serré à la fin d'une phrase, dans un autre mouvement
+            if i < coupe: u2 = i / max(coupe - 1, 1)
+            else: u2 = (i - coupe) / max(n - coupe - 1, 1); z2 = 1.34; m2 = {"avance": "droite", "recule": "avance", "gauche": "avance", "droite": "avance"}.get(mv, "avance")
+        o, d = camera(prof, src, m2, u2, t, g, fx, foyer, z2); M = atm.vig * lum
         if "lampe" in fx:  # faisceau d'une lampe torche qui cherche
             lx = L * (foyer[0] + .20 * bruit1(t, g, .9) * (1 - .6 * u)); ly = H * (foyer[1] + .10 * bruit1(t, g + 5, 1.1)); q = np.sqrt((atm.x - lx) ** 2 + ((atm.y - ly) * .92) ** 2) / (L * .47)
-            M = M * (.11 + 1.18 * np.clip(1.25 - q, 0, 1) ** .8 + .20 * np.exp(-(q * 2.4) ** 2))
+            M = M * (.24 + 1.18 * np.clip(1.25 - q, 0, 1) ** .8 + .20 * np.exp(-(q * 2.4) ** 2))
         if "eclair" in fx: e = np.exp(-((t - .35) * 14) ** 2) + .7 * np.exp(-((t - .55) * 18) ** 2); M = M * (.62 + 1.35 * e)
-        if "sombre" in fx: M = M * (1 - .55 * adoucir(u * 1.2))
+        if "sombre" in fx: M = M * (1 - .30 * adoucir(u * 1.2))
         if "gyro" in fx:
             k = .5 + .5 * np.sin(t * 9); C = np.stack([1 + .75 * (1 - k) * (1 - atm.x / L), np.full_like(M, .86), 1 + .85 * k * (atm.x / L)], -1) * M[..., None]
         else: C = np.repeat(M[..., None], 3, 2)
@@ -140,7 +146,7 @@ def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), gest
         o = cv2.multiply(o, np.clip(cv2.resize(C, (L, H), interpolation=cv2.INTER_LINEAR) * 64, 0, 255).astype(np.uint8), scale=1 / 64)
         b = cv2.resize((np.clip(b, 0, 1) * 255).astype(np.uint8), (L, H)); o = cv2.add(o, cv2.merge([b, (b * .93).astype(np.uint8), (b * .82).astype(np.uint8)]))
         poussiere(o, atm, t + t_abs, .75 * lum)
-        if "video" in fx: o = surveillance(o, t, texte, r)
+        if "video" in fx: o = surveillance(o, t_abs, t, texte, r)
         else: o = cv2.LUT(o, atm.lut)
         if "choc" in fx and t < .5: s = int(16 * np.exp(-t * 7)); o[..., 2] = np.roll(o[..., 2], s, 1); o[..., 0] = np.roll(o[..., 0], -s, 1)
         G = atm.grain[int(r.integers(5))]; y, x = r.integers(0, 60, 2); G = cv2.resize(G[y:y + H // 2, x:x + L // 2], (L, H), interpolation=cv2.INTER_LINEAR); o = cv2.addWeighted(o, 1, cv2.merge([G, G, G]), .9, -115.2)
