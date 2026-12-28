@@ -1,0 +1,70 @@
+name: Robot horreur
+on:
+  schedule:
+    - cron: "17 4 * * *"      # chaque jour ; Buffer publie ensuite aux heures de config.json
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "test = fabrique 1 vidéo sans publier ; programmer = envoie à Buffer"
+        type: choice
+        options: [test, programmer]
+        default: test
+permissions:
+  contents: write
+concurrency:
+  group: robot
+jobs:
+  preparer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      liste: ${{ steps.p.outputs.liste }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - id: p
+        run: python -m robot preparer --mode "$MODE"
+        env:
+          MODE: ${{ inputs.mode || 'programmer' }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Mémoriser l'avancement
+        run: |
+          git config user.name "robot-horreur"
+          git config user.email "robot@users.noreply.github.com"
+          git add -A histoires
+          if [ -f etat.json ]; then git add etat.json; fi
+          git diff --cached --quiet || (git commit -m "Histoires programmées" && git push)
+  video:
+    needs: preparer
+    if: needs.preparer.outputs.liste != '[]'
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy:
+      fail-fast: false
+      matrix:
+        v: ${{ fromJSON(needs.preparer.outputs.liste) }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/cache@v4
+        with: { path: voix, key: "voix-${{ hashFiles('config.json') }}" }
+      - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg gcc
+      - run: pip install -q -r requirements.txt
+      - name: Fabriquer la vidéo et l'envoyer
+        run: python -m robot fabriquer "$HISTOIRE" --quand "$QUAND"
+        env:
+          HISTOIRE: ${{ matrix.v.histoire }}
+          QUAND: ${{ matrix.v.quand }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ${{ matrix.v.histoire }}
+          path: sortie/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
