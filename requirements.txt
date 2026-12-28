@@ -3,3 +3,4 @@ numpy>=1.26,<3
 scipy>=1.11,<2
 torch>=2.5
 pocket-tts>=2
+tokenizers>=0.21,<1
