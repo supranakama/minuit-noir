@@ -1,0 +1,4 @@
+s0_cave 314s code 0
+s0_visage 305s code 0
+s0_vide 303s code 0
+s0_apparition 596s code 0
