@@ -12,7 +12,7 @@
   "publication": "automatic",
   "etiquette_ia": true,
   "voix": {
-    "voix_gemini": "Algenib",
+    "voix_gemini": "Charon",
     "modeles_gemini": [
       "gemini-3.8-flash-tts",
       "gemini-3.8-flash-lite-tts",
