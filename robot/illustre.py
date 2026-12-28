@@ -6,7 +6,7 @@ import zlib
 from pathlib import Path
 
 STYLE = ("Dark painterly digital illustration for a high-end horror graphic novel, realistic proportions, cinematic lighting, heavy shadows and deep blacks, "
-         "thick moody atmosphere, muted teal and amber palette, highly detailed, vertical composition, no text, no letters, no watermark. ")
+         "thick moody atmosphere, muted teal and amber palette, highly detailed, vertical composition, no text, no letters, no signature, no logo, no watermark. ")
 H = Path.home()
 
 

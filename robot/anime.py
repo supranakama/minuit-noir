@@ -44,6 +44,7 @@ def camera(bgr, mv, u, t, g, fx, foyer, serre=1.0, tension=0.):
     z = (z0 + (z1 - z0) * e) * serre; m = 1 + 1.6 * tension; v = 1 + .7 * tension
     if "tremble" in fx: m, v = m + 1.6, 3.6
     dx = -(x0 + (x1 - x0) * e) + bruit1(t, g, v) * 7 * m + bruit1(t, g + 9, .6) * 8; dy = -(y0 + (y1 - y0) * e) + bruit1(t, g + 40, v * 1.1) * 8 * m; r = .55 * bruit1(t, g + 3, .5) * (1 + tension)
+    dy += (serre - 1) * H * .30 if serre > 1.1 else 0  # recadrage serré : on garde les visages, souvent en haut
     if "choc" in fx: k = np.exp(-t * 5.5); dx += 42 * k * np.sin(t * 71 + g); dy += 36 * k * np.sin(t * 83); z *= 1 + .16 * (1 - np.exp(-t * 9))
     if "souffle" in fx: z *= 1 + .008 * np.sin(t * 2.4)
     cx, cy = (foyer[0] - .5) * L * .6, (foyer[1] - .5) * H * .6; hx = (z * bgr.shape[1] - L) / 2 - 14; hy = (z * bgr.shape[0] - H) / 2 - 10  # jamais de bord visible
