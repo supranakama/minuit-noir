@@ -23,7 +23,7 @@ def lots(h):
         while P[r].get("base"): r = ids[P[r]["base"]]
         T = groupes.setdefault(r, [])
         if p.get("image"): T.append((f"{i:02d}", prompt(h, p["image"]), None))
-        if p.get("alt"): T.append((f"{i:02d}b", prompt(h, p["alt"], False), f"{ids[p['base']] if p.get('base') else i:02d}"))
+        if p.get("alt"): T.append((f"{i:02d}b", prompt(h, p["alt"], bool(p.get("alt_neuf"))), None if p.get("alt_neuf") else f"{ids[p['base']] if p.get('base') else i:02d}"))
     return list(groupes.values())
 
 
