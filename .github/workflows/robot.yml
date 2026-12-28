@@ -5,16 +5,33 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: "test = fabrique 1 vidéo sans publier ; programmer = envoie à Buffer"
+        description: "voix = extraits pour choisir la voix ; test = 1 vidéo sans publier ; programmer = envoie à Buffer"
         type: choice
-        options: [test, programmer]
-        default: test
+        options: [voix, test, programmer]
+        default: voix
 permissions:
   contents: write
 concurrency:
   group: robot
 jobs:
+  voix:
+    if: inputs.mode == 'voix'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - run: pip install -q -r requirements.txt
+      - run: python -m robot voix
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: extraits-de-voix
+          path: sortie/*.wav
   preparer:
+    if: inputs.mode != 'voix'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     outputs:
@@ -27,18 +44,19 @@ jobs:
         run: python -m robot preparer --mode "$MODE"
         env:
           MODE: ${{ inputs.mode || 'programmer' }}
+          DECLENCHEUR: ${{ github.event_name }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
       - name: Mémoriser l'avancement
         run: |
           git config user.name "robot-horreur"
           git config user.email "robot@users.noreply.github.com"
-          git add -A histoires
+          git add -A affaires
           if [ -f etat.json ]; then git add etat.json; fi
           git diff --cached --quiet || (git commit -m "Histoires programmées" && git push)
   video:
     needs: preparer
-    if: needs.preparer.outputs.liste != '[]'
+    if: needs.preparer.result == 'success' && needs.preparer.outputs.liste != '[]'
     runs-on: ubuntu-latest
     timeout-minutes: 150
     strategy:
@@ -52,7 +70,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: { python-version: "3.12", cache: pip }
       - uses: actions/cache@v4
-        with: { path: voix, key: "voix-${{ hashFiles('config.json') }}" }
+        with: { path: ~/.cache/huggingface, key: voix-kyutai-1 }
       - run: sudo apt-get update -q && sudo apt-get install -yq ffmpeg gcc
       - run: pip install -q -r requirements.txt
       - name: Fabriquer la vidéo et l'envoyer
@@ -60,6 +78,7 @@ jobs:
         env:
           HISTOIRE: ${{ matrix.v.histoire }}
           QUAND: ${{ matrix.v.quand }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
       - uses: actions/upload-artifact@v4
         if: always()
