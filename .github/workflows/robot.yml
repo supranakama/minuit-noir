@@ -67,7 +67,7 @@ jobs:
           git config user.name "robot-horreur"
           git config user.email "robot@users.noreply.github.com"
           if [ -f etat.json ]; then git add etat.json; fi
-          git diff --cached --quiet || (git commit -m "Histoires programmées" && git push)
+          git diff --cached --quiet || (git commit -m "Histoires programmées" && git pull --rebase -q && git push)
   dessiner:
     needs: preparer
     if: needs.preparer.outputs.lots != '[]'

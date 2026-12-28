@@ -62,7 +62,7 @@
   },
   {
    "dit": "Elle monte en courant. La pièce est vide.",
-   "image": "An empty dark room at the top of a mansion at night, furniture under white sheets that look like human shapes, moonlight.",
+   "image": "One single large empty attic room of an old mansion at night, bare wooden floor, one old armchair covered with a white sheet in the middle, one tall window with moonlight, nobody in the room.",
    "mv": "avance",
    "fx": [
     "tremble"
@@ -126,7 +126,7 @@
   },
   {
    "dit": "Une nuit, le père se réveille en sursaut. Il n'arrive plus à respirer.",
-   "image": "Close-up portrait of {pere} sitting up in bed in the dark, mouth open, struggling to breathe, sweating, hand on his throat.",
+   "image": "Portrait of {pere} sitting up in bed at night, his whole face visible, eyes wide open in panic, mouth open gasping for air, sweat on his pale skin, both hands on his shirt collar, cold blue moonlight.",
    "mv": "avance",
    "fx": [
     "tremble",

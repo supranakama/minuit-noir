@@ -12,7 +12,7 @@ legende: La police avait fouillé partout. Sauf là-haut. 🕳️\nEt toi, tu as
 ---
 Dans le plafond d'un placard, il y a une petite trappe. # avance lampe # coup_sourd # Looking up at the ceiling of a dark narrow closet, a very small square wooden trapdoor, slightly open onto blackness.
 Elle est tellement petite que la police a dit : personne ne peut passer là-dedans. # avance # # Two police officers in dark 1940s uniforms pointing a flashlight at a tiny trapdoor in a closet ceiling, seen from below, one shaking his head.
-Et c'est là qu'ils se sont trompés. # avance neon # coup # Close-up of long dirty fingers holding the edge of a small wooden trapdoor from the inside, blackness behind.
+Et c'est là qu'ils se sont trompés. # avance neon # coup # Looking up at a dark closet ceiling at night: a small square wooden trapdoor slightly lifted, and in the black gap two wide staring human eyes shining in the darkness, looking down at the viewer, no hands.
 On est à Denver, aux États-Unis, en octobre 1941. # recule brume # # An old dark two-storey American brick house at night in autumn, dead leaves, one window lit, 1940s car.
 Philip est un vieil homme. Sa femme est à l'hôpital, alors il vit seul depuis quelques semaines. # avance # # {philip} eating alone at a small kitchen table by a hanging lamp, an empty chair in front of him.
 Et un soir, il entend du bruit dans sa cuisine. # avance neon # grince # {philip} waking up in his bed in a dark bedroom, sitting up, listening, frightened.
