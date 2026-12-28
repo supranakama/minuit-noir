@@ -1,0 +1,260 @@
+{
+ "persos": {
+  "mere": "a tired English woman in her forties with short curly brown hair, wearing a pink dressing gown over a long nightdress",
+  "fille": "a frightened eleven year old girl with brown shoulder length hair, wearing a long red buttoned dressing gown",
+  "agent": "an English policewoman in a dark 1970s uniform and hat",
+  "vieux": "a dead old man with grey rotten skin, white blind eyes, a few white hairs and an old brown cardigan"
+ },
+ "titre": "La police n'a jamais su expliquer.",
+ "accroche": "LA CHAISE A BOUGÉ",
+ "annee": "Londres, 1977",
+ "tags": "#conjuring #poltergeist",
+ "source": "Wikipédia, « Enfield poltergeist »",
+ "plans": [
+  {
+   "dit": "Une policière entre dans une maison, et devant elle, une chaise se met à bouger. Toute seule.",
+   "image": "An old wooden chair alone in the middle of a dark 1970s living room, tilted on two legs, {agent} standing in the doorway, shocked.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Et ça, elle l'a écrit dans son rapport.",
+   "image": "Close-up of a hand writing on a police notebook under a dim lamp, dark blurry room behind.",
+   "mv": "avance"
+  },
+  {
+   "dit": "On est au nord de Londres, en août 1977.",
+   "image": "A row of identical grey English brick houses at night in the rain, a single window lit, wet street, 1970s cars.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Une mère vit là, seule, avec ses quatre enfants.",
+   "image": "{mere} sitting at a small kitchen table at night with her head on her hand, dim ceiling lamp, children's drawings on the wall.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et un soir, ses enfants l'appellent. Ils disent que la commode a bougé.",
+   "image": "A dark 1970s children's bedroom at night, a heavy wooden chest of drawers standing away from the wall, {fille} sitting up in bed pointing at it.",
+   "mv": "avance",
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Alors elle la repousse contre le mur.",
+   "image": "{mere} pushing a heavy wooden chest of drawers against a wall with both hands in a dark bedroom, seen from behind.",
+   "mv": "avance",
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Et le meuble revient vers elle.",
+   "image": "Close-up portrait of {mere} in a dark bedroom, wide terrified eyes, stepping back, the shadow of a big piece of furniture on her.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "grince",
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et puis, dans les murs, ça se met à frapper.",
+   "image": "Close-up of old floral wallpaper cracking on a dark wall, plaster dust falling, dim light.",
+   "mv": "droite",
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Elle prend ses enfants, elle sort de la maison, et elle appelle la police.",
+   "image": "{mere} standing in a rainy street at night with four children wrapped in blankets, looking back at a dark house.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "sirene"
+   ]
+  },
+  {
+   "dit": "Les agents fouillent partout, et ils ne trouvent personne.",
+   "image": "{agent} searching a dark 1970s living room with a flashlight, seen from behind, long shadows.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Sauf qu'au moment de partir, il y a cette chaise, qui glisse sur plus d'un mètre.",
+   "image": "An old wooden chair sliding across the floor of a dark living room, motion blur, scratches on the floor, nobody near it.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "grince",
+    "coup"
+   ]
+  },
+  {
+   "dit": "Les semaines passent, et ça empire.",
+   "image": "The narrow dark staircase of an English house at night seen from the bottom, blackness at the top.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et un jour, une des filles se met à parler, avec la voix d'un vieil homme.",
+   "image": "{fille} sitting still in an armchair in a dark living room, head lowered, face in shadow, a tape recorder with turning reels in front of her.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Une voix rauque, qui ne peut pas sortir d'une enfant.",
+   "image": "Close-up of an old 1970s reel-to-reel tape recorder turning in the dark, a small red light.",
+   "mv": "avance",
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Elle dit qu'elle s'appelle Bill. Et elle raconte comment elle est morte.",
+   "image": "Close-up portrait of {fille} in the dark, looking straight ahead with empty eyes, mouth closed, lit by a small red light.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Elle dit qu'elle est devenue aveugle. Et qu'elle est morte en bas, dans un fauteuil.",
+   "image": "An old worn empty armchair in the corner of a dark living room, seen from the front, faint light, a deep shadow on it.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et un jour, un homme entend l'enregistrement.",
+   "image": "A black 1970s rotary telephone on a small table in the dark, the handset off the hook, dim light.",
+   "mv": "avance",
+   "sons": [
+    "vibre"
+   ]
+  },
+  {
+   "dit": "Il reconnaît la voix. C'est celle de son père.",
+   "image": "Close-up portrait of a middle-aged man holding a black telephone handset, tears in his eyes, frozen, dark room.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Son père vivait dans cette maison. Il était aveugle.",
+   "image": "A dark living room at night seen from the doorway, an old armchair seen from behind, facing the wall, the top of the chair in shadow.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et il était mort dans ce fauteuil.",
+   "image": "Close-up of the worn armrest of an old armchair in the dark, a flashlight beam moving over it.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et cette nuit-là... dans le salon... il est revenu s'asseoir.",
+   "image": "The back of an old empty armchair in almost total darkness, everything else black.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of {vieux} emerging from total darkness, mouth open, white blind eyes turned to the viewer, lit by a harsh flashlight, terrifying.",
+   "au": "asseoir",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Plus de trente personnes ont dit avoir vu quelque chose dans cette maison.",
+   "image": "A crowd of silhouettes with umbrellas standing in the rain at night in front of a small English brick house, all looking at a lit upstairs window.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Alors oui, les filles ont avoué avoir truqué certaines scènes.",
+   "image": "{fille} sitting at the top of a dark staircase at night, looking down between the bars of the railing.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Mais elles ont toujours dit que le reste était vrai.",
+   "image": "Close-up of an old photograph of a dark bedroom pinned on a wall, a blurry pale shape in the corner of the picture.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "Et la policière, elle, n'a jamais pu expliquer ce qu'elle a vu.",
+   "image": "{agent} sitting alone in a dark police office at night in front of a report, a desk lamp, tired face.",
+   "mv": "recule"
+  },
+  {
+   "dit": "<whispers> Et toi... ce fauteuil, là, dans ton salon... tu es sûr qu'il est vide ?",
+   "image": "A dark modern living room at night seen from the hallway, an empty armchair facing the viewer, faint blue light from a window.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "souffle",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same living room and armchair. {vieux} is now sitting in the armchair, facing the viewer, hands on the armrests.",
+   "au": "vide"
+  }
+ ]
+}
