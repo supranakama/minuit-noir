@@ -149,7 +149,7 @@
   },
   {
    "dit": "Il se tourne vers sa femme. Elle ne bouge plus.",
-   "image": "{mere} lying completely still in bed with her eyes closed in blue moonlight, very pale, seen from her husband's side.",
+   "image": "Close-up of {mere} alone, lying completely still in a bed with her eyes closed, very pale face on a white pillow in cold blue moonlight, nobody else in the picture.",
    "mv": "avance",
    "fx": [
     "coeur"

@@ -263,8 +263,9 @@
     "pas",
     "coup_sourd"
    ],
-   "alt": "Keep exactly the same room and ceiling. The attic hatch is now open onto blackness and {homme} is looking down from it at the viewer.",
-   "au": "voisin"
+   "alt": "Looking straight up at the ceiling of a dark modern bedroom: an open square attic hatch onto total blackness, and the pale face of a gaunt man with wide staring eyes under a black hat leaning down out of the hatch, one hand gripping its edge, looking down at the viewer, faint blue light.",
+   "au": "voisin",
+   "alt_neuf": true
   }
  ]
 }

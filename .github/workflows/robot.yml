@@ -20,7 +20,7 @@ on:
 permissions:
   contents: write
 concurrency:
-  group: robot
+  group: robot-${{ inputs.mode == 'reparer' && inputs.histoire || 'principal' }}
 jobs:
   preparer:
     if: inputs.mode != 'reparer'
