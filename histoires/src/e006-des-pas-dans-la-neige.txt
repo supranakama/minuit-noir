@@ -10,8 +10,8 @@ p.homme: a tall dark figure of a man in a long black coat, his face hidden in sh
 legende: Des traces allaient vers sa maison. Aucune ne repartait. 👣\nEt toi, ce bruit au-dessus de ta tête, c'est vraiment le voisin ?
 ---
 Un matin, un fermier voit des traces de pas dans la neige. # avance brume # coup_sourd # {fermier} standing in deep snow at dawn, seen from behind, looking down at a line of footprints coming from a dark forest.
-Elles sortent de la forêt, et elles vont jusqu'à sa ferme. # gauche brume # # High angle view of a single line of footprints in the snow going from a black forest to an isolated old German farmhouse at dawn.
-Sauf qu'il n'y en a aucune qui repart. # avance # coup # Close-up of deep footprints in the snow stopping right in front of an old wooden barn door slightly open onto darkness.
+Elles sortent de la forêt, et elles vont jusqu'à sa ferme. # gauche brume # # High aerial view at dusk of a wide smooth snowy field between a dark pine forest and one isolated old wooden farmhouse, a single thin dotted trail of tiny distant steps crossing the untouched snow from the forest to the house.
+Sauf qu'il n'y en a aucune qui repart. # avance # coup # Wide distant view of an old wooden farmhouse at dusk with its door half open onto total blackness, one narrow dug trail through the deep snow stopping at the doorstep, smooth untouched snow everywhere else, nobody.
 On est en Allemagne, en mars 1922, dans une ferme perdue au milieu de nulle part. # recule brume # # Very wide view of an isolated old German farm surrounded by snow and black forest at night, one window lit.
 Il y vit avec sa femme, sa fille, et ses petits-enfants. # avance # # An old German family sitting around a wooden table by an oil lamp in a dark farmhouse kitchen, {fermier} at the head of the table, {fille} next to him.
 Alors il prend sa lampe, et il fouille partout. La grange, l'étable, la cave. # gauche lampe # pas # {fermier} holding an oil lantern in a dark barn full of hay, seen from behind, long shadows.
