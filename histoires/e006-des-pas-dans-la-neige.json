@@ -1,0 +1,269 @@
+{
+ "persos": {
+  "fermier": "an old German farmer with a grey beard and a worn hat, wearing a heavy dark wool coat",
+  "fille": "a tired German woman in her thirties with braided brown hair, wearing a dark 1920s dress and a grey shawl",
+  "servante": "a young woman with a headscarf and a grey 1920s coat, carrying a small suitcase",
+  "homme": "a tall dark figure of a man in a long black coat, his face hidden in shadow under a wide hat, only two pale eyes visible"
+ },
+ "titre": "Des traces allaient vers sa maison. Aucune ne repartait.",
+ "accroche": "IL N'EST PAS REPARTI",
+ "annee": "Allemagne, 1922",
+ "tags": "#allemagne #mystere #affairenonresolue",
+ "source": "Wikipédia, « Hinterkaifeck murders »",
+ "plans": [
+  {
+   "dit": "Un matin, un fermier voit des traces de pas dans la neige.",
+   "image": "{fermier} standing in deep snow at dawn, seen from behind, looking down at a line of footprints coming from a dark forest.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Elles sortent de la forêt, et elles vont jusqu'à sa ferme.",
+   "image": "High angle view of a single line of footprints in the snow going from a black forest to an isolated old German farmhouse at dawn.",
+   "mv": "gauche",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Sauf qu'il n'y en a aucune qui repart.",
+   "image": "Close-up of deep footprints in the snow stopping right in front of an old wooden barn door slightly open onto darkness.",
+   "mv": "avance",
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "On est en Allemagne, en mars 1922, dans une ferme perdue au milieu de nulle part.",
+   "image": "Very wide view of an isolated old German farm surrounded by snow and black forest at night, one window lit.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Il y vit avec sa femme, sa fille, et ses petits-enfants.",
+   "image": "An old German family sitting around a wooden table by an oil lamp in a dark farmhouse kitchen, {fermier} at the head of the table, {fille} next to him.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Alors il prend sa lampe, et il fouille partout. La grange, l'étable, la cave.",
+   "image": "{fermier} holding an oil lantern in a dark barn full of hay, seen from behind, long shadows.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Il n'y a personne.",
+   "image": "An empty dark barn at night, hay, wooden beams, a rope hanging, cold moonlight through the planks.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Mais cette nuit-là, ils entendent marcher. Juste au-dessus d'eux, dans le grenier.",
+   "image": "{fille} lying awake in bed at night looking up at the wooden ceiling with terrified eyes, dust falling from the boards.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "pas",
+    "grince"
+   ]
+  },
+  {
+   "dit": "Il monte, avec sa lampe. Et il n'y a rien.",
+   "image": "{fermier} climbing a wooden ladder through a trapdoor into a pitch-black attic, holding a lantern, seen from above.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Le lendemain, une des clés de la maison a disparu.",
+   "image": "Close-up of a row of old iron keys hanging on nails on a wooden wall, one nail is empty.",
+   "mv": "avance",
+   "sons": [
+    "verrou"
+   ]
+  },
+  {
+   "dit": "Et sur le perron, il trouve un journal. Personne ici ne l'a acheté.",
+   "image": "Close-up of a folded old newspaper lying on a snowy wooden doorstep in front of an old door.",
+   "mv": "avance",
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Tout ça, il le raconte à ses voisins. Mais il ne va pas voir la police.",
+   "image": "{fermier} talking with another old man over a wooden fence in the snow at dusk, both faces worried.",
+   "mv": "gauche",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Quelques jours plus tard, une nouvelle servante arrive. C'est son tout premier jour.",
+   "image": "{servante} standing at the door of an old dark farmhouse at dusk, snow falling, a light inside.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et dans l'ancienne chambre, on lui dit que la servante d'avant est partie parce que la maison était hantée.",
+   "image": "{servante} sitting on a small bed in a tiny dark room with an oil lamp, looking up at the ceiling.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Ce soir-là, un bruit vient de la grange.",
+   "image": "View from a dark farmhouse kitchen of a long black corridor leading to a barn door slightly open, faint light.",
+   "mv": "avance",
+   "sons": [
+    "grince",
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Quelqu'un y va, pour voir. Et il ne revient pas.",
+   "image": "{fille} seen from behind walking with an oil lamp down a dark corridor toward an open barn door.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "brume"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Alors un autre y va. Et puis un autre.",
+   "image": "Close-up portrait of {fermier} holding a lantern in front of total darkness, terrified, the light shaking.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Parce que dans le noir, derrière la porte...",
+   "image": "An old wooden barn door slowly opening onto total blackness, seen from the front, a lantern lying on the ground in front of it.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Quelqu'un les attend.",
+   "image": "The inside of a barn in almost total darkness, only the edge of a wooden beam visible on the left, everything else black.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of a gaunt man with pale staring eyes under a wide black hat emerging from total darkness, dirty skin, staring straight at the viewer, terrifying, harsh lantern light.",
+   "au": "attend",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Cette nuit-là, les six habitants de la ferme sont tués.",
+   "image": "The isolated farm at night under heavy snow, all the windows black, seen from the forest.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Mais le pire, c'est les jours d'après.",
+   "image": "The same isolated farm in grey morning light, smoke rising from the chimney, snow, nobody around.",
+   "mv": "avance",
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Les voisins voient la cheminée fumer. Les bêtes sont nourries. Quelqu'un mange dans la cuisine.",
+   "image": "An old farmhouse kitchen at night, one plate with fresh bread and meat on the table, a chair pulled back, a fire in the stove, nobody.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Le tueur, il vit là. Pendant des jours, dans leur maison.",
+   "image": "{homme} sitting alone at a wooden table in a dark farmhouse kitchen, seen from behind, eating by candlelight.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Et plus de cent ans après, on ne sait toujours pas qui c'était.",
+   "image": "Old yellowed photograph style view of an empty farmhouse in the snow, a dark blurry silhouette at the attic window.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Mais lui, il était là depuis le début. Au-dessus de leurs têtes.",
+   "image": "A dark attic with a flattened bed of straw between wooden beams, food scraps, and small holes in the floorboards with light coming from below.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ce bruit, au-dessus de ta tête, la nuit... c'est vraiment le voisin ?",
+   "image": "A dark modern bedroom at night seen from the bed, looking up at a ceiling with a closed square attic hatch, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same room and ceiling. The attic hatch is now open onto blackness and {homme} is looking down from it at the viewer.",
+   "au": "voisin"
+  }
+ ]
+}

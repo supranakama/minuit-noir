@@ -1,0 +1,276 @@
+{
+ "persos": {
+  "mere": "an English woman in her forties with short dark curly hair, wearing a green 1960s housecoat",
+  "pere": "an English man in his forties with slicked back dark hair, wearing a grey vest over a shirt",
+  "fille": "a frightened twelve year old girl with long dark hair, wearing a long buttoned blue dressing gown",
+  "moine": "a tall figure in a long black monk robe with a deep hood, a rotten skull-like grey face with empty eye sockets in the shadow"
+ },
+ "titre": "Ils lui avaient donné un prénom.",
+ "accroche": "IL S'APPELAIT FRED",
+ "annee": "Pontefract, 1966",
+ "tags": "#poltergeist #maisonhantee",
+ "source": "HuffPost UK et The Lineup, « Black Monk House »",
+ "plans": [
+  {
+   "dit": "Au milieu de la nuit, ils ouvrent les yeux. Et il y a quelqu'un, penché sur leur lit.",
+   "image": "View from a bed at night of a very tall black hooded silhouette leaning over the foot of the bed in a dark bedroom, face hidden.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "tremble"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Dans cette maison, ils ont vécu avec lui pendant des années.",
+   "image": "A small ordinary English brick house on a street corner at night in the fog, one upstairs window lit.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et au début, ils en rigolaient.",
+   "image": "{pere} and {mere} laughing at a kitchen table by a lamp, a cup floating in the air behind them in the shadow.",
+   "mv": "avance"
+  },
+  {
+   "dit": "On est à Pontefract, en Angleterre, en 1966.",
+   "image": "A sad street of identical English brick houses in the rain at dusk, 1960s cars.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Une famille s'installe, et dans la cuisine, il y a des flaques d'eau.",
+   "image": "Round puddles of water on the tiled floor of a dark 1960s kitchen, the reflection of a lamp, nobody.",
+   "mv": "avance",
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "On cherche la fuite. Il n'y en a pas.",
+   "image": "{pere} lying on a dark kitchen floor looking under the sink with a flashlight, confused.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Et puis les objets se mettent à voler.",
+   "image": "Plates, cups and a chair flying across a dark 1960s kitchen, {mere} protecting her head with her arms.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Les meubles tombent, dans des pièces où il n'y a personne.",
+   "image": "A heavy wooden wardrobe falling over in an empty dark bedroom, dust, motion blur.",
+   "mv": "droite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Alors ils lui donnent un petit nom. Ils l'appellent Fred.",
+   "image": "Close-up of a child's chalk drawing on a dark wall of a tall black figure with a hood next to a small family.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "Mais Fred, il ne joue plus.",
+   "image": "A dark upstairs hallway at night, a black hooded shape barely visible at the end, all the doors open.",
+   "mv": "avance",
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Il s'intéresse à leur fille. Elle a douze ans.",
+   "image": "{fille} standing alone in a dark hallway at night, seen from the front, a tall shadow on the wall behind her.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Une nuit, son lit se retourne.",
+   "image": "An overturned bed with the mattress and blankets on the floor in a dark bedroom at night, {fille} standing against the wall, terrified.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup",
+    "grince"
+   ]
+  },
+  {
+   "dit": "Et le lendemain, il fait froid dans toute la maison.",
+   "image": "The narrow staircase of a small English house at night covered with frost, visible cold mist, seen from below.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "La lumière s'éteint.",
+   "image": "Close-up of an old ceiling lamp going out in a dark hallway, only a faint glow in the filament.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "verrou"
+   ]
+  },
+  {
+   "dit": "Et dans le noir, ils entendent leur fille crier.",
+   "image": "{pere} and {mere} running in a dark hallway with a flashlight, terrified faces.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "coeur"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Elle est dans l'escalier. Et quelque chose la tire vers le haut.",
+   "image": "{fille} holding on to the railing of a dark staircase with both hands, pulled toward the darkness above, seen from the bottom of the stairs.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Son père lève la lampe.",
+   "image": "Close-up portrait of {pere} at the bottom of a dark staircase, raising a flashlight, terrified eyes looking up.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et en haut des marches... il est là.",
+   "image": "The top of a dark staircase in almost total darkness, only the edge of the last step visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of {moine} emerging from total darkness under a black hood, staring straight at the viewer, terrifying, harsh flashlight.",
+   "au": "là",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Après cette nuit-là, la famille dit avoir vu des marques de doigts, sur son cou.",
+   "image": "{mere} hugging {fille} on the stairs in the dark, both terrified, a flashlight on the floor.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Ils font venir un prêtre. Et ça ne fait qu'empirer.",
+   "image": "An old priest holding a cross in a dark living room, a candle blown out, a tall shadow with a hood behind him on the wall.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Et tous ceux qui l'ont vu décrivent la même chose : une robe noire, et une capuche.",
+   "image": "{moine} seen from behind walking through a dark living room, face not visible, faint light.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "On a raconté qu'un moine avait été pendu ici, il y a des siècles.",
+   "image": "An old wooden gallows on a hill at night in the fog, an empty rope moving in the wind, crows.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Ça, on n'en a jamais trouvé la preuve.",
+   "image": "Close-up of old dusty parish registers on a table by a candle, a hand turning a page, unreadable text.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et puis un jour, tout s'est arrêté. D'un coup.",
+   "image": "A quiet empty 1960s living room in grey morning light, a chair in the middle of the room.",
+   "mv": "avance",
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Mais la maison, elle est toujours là. Et des gens paient pour y dormir.",
+   "image": "The small English brick house at night today, a black shape at the upstairs window, seen from the street.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... tu éteins la lumière de l'escalier, avant de monter ?",
+   "image": "A dark modern staircase in a house at night seen from the bottom, blackness at the top.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same staircase. {moine} is now standing at the top of the stairs, looking down at the viewer.",
+   "au": "monter"
+  }
+ ]
+}

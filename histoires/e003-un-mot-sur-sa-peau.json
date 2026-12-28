@@ -1,0 +1,258 @@
+{
+ "persos": {
+  "garcon": "a pale fourteen year old boy with messy dark hair, wearing buttoned striped pajamas with long sleeves",
+  "pretre": "an old catholic priest with white hair and a lined face, wearing a black cassock with a white collar and a purple stole",
+  "jeune": "a younger catholic priest with short dark hair, wearing a black cassock with a white collar",
+  "demon": "a demonic face with cracked grey skin, glowing pale eyes, a wide mouth full of broken teeth"
+ },
+ "titre": "Les lettres sont apparues sur sa peau.",
+ "accroche": "LE VRAI EXORCISTE",
+ "annee": "États-Unis, 1949",
+ "tags": "#exorciste #exorcisme",
+ "source": "Wikipédia, « Exorcism of Roland Doe »",
+ "plans": [
+  {
+   "dit": "Le film L'Exorciste, il ne vient pas de nulle part.",
+   "image": "Silhouette of a priest with a hat and a bag seen from behind, standing under a street lamp in thick fog in front of a dark brick house at night.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Il vient d'un garçon de 14 ans, dont on a caché le nom pendant plus de soixante-dix ans.",
+   "image": "{garcon} sitting alone on a bed in a dark bedroom at night, seen from behind, a crucifix on the wall above him.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "On est aux États-Unis, en 1949. Dans les dossiers, on l'appelle Roland.",
+   "image": "Close-up of an old yellowed paper file on a wooden desk, a black and white blurry photo of a boy with his face scratched out, a dim desk lamp.",
+   "mv": "gauche"
+  },
+  {
+   "dit": "Il est fils unique, et la personne dont il est le plus proche, c'est sa tante.",
+   "image": "{garcon} and an elegant middle-aged woman in a 1940s dress sitting face to face at a small round table by candlelight, seen from the side.",
+   "mv": "avance"
+  },
+  {
+   "dit": "C'est elle qui lui apprend à parler aux morts, avec une planche ouija.",
+   "image": "Close-up of two hands resting on a wooden pointer on an old ouija board, candlelight, deep shadows.",
+   "mv": "avance",
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et puis un jour, sa tante meurt.",
+   "image": "{garcon} in a dark coat standing alone in front of a fresh grave in a foggy cemetery, seen from behind, bare trees.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Alors le garçon ressort la planche, et il essaie de lui parler.",
+   "image": "{garcon} alone in a dark attic at night, kneeling in front of an ouija board, a single candle.",
+   "mv": "avance",
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et quelque chose lui répond. Mais ce n'est pas sa tante.",
+   "image": "Close-up of an ouija board pointer moving alone, nobody touching it, the candle flame blown sideways, total darkness behind.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Dans la maison, on entend gratter, puis marcher, puis frapper dans les murs.",
+   "image": "A dark 1940s hallway at night with old wallpaper, long scratches spreading on the wall, a flickering ceiling lamp.",
+   "mv": "droite",
+   "sons": [
+    "toc",
+    "pas"
+   ]
+  },
+  {
+   "dit": "Les meubles bougent tout seuls. Des objets volent, quand il est là.",
+   "image": "{garcon} curled up in a corner of a dark bedroom at night while a chair, books and a lamp float in the air around him.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Alors la famille l'envoie dormir chez un pasteur, juste une nuit.",
+   "image": "{garcon} standing in the doorway of a dark house at night with a small suitcase, a worried older man in a grey suit holding the door.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et le lendemain matin, le pasteur leur dit une seule chose : il vous faut un prêtre.",
+   "image": "Close-up portrait of an older man in a grey suit with sleepless terrified eyes, grey morning light through a curtain.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Les prêtres l'emmènent dans un hôpital, et ils ferment la porte.",
+   "image": "Long dark hospital corridor at night in the 1940s, {pretre} and {jeune} seen from behind walking toward a closed door at the end.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "pas",
+    "grince"
+   ]
+  },
+  {
+   "dit": "Ils commencent à prier.",
+   "image": "{pretre} standing over a hospital bed at night holding a wooden cross and an open book, a single bedside lamp, harsh shadows, {garcon} lying under a white sheet.",
+   "mv": "avance",
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et le lit se met à trembler.",
+   "image": "An old iron hospital bed shaking violently in a dark room, blurred sheets, {jeune} stepping back in fear.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup",
+    "grince"
+   ]
+  },
+  {
+   "dit": "Et là, sous leurs yeux, des marques apparaissent sur sa peau. Toutes seules.",
+   "image": "Close-up of a boy's forearm on a white sheet, thin red scratches forming, two priests' shadows on the wall.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Ce ne sont pas des griffures au hasard. Ce sont des lettres.",
+   "image": "Close-up portrait of {jeune} leaning forward in the dark, horrified, lit from below by a lamp.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Elles forment un mot.",
+   "image": "{pretre} and {jeune} leaning over the bed in the dark, seen from the foot of the bed, a lamp shaking above them.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Un seul mot... Enfer.",
+   "image": "Total darkness in a hospital room, only the white edge of a sheet visible at the bottom, everything else black.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: {demon} emerging from total darkness, staring straight at the viewer, terrifying, lit by a harsh light from below.",
+   "au": "Enfer",
+   "alt_neuf": true
+  },
+  {
+   "dit": "D'un coup, le garçon arrache un bras aux sangles, et il casse le nez d'un prêtre.",
+   "image": "{jeune} falling backwards in a dark hospital room holding his face, the bed behind him, overturned lamp, dramatic shadows.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup",
+    "cri"
+   ]
+  },
+  {
+   "dit": "Et ils recommencent, nuit après nuit, pendant des semaines.",
+   "image": "A hospital building at night in heavy rain seen from outside, one single window lit on the top floor.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et puis un jour, sans prévenir, tout s'arrête.",
+   "image": "{garcon} sitting calmly on a hospital bed in grey morning light, looking at the window, his face turned away.",
+   "mv": "avance",
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Pour les sceptiques, c'était juste un adolescent en souffrance, et un très bon acteur.",
+   "image": "A doctor in a white coat in a dark office at night, looking at a file, half of his face in shadow.",
+   "mv": "gauche"
+  },
+  {
+   "dit": "Mais lui, il a grandi. Il a eu un métier, une famille.",
+   "image": "An old man in a dark suit seen from behind, sitting alone on a park bench in the fog, facing a leafless tree.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et son vrai nom est resté secret, jusqu'à sa mort, en 2020.",
+   "image": "Close-up of an old wooden ouija board lying in the dust of a dark attic, spider webs, a faint moonbeam.",
+   "mv": "avance",
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... si on te tend une planche ouija, ce soir... tu joues ?",
+   "image": "A dark modern teenage bedroom at night, an ouija board on the floor in the middle of the room, blue light from the window, a dark corner behind.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "souffle",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same bedroom and the same board. In the dark corner behind, {demon} is now visible, a tall black figure looking at the viewer.",
+   "au": "joues"
+  }
+ ]
+}

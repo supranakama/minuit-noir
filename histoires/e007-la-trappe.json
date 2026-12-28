@@ -1,0 +1,279 @@
+{
+ "persos": {
+  "philip": "an old American man with white hair and round glasses, wearing a brown 1940s cardigan and a tie",
+  "veuve": "an old American woman with white hair in a bun, wearing a black dress with a cameo brooch",
+  "gouv": "a middle-aged housekeeper with dark hair, wearing a dark 1940s dress and a white apron",
+  "agent": "an American police officer in a dark 1940s uniform and cap",
+  "homme": "an extremely thin man with skeletal limbs, hollow cheeks, sunken wild eyes, long dirty hair and beard, wearing filthy torn grey clothes"
+ },
+ "titre": "La police avait fouillé partout. Sauf là-haut.",
+ "accroche": "IL ÉTAIT AU-DESSUS",
+ "annee": "Denver, 1941",
+ "tags": "#denver #truecrime",
+ "source": "Wikipédia, « Theodore Coneys »",
+ "plans": [
+  {
+   "dit": "Dans le plafond d'un placard, il y a une petite trappe.",
+   "image": "Looking up at the ceiling of a dark narrow closet, a very small square wooden trapdoor, slightly open onto blackness.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Elle est tellement petite que la police a dit : personne ne peut passer là-dedans.",
+   "image": "Two police officers in dark 1940s uniforms pointing a flashlight at a tiny trapdoor in a closet ceiling, seen from below, one shaking his head.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et c'est là qu'ils se sont trompés.",
+   "image": "Close-up of long dirty fingers holding the edge of a small wooden trapdoor from the inside, blackness behind.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "On est à Denver, aux États-Unis, en octobre 1941.",
+   "image": "An old dark two-storey American brick house at night in autumn, dead leaves, one window lit, 1940s car.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Philip est un vieil homme. Sa femme est à l'hôpital, alors il vit seul depuis quelques semaines.",
+   "image": "{philip} eating alone at a small kitchen table by a hanging lamp, an empty chair in front of him.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et un soir, il entend du bruit dans sa cuisine.",
+   "image": "{philip} waking up in his bed in a dark bedroom, sitting up, listening, frightened.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Il descend. Et devant son frigo ouvert, il y a quelqu'un.",
+   "image": "A dark 1940s kitchen seen from the doorway, an open fridge with cold light and the silhouette of {homme} crouching in front of it, seen from behind.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Philip n'en réchappera pas.",
+   "image": "A pair of round broken glasses lying on a dark kitchen floor, cold light of an open fridge.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Quand la police arrive, toutes les portes sont fermées. De l'intérieur.",
+   "image": "{agent} in front of a locked wooden front door with a chain at night, trying the handle, seen from behind.",
+   "mv": "avance",
+   "fx": [
+    "gyro"
+   ],
+   "sons": [
+    "sirene"
+   ]
+  },
+  {
+   "dit": "Aucune fenêtre cassée, aucune trace. Personne n'a pu sortir.",
+   "image": "{agent} searching a dark 1940s living room with a flashlight, seen from behind, long shadows.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Alors l'enquête s'arrête là. Et sa veuve rentre à la maison.",
+   "image": "{veuve} standing in the dark hallway of an old house with a suitcase, looking at the staircase, seen from behind.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Elle n'est pas seule, une gouvernante vit avec elle.",
+   "image": "{veuve} and {gouv} sitting by a lamp in a dark living room, both looking up at the ceiling.",
+   "mv": "avance"
+  },
+  {
+   "dit": "Et très vite, la nuit, il y a des bruits.",
+   "image": "A dark staircase in an old house at night seen from the bottom, a faint shadow on the wall at the top.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Des pas. De la vaisselle qui bouge. De la nourriture qui disparaît.",
+   "image": "Close-up of an open kitchen cupboard at night with an empty plate, crumbs and an overturned glass, dim light.",
+   "mv": "droite",
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "La gouvernante est persuadée que la maison est hantée. Elle s'en va.",
+   "image": "{gouv} leaving an old dark house in a hurry at night with a suitcase, looking back at an upstairs window.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ]
+  },
+  {
+   "dit": "Et la veuve aussi finit par partir.",
+   "image": "The old brick house at night with closed shutters and a dead garden, abandoned.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "La maison est vide. Et pourtant, les voisins voient des lumières s'allumer.",
+   "image": "The abandoned old house at night seen from the street, a faint light behind an upstairs curtain and a thin human shadow.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Alors des policiers la surveillent. Et neuf mois après le meurtre, ils entendent un verrou, à l'étage.",
+   "image": "{agent} in a dark hallway at night looking up at the ceiling, flashlight in his hand, tense face.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "verrou"
+   ]
+  },
+  {
+   "dit": "Ils montent en courant. Et dans le placard...",
+   "image": "Point of view running up a dark old staircase with a flashlight beam, an open closet door at the top.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "tremble"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Ils voient deux jambes, qui remontent dans la trappe.",
+   "image": "Two very thin dirty bare feet and legs disappearing up into a tiny trapdoor in a closet ceiling, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "tremble"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Un policier attrape une cheville. Il tire.",
+   "image": "Close-up of a policeman's hand gripping a very thin dirty ankle hanging from a small trapdoor, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et là-haut... quelqu'un le regarde.",
+   "image": "Looking up into a tiny square black hole in a dark ceiling, everything else in darkness.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of {homme} looking down from total darkness, wild wide eyes, open mouth, staring straight at the viewer, terrifying, harsh flashlight.",
+   "au": "regarde",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Il vivait là. Dans un espace grand comme un cercueil.",
+   "image": "A tiny cramped attic space under a roof with filthy blankets, tin cans and spider webs, lit by a flashlight.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Il était entré avant le meurtre. Et il n'était jamais ressorti.",
+   "image": "Close-up portrait of {homme} in darkness, head bowed, looking up at the viewer.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ]
+  },
+  {
+   "dit": "Et chaque nuit, pendant des mois, il avait écouté la veuve, juste en dessous.",
+   "image": "View through a crack in a wooden ceiling looking down at {veuve} sleeping in her bed in a dark bedroom, moonlight.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... tu as déjà regardé ce qu'il y a au-dessus de ton placard ?",
+   "image": "Looking up at the ceiling of a dark modern walk-in closet with hanging clothes, a small closed square hatch in the ceiling.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "grince",
+    "coup_sourd"
+   ],
+   "alt": "Keep exactly the same closet and clothes. The ceiling hatch is now open and the pale face of {homme} is looking down from the blackness at the viewer.",
+   "au": "placard"
+  }
+ ]
+}
