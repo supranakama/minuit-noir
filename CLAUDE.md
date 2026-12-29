@@ -20,6 +20,8 @@ Chaîne TikTok `minuitapres`, en français : 3 histoires d'horreur illustrées p
 À refaire : tête ou membre qui flotte, corps ou main déformés, texte, signature ou logo visibles, image qui contredit la phrase, apparition invisible ou ridicule, révélation ratée (image `NNb` du plan « choc »), dernière image trop discrète. Un visage effrayant doit être un mort, un spectre ou une créature pâle : ne jamais décrire un monstre par une peau noire ou foncée (l'image devient raciste) ; écrire « chalk white skin », « human face of a corpse », « very wide pale eyes ». Éviter « skull-like » et « rotten » : on obtient un crâne d'Halloween, moins effrayant qu'un visage humain figé qui regarde le spectateur. Le visage doit remplir l'image au 1er plan et au choc. Pas de gore, rien de sexualisé, enfants toujours habillés et jamais blessés à l'image. Ne pas chercher la perfection : ne refaire que ce qui se remarque.
 
 ## Écrire une histoire
+**Avant d'écrire, lire `analyses/APPRENTISSAGES.md`** et appliquer ses leçons et l'essai de la semaine : elles viennent des vraies statistiques et passent avant les préférences de style ci-dessous, mais jamais avant les règles sur les faits, les images, la durée (moins d'une minute) et les limites.
+
 Modèles à suivre : `e006` à `e011` (demande de la personne du 29/12/2026 : plus flippant, plus angoissant, accroche immédiate, **moins d'une minute**, droit au but). `e001` à `e005` sont l'ancien format long : ne plus s'en inspirer pour la structure.
 - **Faits** : partir d'une affaire réelle documentée, lue sur au moins une source sérieuse (WebSearch puis WebFetch), citée dans `source:`. Dates, lieux et faits principaux exacts. La mise en scène de la peur peut être inventée (la vidéo affiche « Inspiré de faits réels »), mais pour des personnes vivantes identifiables, écrire « imagine » ou « ils racontent », et n'accuser personne qui n'a pas été condamné. Dire honnêtement quand c'est contesté. Pas de victime récente nommée, pas de suicide, pas d'enfant tué montré.
 - **Durée** : 15 à 17 plans, 135 à 160 mots (refusé au-delà de 165), soit 50 à 58 secondes. Le robot refuse une voix trop longue. Chaque phrase doit faire peur ou faire avancer : supprimer prénoms, contexte et détails inutiles.
@@ -32,6 +34,11 @@ Modèles à suivre : `e006` à `e011` (demande de la personne du 29/12/2026 : pl
 - Mouvements : avance recule gauche droite haut bas fixe vite. Effets : neon lampe brume tremble coeur souffle video gyro eclair sombre apercu. Sons : coup coup_sourd coeur vibre verrou pas goutte souffle glisse grince sirene toc cri pluie silence choc frappe rale craque.
 - Format d'une ligne : `phrase # mouvement effets # sons # image # variante @ mot @ neuf # nom`. Ne pas utiliser `#` ni `@` ailleurs.
 - Numéro : suivre le dernier `eNNN`. Vérifier que le sujet n'est pas déjà traité (`histoires/`, `affaires/` contient d'anciens faits vérifiés réutilisables, `sujets.txt` des idées).
+
+## Analyse du dimanche
+- Statistiques par vidéo : Buffer `list_posts` (statut sent, `includeMetrics: true`) : vues, personnes touchées, j'aime, commentaires, partages, engagement, durée moyenne de visionnage. Rétention moyenne estimée = durée moyenne de visionnage / durée de la vidéo. Buffer ne donne ni la courbe seconde par seconde, ni le taux de fin exact, ni les abonnés : seule la personne les voit, dans TikTok Studio.
+- Retrouver l'histoire d'une publication grâce au début de sa légende (`legende:` dans `histoires/src`).
+- Les vidéos de moins de 48 h ont des chiffres provisoires. Avec moins de 200 vues par vidéo, une différence ne prouve rien.
 
 ## Limites
 - Ne jamais toucher à une vidéo déjà publiée, ni aux réglages du compte, ni aux secrets. Ne jamais demander de clé ou de mot de passe.
