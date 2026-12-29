@@ -3,7 +3,7 @@
   "mere": "a pale American woman in her thirties with brown hair in an Edwardian bun, wearing a long white high-collared 1912 dress",
   "pere": "a pale American man in his forties with a dark moustache, wearing a dark 1912 suit",
   "frere": "a man in his thirties with a short beard and round glasses, wearing a grey 1912 coat and a hat",
-  "dame": "a dead looking woman in a long black Victorian mourning dress and black veil, chalk white rotten skull-like face, empty black eye sockets, extremely long thin fingers"
+  "dame": "a dead looking woman in a long black Victorian mourning dress and black veil, the human face of a drowned corpse with chalk white skin, very wide milky white eyes, dark veins, black lips, extremely long thin fingers"
  },
  "titre": "Ce n'était pas un fantôme. C'était pire.",
  "accroche": "ELLE EST AU PIED DU LIT",
@@ -14,7 +14,7 @@
  "plans": [
   {
    "dit": "Elle est debout au pied de ton lit. Et tu n'arrives plus à respirer.",
-   "image": "View from a bed in a pitch-black bedroom at night: {dame} standing right at the foot of the bed, leaning forward over it, black veil lifted, chalk white rotten face staring straight at the viewer, terrifying.",
+   "image": "View from a bed in a pitch-black bedroom at night: {dame} leaning over the bed toward the viewer, very close, her human face filling the upper half of the frame, black veil lifted, staring straight at the viewer, terrifying.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -134,7 +134,7 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the chalk white rotten face of {dame} leaning down from total darkness, black veil lifted, empty black eye sockets, an impossibly wide smile full of thin teeth, staring straight at the viewer, terrifying, harsh candle light from below.",
+   "alt": "Extreme close-up filling the whole frame: the human face of {dame} leaning down from total darkness, black veil lifted, wide milky eyes, an impossibly wide stretched smile full of thin teeth, staring straight at the viewer, terrifying, harsh candle light from below.",
    "au": "sourit",
    "alt_neuf": true
   },
@@ -193,7 +193,7 @@
     "souffle",
     "frappe"
    ],
-   "alt": "Keep exactly the same bedroom. {dame} is now standing at the foot of the bed, very close, leaning toward the viewer, chalk white face.",
+   "alt": "Keep exactly the same bedroom. {dame} is now standing at the foot of the bed, very close and large in the frame, leaning toward the viewer, chalk white human face.",
    "au": "sors"
   }
  ]

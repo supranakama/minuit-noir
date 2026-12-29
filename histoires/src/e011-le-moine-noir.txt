@@ -6,10 +6,10 @@ source: HuffPost UK et The Lineup, « Black Monk House »
 p.mere: an English woman in her forties with short dark curly hair, wearing a green 1960s housecoat
 p.pere: an English man in his forties with slicked back dark hair, wearing a grey vest over a shirt
 p.fille: a frightened twelve year old girl with long dark hair, wearing a long buttoned blue dressing gown
-p.moine: a tall figure in a long black monk robe with a deep hood, a chalk white rotten skull-like face with empty eye sockets in the shadow, long bony hands
+p.moine: a tall figure in a long black monk robe with a deep hood, the human face of a corpse with chalk white skin, eyelids sewn shut and black lips in the shadow of the hood, long bony hands
 legende: Ils lui avaient donné un prénom. 🕯️\nEt toi, tu éteins la lumière avant de monter l'escalier ?
 ---
-Il est penché sur ton lit. Il porte une capuche. Et il n'a pas de visage. # vite tremble # frappe rale # View from a bed in a pitch-black bedroom at night: {moine} leaning over the viewer, deep black hood, only blackness and two empty sockets inside, long bony hands reaching down, terrifying.
+Il est penché sur ton lit. Il porte une capuche. Et il n'a pas de visage. # vite tremble # frappe rale # View from a bed in a pitch-black bedroom at night: {moine} leaning over the viewer, deep black hood, only blackness inside where the face should be, long bony hands reaching down, terrifying.
 Angleterre, 1966. Dans cette maison, les meubles tombent tout seuls. # avance brume # coup # A dark 1960s English living room at night, a heavy wooden wardrobe tipping over by itself, nobody around, one lamp.
 Des objets volent. Et il n'y a personne. # droite tremble # craque # Dark 1960s kitchen at night, plates and cups floating in the air in the middle of the room, nobody, cold light.
 Au début, ils en rient. Ils l'appellent Fred. # avance neon # coup_sourd # {pere} and {mere} sitting at a kitchen table with nervous smiles under a lamp, a tall hooded black silhouette standing in the dark doorway behind them.
@@ -18,7 +18,7 @@ Une nuit, son lit se retourne. # avance tremble # coup # A dark 1960s bedroom at
 Et puis un soir, la maison devient glaciale. Tout s'éteint. # avance neon sombre apercu # verrou # A long dark hallway in an old English house at night, one bulb dying, frost on the wallpaper, white breath in the air.
 Dans le noir, la petite hurle. Quelque chose la tire dans l'escalier. # avance tremble coeur # cri # {fille} gripping the bottom banister of a dark staircase with both hands, seen from behind, looking up into total blackness, her dressing gown sleeve pulled upward by a shadow.
 Son père court. Il lève la lampe... # avance lampe coeur tremble # pas # Close-up portrait of {pere} at the bottom of a dark staircase raising a lantern, terrified face looking up, darkness behind.
-<whispers> Et en haut, ça tourne la tête. # vite tremble # silence choc # The top of a dark staircase in almost total darkness, only the last step barely visible. # Extreme close-up filling the whole frame: the chalk white rotten skull-like face of {moine} inside a black hood, empty eye sockets, jaw wide open, staring straight at the viewer, terrifying, harsh lantern light from below. @ tête @ neuf
+<whispers> Et en haut, ça tourne la tête. # vite tremble # silence choc # The top of a dark staircase in almost total darkness, only the last step barely visible. # Extreme close-up filling the whole frame: the human corpse face of {moine} inside a black hood, eyelids sewn shut, jaw wide open, facing straight at the viewer, terrifying, harsh lantern light from below. @ tête @ neuf
 Après ça, la famille raconte qu'elle avait des marques de doigts sur le cou. # recule brume # coup_sourd # {mere} holding {fille} tightly in her arms in a dark living room, both seen from behind, one lamp, a hooded shadow on the wall.
 Ils appellent un prêtre. Ça ne fait qu'empirer. # avance neon # craque # An old priest in black holding a candle in a dark hallway, terrified, the flame blown sideways, a black hooded figure behind him.
 Et un jour, tout s'arrête. Sans raison. # avance brume # souffle # An empty dark staircase in an old English house, one dying bulb, thick silence, dust in the air.

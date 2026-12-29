@@ -3,7 +3,7 @@
   "fermier": "an old German farmer with a grey beard and a worn hat, wearing a heavy dark wool coat",
   "fille": "a tired German woman in her thirties with braided brown hair, wearing a dark 1920s dress and a grey shawl",
   "servante": "a young woman with a headscarf and a grey 1920s coat, carrying a small suitcase",
-  "homme": "a tall gaunt man in a long black coat and a wide black hat, chalk white skull-like face, sunken cheeks, wide pale staring eyes"
+  "homme": "a tall gaunt man in a long black coat and a wide black hat, a living human face with chalk white skin, sunken cheeks, very wide bulging pale eyes that never blink, thin blue lips"
  },
  "titre": "Ils entendaient marcher au-dessus de leurs têtes.",
  "accroche": "IL EST DANS LE GRENIER",
@@ -14,7 +14,7 @@
  "plans": [
   {
    "dit": "Il y a quelqu'un dans leur grenier. Et ils ne le savent pas encore.",
-   "image": "Close-up of the chalk white skull-like face of {homme} hiding in a pitch-black attic, peering between two rough wooden planks, one wide pale eye staring straight at the viewer, cracked lips, terrifying.",
+   "image": "Extreme close-up of {homme} hiding in a pitch-black attic, his human face filling the frame between two rough wooden planks, insane wide eyes staring straight at the viewer, slight unnatural smile, terrifying.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -56,7 +56,7 @@
   },
   {
    "dit": "Il fouille partout. Il n'y a personne.",
-   "image": "{fermier} seen from behind entering a huge pitch-black barn, holding one lantern, enormous distorted shadows on the walls.",
+   "image": "{fermier} seen from behind entering a huge pitch-black barn, one lantern standing on the ground far in front of him, empty hands, enormous distorted shadows on the walls.",
    "mv": "avance",
    "fx": [
     "lampe"
@@ -145,7 +145,7 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the chalk white skull-like face of {homme} lunging out of total darkness, mouth wide open, wide pale eyes staring straight at the viewer, terrifying, harsh lantern light from below.",
+   "alt": "Extreme close-up filling the whole frame: the human face of {homme} lunging out of total darkness, mouth wide open, wide pale eyes staring straight at the viewer, terrifying, harsh lantern light from below.",
    "au": "là",
    "alt_neuf": true
   },
@@ -201,7 +201,7 @@
     "pas",
     "frappe"
    ],
-   "alt": "Looking straight up at the ceiling of a dark modern bedroom: an open square attic hatch onto total blackness, and the chalk white face of a gaunt man with wide staring eyes under a black hat leaning down out of the hatch, one long pale hand gripping its edge, looking down at the viewer, faint blue light.",
+   "alt": "Looking straight up at the ceiling of a dark modern bedroom: an open square attic hatch onto total blackness, and the chalk white face of a gaunt man with wide staring eyes under a black hat leaning far down out of the hatch, very close to the viewer, his face large in the center of the frame, one long pale hand gripping the edge, faint blue light.",
    "au": "voisin",
    "alt_neuf": true
   }

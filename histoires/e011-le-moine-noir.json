@@ -3,7 +3,7 @@
   "mere": "an English woman in her forties with short dark curly hair, wearing a green 1960s housecoat",
   "pere": "an English man in his forties with slicked back dark hair, wearing a grey vest over a shirt",
   "fille": "a frightened twelve year old girl with long dark hair, wearing a long buttoned blue dressing gown",
-  "moine": "a tall figure in a long black monk robe with a deep hood, a chalk white rotten skull-like face with empty eye sockets in the shadow, long bony hands"
+  "moine": "a tall figure in a long black monk robe with a deep hood, the human face of a corpse with chalk white skin, eyelids sewn shut and black lips in the shadow of the hood, long bony hands"
  },
  "titre": "Ils lui avaient donné un prénom.",
  "accroche": "IL N'A PAS DE VISAGE",
@@ -14,7 +14,7 @@
  "plans": [
   {
    "dit": "Il est penché sur ton lit. Il porte une capuche. Et il n'a pas de visage.",
-   "image": "View from a bed in a pitch-black bedroom at night: {moine} leaning over the viewer, deep black hood, only blackness and two empty sockets inside, long bony hands reaching down, terrifying.",
+   "image": "View from a bed in a pitch-black bedroom at night: {moine} leaning over the viewer, deep black hood, only blackness inside where the face should be, long bony hands reaching down, terrifying.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -128,7 +128,7 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the chalk white rotten skull-like face of {moine} inside a black hood, empty eye sockets, jaw wide open, staring straight at the viewer, terrifying, harsh lantern light from below.",
+   "alt": "Extreme close-up filling the whole frame: the human corpse face of {moine} inside a black hood, eyelids sewn shut, jaw wide open, facing straight at the viewer, terrifying, harsh lantern light from below.",
    "au": "tête",
    "alt_neuf": true
   },

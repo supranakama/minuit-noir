@@ -10,7 +10,7 @@ p.agent: an American police officer in a dark 1940s uniform and cap
 p.homme: an extremely thin man with skeletal limbs, chalk white skin, hollow cheeks, sunken wild pale eyes, long dirty hair and beard, wearing filthy torn grey clothes
 legende: Il y avait un homme dans leur plafond. 🕳️\nEt toi, au-dessus de ton placard, il y a quoi ?
 ---
-Il y a un homme dans ton plafond. Et il t'écoute dormir. # vite tremble # frappe rale # Looking up from a bed at night: a square black hole in a dark ceiling, the chalk white skeletal face of {homme} leaning out of it upside down, long hair hanging, wide wild eyes staring straight at the viewer, terrifying.
+Il y a un homme dans ton plafond. Et il t'écoute dormir. # vite tremble # frappe rale # Extreme close-up looking straight up at a square black hole in a dark ceiling: the chalk white human face of {homme} leaning down out of the hole, very close, filling the center of the frame, long dirty hair hanging down, wide wild eyes staring straight at the viewer, terrifying.
 C'est arrivé à Denver, en 1941. # avance brume # coup_sourd # An old dark two-storey American brick house at night, dead trees, one window lit upstairs, thick fog.
 Un soir, Philip entend du bruit, en bas. Il descend. # avance neon # craque # {philip} seen from behind going down a dark staircase at night, one hand on the wall, a cold light glowing from the kitchen below.
 Quelqu'un est accroupi devant son frigo. # avance tremble # rale # A dark 1940s kitchen seen from the doorway, an open fridge with cold light and the skeletal silhouette of {homme} crouching in front of it, seen from behind, spine visible through torn clothes.
