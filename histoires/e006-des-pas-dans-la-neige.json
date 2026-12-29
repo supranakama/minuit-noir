@@ -54,7 +54,7 @@
   },
   {
    "dit": "Alors il prend sa lampe, et il fouille partout. La grange, l'étable, la cave.",
-   "image": "{fermier} holding an oil lantern in a dark barn full of hay, seen from behind, long shadows.",
+   "image": "{fermier} seen from behind in a dark barn, his right arm raised holding up one single oil lantern above his shoulder, his left arm hanging down with an empty hand, hay, deep shadows.",
    "mv": "gauche",
    "fx": [
     "lampe"

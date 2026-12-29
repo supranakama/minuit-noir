@@ -6,6 +6,7 @@ Chaîne TikTok `minuitapres`, en français : 3 histoires d'horreur illustrées p
 - `.github/workflows/robot.yml` tourne chaque jour vers 14 h 17 (Paris) et prépare les 3 vidéos **du lendemain** (12:30, 18:30, 21:30, heure de Paris), puis les programme dans Buffer. `etat.json` note ce qui est déjà fait : ne pas le modifier à la main sans raison.
 - Histoires : `histoires/src/eNNN-nom.txt` (format compact, à écrire), converties par `python3 outils/convertir.py histoires/src/eNNN-*.txt` en `histoires/eNNN-nom.json`. Vérifier avec `python3 -m robot verifier` (numpy, scipy et opencv requis).
 - Après chaque vidéo, la branche `rendu-eNNN` contient `planche-images.jpg` (toutes les images, numérotées), `planche-video.jpg` (la vidéo finie, une vue toutes les 2 s), chaque image `NN.jpg` / `NNb.jpg`, et `info.json` (heure prévue `quand`, numéro du `post` Buffer).
+- Netteté : chaque dessin (576x1024) est agrandi par IA (`NN_hd.jpg`, Real-ESRGAN, environ 3 min par image) ; si ça échoue, le dessin d'origine est utilisé. `vue-1.jpg` à `vue-3.jpg` montrent la vidéo finie en taille réelle. Vidéo limitée à environ 88 Mo (Buffer refuse plus de 100 Mo).
 - Images et voix déjà dans `rendu-eNNN` sont réutilisées si la consigne et le texte n'ont pas changé.
 
 ## Commandes (gh)
