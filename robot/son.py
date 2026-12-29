@@ -160,6 +160,7 @@ def mixer(duree, voix, plans, graine, choc=None, coeur=(), silences=()):
         if m > 0: s = s / m * g; fx[0, i:i + len(s)] += s * (1 - max(pan, 0)); fx[1, i:i + len(s)] += s * (1 + min(pan, 0))
     for p in plans:
         d, l = p["t0"], p["t1"] - p["t0"]; q = d + l * p.get("bascule", .5) if p.get("alt") else d + .05
+        for c in p.get("coupes", []): poser(B.coup(), c, .60)
         for s in p.get("sons", []):
             if s == "silence": continue
             elif s == "choc": poser(B.montee(), q - 2.2, .26); poser(B.choc(), q, 1.7)

@@ -1,38 +1,21 @@
-titre: Même les policiers ont eu peur d'entrer.
-accroche: LE RAPPORT EXISTE
+titre: Même les policiers ont eu peur de cette armoire.
+accroche: IL EST DANS TON ARMOIRE
+format: court
 annee: Madrid, 1992
-tags: +veronica +ouija
+tags: +ouija +madrid
 source: El Heraldo et Creepy Catalog, « Expediente Vallecas »
-p.mere: a Spanish woman in her forties with dark hair tied back and tired eyes, wearing a dark green dressing gown
-p.pere: a Spanish man in his late forties with a moustache and black hair, wearing a white shirt and a dark cardigan
-p.lyceenne: an eighteen year old Spanish young woman with long dark hair, wearing a grey school sweater and a white collar
 p.agent: a Spanish police officer in a dark blue 1990s uniform and cap
-p.ombre: a very tall thin completely black humanoid figure with no face, only two faint pale eyes
+p.chose: a tall gaunt figure with the human face of a corpse, chalk white skin, very wide pale eyes, long thin fingers, long wet black hair
+legende: Même les policiers ont eu peur de cette armoire. 🚪\nEt toi, la tienne est bien fermée ce soir ?
 ---
-Une nuit, des policiers entrent dans un appartement. Et ils en ressortent terrifiés. # avance brume # coup_sourd # Four police officers in dark blue uniforms hurrying out of an old apartment building at night in the rain, frightened faces, one looking back.
-Ce qu'ils ont vu, ils l'ont écrit. Et ce rapport, il existe vraiment. # avance # # Close-up of an old typewritten document in a brown folder on a dark desk, a red stamp, a dim lamp, unreadable lines.
-On est à Madrid, au début des années 90. # recule brume # # Old brick apartment blocks in a poor district of Madrid at night, laundry on the balconies, one window lit, light rain.
-Une lycéenne joue au ouija avec ses amies, en cachette, pendant les cours. # avance # souffle # {lyceenne} and two other students leaning over an ouija board in a dark empty classroom, candlelight, seen from the front.
-Et ce jour-là, le verre se brise. Tout seul. # avance tremble # coup verrou # Close-up of a drinking glass shattering on an ouija board, dark smoke rising from inside the glass, hands pulling away.
-Les semaines suivantes, elle n'est plus la même. Elle dit que des gens la regardent, la nuit. # avance neon # souffle # {lyceenne} sitting up in her bed at night, wide awake, blanket pulled up to her chin, staring at a dark corner of the room.
-Des gens sans visage, debout, autour de son lit. # avance brume # souffle # View from a bed at night of several tall black human silhouettes without faces standing around the bed in a dark room, faint moonlight.
-Et quelques mois plus tard, elle meurt à l'hôpital, sans que personne comprenne pourquoi. # avance brume # coup_sourd # An empty hospital bed with white sheets in a dark room at night, a chair next to it, one flickering neon light.
-Alors, chez ses parents, ça commence. # avance # # {mere} and {pere} sitting side by side in black clothes on an old sofa in a dark living room, a framed photo with a candle in front of them.
-Les portes claquent, en pleine nuit. # avance tremble # coup # A long dark corridor in an old apartment at night, all the doors half open, one slamming.
-La photo de leur fille tombe, et elle se met à brûler. Mais le cadre, lui, est intact. # avance neon # coup # Close-up of a framed portrait photo lying on the floor, the picture inside burning with small flames, the glass and the frame unbroken, dark room.
-Et dans le couloir, ils voient passer une grande silhouette noire. # avance brume # souffle # {mere} seen from behind in a dark apartment corridor at night, and at the far end {ombre} crossing from one door to another.
-En novembre 1992, ils craquent. Ils appellent la police. # avance tremble # vibre # Close-up portrait of {pere} holding a telephone with a shaking hand in the dark, terrified, looking behind him.
-Quand les agents arrivent, toute la famille attend dehors, sous la pluie. Personne ne veut rentrer. # avance gyro # sirene # {mere} and {pere} with their children under one umbrella on a dark street in the rain at night, police car lights on their faces.
-Alors les policiers montent, tout seuls. # avance lampe # pas # Two police officers in dark blue uniforms walking up a dark narrow staircase of an old building with flashlights, seen from behind.
-Et dans l'appartement, il fait froid. Il n'y a pas un bruit. # avance lampe brume # souffle # A dark apartment corridor at night seen from the entrance, {agent} with a flashlight, visible cold breath, a crucifix on the wall.
-Ils arrivent dans la chambre, et il y a une grande armoire. Fermée. # avance lampe # pas # A big old dark wooden wardrobe with two closed doors against the wall of a dark bedroom, seen from the front, a flashlight beam on it.
-Ils se retournent pour partir. # avance lampe coeur # souffle # {agent} turning his back to a big closed wooden wardrobe in a dark bedroom, seen from the front, the wardrobe behind him.
-Et derrière eux, tout doucement, ça grince. # avance tremble # grince # Close-up of the old metal handle of a wooden wardrobe door turning by itself in the dark, a thin black gap opening.
-<whispers> Et la porte... s'ouvre d'un coup. # vite tremble # silence choc # The thin black gap between two old wooden wardrobe doors in almost total darkness, everything else black. # Extreme close-up filling the whole frame: a black face without features emerging from total darkness with two pale round shining eyes and a wide dark open mouth, staring straight at the viewer, terrifying, harsh flashlight. @ coup @ neuf
-Dans leur rapport, ils écrivent que c'était soudain, et totalement contre nature. # avance neon # # Close-up of the pale sweating face of {agent}, wide eyes, flashlight shaking in his hand.
-Et puis il y a un énorme bruit sur le balcon. Et il n'y a personne. # avance tremble # coup # An empty dark balcony of an old apartment at night in the rain, the glass door open, curtains blowing inside.
-Et sur le mur de la chambre, le crucifix a été arraché. # avance lampe # coup_sourd # A dark bedroom wall with three long deep scratches and an empty nail, a broken crucifix lying on the floor below, flashlight beam.
-Les policiers s'en vont, et ils signent leur rapport. # recule gyro # # A police car driving away at night on a wet street, seen from a high dark window.
-Des années plus tard, un des frères a avoué qu'une partie des bruits, c'était lui. # avance # # A middle-aged man seen from behind sitting in front of a window at night, city lights, thoughtful, half in shadow.
-Mais l'armoire, elle, personne n'a jamais su l'expliquer. # avance brume # souffle # The big old wooden wardrobe alone in a completely empty dark room, doors closed, moonlight on the dusty floor.
-<whispers> Et toi... la porte de ton armoire, là... elle est bien fermée ? # avance sombre # souffle grince # A dark modern bedroom at night seen from the bed, a white wardrobe with its two doors closed facing the bed, faint blue light. # Keep exactly the same bedroom and wardrobe. One door of the wardrobe is now wide open onto blackness and {ombre} is standing inside, looking at the viewer. @ fermée
+Il y a quelqu'un dans ton armoire. Et la porte vient de bouger. # vite tremble # frappe rale # Close view of the dark gap between two old wooden wardrobe doors at night: the chalk white face of {chose} peering out of the gap, very close, long pale fingers curled around the door edge, wide eyes staring straight at the viewer, terrifying.
+Madrid, 1992. Des policiers entrent dans cet appartement. # avance lampe # pas # Two police officers in dark blue uniforms walking up a dark narrow staircase of an old building with flashlights, seen from behind.
+La famille attend dehors, sous la pluie. Personne ne veut rentrer. # gauche gyro # sirene # A frightened Spanish family standing close together under one umbrella on a dark street in the rain at night, blue police light on their faces, looking up at a window.
+Ils disent qu'une ombre marche dans leur couloir. # avance neon apercu # rale # A long dark apartment corridor at night, at the far end the tall thin silhouette of {chose} crossing from one door to another.
+Que la photo de leur fille morte a brûlé. Toute seule. # avance neon # craque # Close-up of a framed portrait lying on a dark floor, the picture inside burning with small flames, the glass and the frame unbroken.
+Et dans la chambre, il y a une armoire. Fermée. # avance lampe # grince # A big old dark wooden wardrobe with two closed doors in a pitch-black bedroom, one flashlight beam on it.
+Les policiers se retournent, pour partir... # avance lampe coeur tremble # craque # {agent} seen from the front turning his back to a big wooden wardrobe in a dark bedroom, the wardrobe door behind him opening on blackness, four pale fingers on its edge.
+<whispers> Et la porte s'ouvre d'un coup. # vite tremble # silence choc # The thin black gap between two old wooden wardrobe doors in almost total darkness, everything else black. # Extreme close-up filling the whole frame: the chalk white face of {chose} lunging out of total darkness, mouth wide open, wide pale eyes staring straight at the viewer, terrifying, harsh flashlight. @ coup @ neuf
+Ils l'ont écrit dans leur rapport. Et ce rapport existe vraiment. # avance neon # coup_sourd # Close-up of an old typewritten document in a brown folder on a dark desk, blurry unreadable lines, a dying lamp, the shadow of a long hand.
+Un des frères a avoué une partie des bruits. Mais pas l'armoire. # recule brume # rale # The big old wooden wardrobe alone in a completely empty dark room, one door slightly open onto blackness, moonlight on the floor.
+<whispers> Et toi... ton armoire, elle est bien fermée ? # avance sombre # grince frappe # A dark modern bedroom at night seen from the bed, a white wardrobe with its two doors closed facing the bed, faint blue light. # Keep exactly the same bedroom and wardrobe. One door of the wardrobe is now wide open onto blackness and {chose} is standing inside, chalk white face, looking at the viewer. @ fermée

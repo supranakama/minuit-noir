@@ -1,157 +1,30 @@
 {
  "persos": {
-  "mere": "a Spanish woman in her forties with dark hair tied back and tired eyes, wearing a dark green dressing gown",
-  "pere": "a Spanish man in his late forties with a moustache and black hair, wearing a white shirt and a dark cardigan",
-  "lyceenne": "an eighteen year old Spanish young woman with long dark hair, wearing a grey school sweater and a white collar",
   "agent": "a Spanish police officer in a dark blue 1990s uniform and cap",
-  "ombre": "a very tall thin completely black humanoid figure with no face, only two faint pale eyes"
+  "chose": "a tall gaunt figure with the human face of a corpse, chalk white skin, very wide pale eyes, long thin fingers, long wet black hair"
  },
- "titre": "Même les policiers ont eu peur d'entrer.",
- "accroche": "LE RAPPORT EXISTE",
+ "titre": "Même les policiers ont eu peur de cette armoire.",
+ "accroche": "IL EST DANS TON ARMOIRE",
+ "format": "court",
  "annee": "Madrid, 1992",
- "tags": "#veronica #ouija",
+ "tags": "#ouija #madrid",
  "source": "El Heraldo et Creepy Catalog, « Expediente Vallecas »",
- "legende": "Même les policiers ont eu peur d'entrer.",
+ "legende": "Même les policiers ont eu peur de cette armoire. 🚪\nEt toi, la tienne est bien fermée ce soir ?",
  "plans": [
   {
-   "dit": "Une nuit, des policiers entrent dans un appartement. Et ils en ressortent terrifiés.",
-   "image": "Four police officers in dark blue uniforms hurrying out of an old apartment building at night in the rain, frightened faces, one looking back.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "coup_sourd"
-   ]
-  },
-  {
-   "dit": "Ce qu'ils ont vu, ils l'ont écrit. Et ce rapport, il existe vraiment.",
-   "image": "Close-up of an old typewritten document in a brown folder on a dark desk, a red stamp, a dim lamp, unreadable lines.",
-   "mv": "avance"
-  },
-  {
-   "dit": "On est à Madrid, au début des années 90.",
-   "image": "Old brick apartment blocks in a poor district of Madrid at night, laundry on the balconies, one window lit, light rain.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Une lycéenne joue au ouija avec ses amies, en cachette, pendant les cours.",
-   "image": "{lyceenne} and two other students leaning over an ouija board in a dark empty classroom, candlelight, seen from the front.",
-   "mv": "avance",
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Et ce jour-là, le verre se brise. Tout seul.",
-   "image": "Close-up of a drinking glass shattering on an ouija board, dark smoke rising from inside the glass, hands pulling away.",
-   "mv": "avance",
+   "dit": "Il y a quelqu'un dans ton armoire. Et la porte vient de bouger.",
+   "image": "Close view of the dark gap between two old wooden wardrobe doors at night: the chalk white face of {chose} peering out of the gap, very close, long pale fingers curled around the door edge, wide eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
    "fx": [
     "tremble"
    ],
    "sons": [
-    "coup",
-    "verrou"
+    "frappe",
+    "rale"
    ]
   },
   {
-   "dit": "Les semaines suivantes, elle n'est plus la même. Elle dit que des gens la regardent, la nuit.",
-   "image": "{lyceenne} sitting up in her bed at night, wide awake, blanket pulled up to her chin, staring at a dark corner of the room.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Des gens sans visage, debout, autour de son lit.",
-   "image": "View from a bed at night of several tall black human silhouettes without faces standing around the bed in a dark room, faint moonlight.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Et quelques mois plus tard, elle meurt à l'hôpital, sans que personne comprenne pourquoi.",
-   "image": "An empty hospital bed with white sheets in a dark room at night, a chair next to it, one flickering neon light.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "coup_sourd"
-   ]
-  },
-  {
-   "dit": "Alors, chez ses parents, ça commence.",
-   "image": "{mere} and {pere} sitting side by side in black clothes on an old sofa in a dark living room, a framed photo with a candle in front of them.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Les portes claquent, en pleine nuit.",
-   "image": "A long dark corridor in an old apartment at night, all the doors half open, one slamming.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "La photo de leur fille tombe, et elle se met à brûler. Mais le cadre, lui, est intact.",
-   "image": "Close-up of a framed portrait photo lying on the floor, the picture inside burning with small flames, the glass and the frame unbroken, dark room.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Et dans le couloir, ils voient passer une grande silhouette noire.",
-   "image": "{mere} seen from behind in a dark apartment corridor at night, and at the far end {ombre} crossing from one door to another.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "En novembre 1992, ils craquent. Ils appellent la police.",
-   "image": "Close-up portrait of {pere} holding a telephone with a shaking hand in the dark, terrified, looking behind him.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "vibre"
-   ]
-  },
-  {
-   "dit": "Quand les agents arrivent, toute la famille attend dehors, sous la pluie. Personne ne veut rentrer.",
-   "image": "{mere} and {pere} with their children under one umbrella on a dark street in the rain at night, police car lights on their faces.",
-   "mv": "avance",
-   "fx": [
-    "gyro"
-   ],
-   "sons": [
-    "sirene"
-   ]
-  },
-  {
-   "dit": "Alors les policiers montent, tout seuls.",
+   "dit": "Madrid, 1992. Des policiers entrent dans cet appartement.",
    "image": "Two police officers in dark blue uniforms walking up a dark narrow staircase of an old building with flashlights, seen from behind.",
    "mv": "avance",
    "fx": [
@@ -162,53 +35,65 @@
    ]
   },
   {
-   "dit": "Et dans l'appartement, il fait froid. Il n'y a pas un bruit.",
-   "image": "A dark apartment corridor at night seen from the entrance, {agent} with a flashlight, visible cold breath, a crucifix on the wall.",
-   "mv": "avance",
+   "dit": "La famille attend dehors, sous la pluie. Personne ne veut rentrer.",
+   "image": "A frightened Spanish family standing close together under one umbrella on a dark street in the rain at night, blue police light on their faces, looking up at a window.",
+   "mv": "gauche",
    "fx": [
-    "lampe",
-    "brume"
+    "gyro"
    ],
    "sons": [
-    "souffle"
+    "sirene"
    ]
   },
   {
-   "dit": "Ils arrivent dans la chambre, et il y a une grande armoire. Fermée.",
-   "image": "A big old dark wooden wardrobe with two closed doors against the wall of a dark bedroom, seen from the front, a flashlight beam on it.",
+   "dit": "Ils disent qu'une ombre marche dans leur couloir.",
+   "image": "A long dark apartment corridor at night, at the far end the tall thin silhouette of {chose} crossing from one door to another.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "apercu"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Que la photo de leur fille morte a brûlé. Toute seule.",
+   "image": "Close-up of a framed portrait lying on a dark floor, the picture inside burning with small flames, the glass and the frame unbroken.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Et dans la chambre, il y a une armoire. Fermée.",
+   "image": "A big old dark wooden wardrobe with two closed doors in a pitch-black bedroom, one flashlight beam on it.",
    "mv": "avance",
    "fx": [
     "lampe"
-   ],
-   "sons": [
-    "pas"
-   ]
-  },
-  {
-   "dit": "Ils se retournent pour partir.",
-   "image": "{agent} turning his back to a big closed wooden wardrobe in a dark bedroom, seen from the front, the wardrobe behind him.",
-   "mv": "avance",
-   "fx": [
-    "lampe",
-    "coeur"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Et derrière eux, tout doucement, ça grince.",
-   "image": "Close-up of the old metal handle of a wooden wardrobe door turning by itself in the dark, a thin black gap opening.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
    ],
    "sons": [
     "grince"
    ]
   },
   {
-   "dit": "<whispers> Et la porte... s'ouvre d'un coup.",
+   "dit": "Les policiers se retournent, pour partir...",
+   "image": "{agent} seen from the front turning his back to a big wooden wardrobe in a dark bedroom, the wardrobe door behind him opening on blackness, four pale fingers on its edge.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "<whispers> Et la porte s'ouvre d'un coup.",
    "image": "The thin black gap between two old wooden wardrobe doors in almost total darkness, everything else black.",
    "mv": "vite",
    "fx": [
@@ -218,76 +103,44 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: a black face without features emerging from total darkness with two pale round shining eyes and a wide dark open mouth, staring straight at the viewer, terrifying, harsh flashlight.",
+   "alt": "Extreme close-up filling the whole frame: the chalk white face of {chose} lunging out of total darkness, mouth wide open, wide pale eyes staring straight at the viewer, terrifying, harsh flashlight.",
    "au": "coup",
    "alt_neuf": true
   },
   {
-   "dit": "Dans leur rapport, ils écrivent que c'était soudain, et totalement contre nature.",
-   "image": "Close-up of the pale sweating face of {agent}, wide eyes, flashlight shaking in his hand.",
+   "dit": "Ils l'ont écrit dans leur rapport. Et ce rapport existe vraiment.",
+   "image": "Close-up of an old typewritten document in a brown folder on a dark desk, blurry unreadable lines, a dying lamp, the shadow of a long hand.",
    "mv": "avance",
    "fx": [
     "neon"
-   ]
-  },
-  {
-   "dit": "Et puis il y a un énorme bruit sur le balcon. Et il n'y a personne.",
-   "image": "An empty dark balcony of an old apartment at night in the rain, the glass door open, curtains blowing inside.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Et sur le mur de la chambre, le crucifix a été arraché.",
-   "image": "A dark bedroom wall with three long deep scratches and an empty nail, a broken crucifix lying on the floor below, flashlight beam.",
-   "mv": "avance",
-   "fx": [
-    "lampe"
    ],
    "sons": [
     "coup_sourd"
    ]
   },
   {
-   "dit": "Les policiers s'en vont, et ils signent leur rapport.",
-   "image": "A police car driving away at night on a wet street, seen from a high dark window.",
+   "dit": "Un des frères a avoué une partie des bruits. Mais pas l'armoire.",
+   "image": "The big old wooden wardrobe alone in a completely empty dark room, one door slightly open onto blackness, moonlight on the floor.",
    "mv": "recule",
-   "fx": [
-    "gyro"
-   ]
-  },
-  {
-   "dit": "Des années plus tard, un des frères a avoué qu'une partie des bruits, c'était lui.",
-   "image": "A middle-aged man seen from behind sitting in front of a window at night, city lights, thoughtful, half in shadow.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Mais l'armoire, elle, personne n'a jamais su l'expliquer.",
-   "image": "The big old wooden wardrobe alone in a completely empty dark room, doors closed, moonlight on the dusty floor.",
-   "mv": "avance",
    "fx": [
     "brume"
    ],
    "sons": [
-    "souffle"
+    "rale"
    ]
   },
   {
-   "dit": "<whispers> Et toi... la porte de ton armoire, là... elle est bien fermée ?",
+   "dit": "<whispers> Et toi... ton armoire, elle est bien fermée ?",
    "image": "A dark modern bedroom at night seen from the bed, a white wardrobe with its two doors closed facing the bed, faint blue light.",
    "mv": "avance",
    "fx": [
     "sombre"
    ],
    "sons": [
-    "souffle",
-    "grince"
+    "grince",
+    "frappe"
    ],
-   "alt": "Keep exactly the same bedroom and wardrobe. One door of the wardrobe is now wide open onto blackness and {ombre} is standing inside, looking at the viewer.",
+   "alt": "Keep exactly the same bedroom and wardrobe. One door of the wardrobe is now wide open onto blackness and {chose} is standing inside, chalk white face, looking at the viewer.",
    "au": "fermée"
   }
  ]

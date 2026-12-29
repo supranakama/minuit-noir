@@ -52,7 +52,7 @@ def illustrer(a):
     f(R / "histoires" / (a.histoire + ".json"), a.lot, LOTS, R / "images")
 
 
-def legende(h): return "\n".join(s for s in (h.get("legende") or h["titre"], "", f"{h.get('tags', '')} {CFG['tags']}".strip(), "", f"Inspiré de faits réels. Source : {h['source']}" if h.get("source") else "")).strip()
+def legende(h): return "\n".join(s for s in (h.get("legende") or h["titre"], "👉 Abonne-toi : 3 histoires inspirées de faits réels par jour", "", f"{h.get('tags', '')} {CFG['tags']}".strip(), "", f"Inspiré de faits réels. Source : {h['source']}" if h.get("source") else "")).strip()
 
 
 def fabriquer(a):
