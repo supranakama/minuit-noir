@@ -68,10 +68,8 @@ def traiter(x, sr, tempo=1.0):
 
 
 def resserrer(x, entendus, debut=.32, suite=.55):
-    """Raccourcit les silences (surtout dans les 8 premières secondes, où le spectateur décide de rester) et recale les mots."""
-    e = energie(x); s = np.convolve(e, np.ones(3) / 3, "same") < max(.010, np.percentile(e, 95) * .05)
-    for a, b, _ in entendus:  # un mot entendu n'est jamais coupé, même chuchoté (seul son début est protégé : son heure de fin déborde souvent sur le silence)
-        s[int(a * 100):int(min(b, a + .15) * 100)] = False
+    """Raccourcit les silences (surtout dans les 8 premières secondes, où le spectateur décide de rester) et recale les mots. Seuil mesuré : les chuchotements sont au moins deux fois plus forts."""
+    e = energie(x); s = np.convolve(e, np.ones(3) / 3, "same") < max(.012, np.percentile(e, 95) * .06)
     out, enleves, der, i = [], [], 0, 0
     while i < len(s):
         if not s[i]: i += 1; continue
