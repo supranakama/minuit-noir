@@ -67,7 +67,7 @@ def monter(h, images, sortie, x, entendus):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-x264-params", "aq-mode=3", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", f"volume={gain:.1f}dB,alimiter=limit=0.86:attack=4:release=60:level=disabled", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
     spectre = next((im(f"{i:02d}b") for i, p in enumerate(P) if p.get("alt") and "choc" in p.get("sons", [])), None)
-    vues = MI.animer(MI.composer(h, cv2.imread(str(next(q for q in (images / "00_hd.jpg", images / "00.png") if q.exists())))))
+    numero = re.match(r"e(\d+)", sortie.stem); vues = MI.animer(MI.composer(h, cv2.imread(str(next(q for q in (images / "00_hd.jpg", images / "00.png") if q.exists()))), int(numero[1]) if numero else 0))
     for i, p in enumerate(P):
         k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
         c = None
