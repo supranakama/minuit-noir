@@ -154,8 +154,9 @@
     "souffle",
     "frappe"
    ],
-   "alt": "Keep exactly the same bedroom and the same board. {demon} is now crouching right behind the board, chalk white face looking at the viewer.",
-   "au": "joues"
+   "alt": "A dark modern bedroom at night, blue light from the window: {demon} crouching on the floor in the center of the frame, large and very close, both long pale hands on an ouija board in front of him, thin pale body in the shadows, staring straight at the viewer.",
+   "au": "joues",
+   "alt_neuf": true
   }
  ]
 }
