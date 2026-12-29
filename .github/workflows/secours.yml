@@ -1,0 +1,45 @@
+name: Secours
+on: { push: { branches: [labo-secours] } }
+permissions: { contents: write, actions: read }
+jobs:
+  video:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        v: [{ histoire: e005-l-armoire-de-vallecas, quand: "" }]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12", cache: pip }
+      - uses: actions/cache@v4
+        with: { path: ~/.cache/huggingface, key: ecoute-1 }
+      - run: for n in 1 2 3; do command -v ffmpeg > /dev/null && break; sudo timeout 150 apt-get update -q; sudo timeout 240 apt-get install -yq ffmpeg > /dev/null || (sudo pkill apt-get; sleep 5); done; ffmpeg -version | head -1
+      - run: pip install -q -r requirements.txt
+      - uses: actions/download-artifact@v4
+        with: { pattern: "images-${{ matrix.v.histoire }}-*", path: images, merge-multiple: true, run-id: 52545056306, github-token: "${{ github.token }}" }
+      - name: Reprendre ce qui est déjà prêt
+        run: |
+          B="rendu-${HISTOIRE%%-*}"; mkdir -p rendu; if git fetch -q --depth 1 origin "$B" 2>/dev/null; then git archive FETCH_HEAD | tar x -C rendu; fi; ls rendu | wc -l
+        env: { HISTOIRE: "${{ matrix.v.histoire }}" }
+      - name: Fabriquer la vidéo et l'envoyer
+        run: python -m robot fabriquer "$HISTOIRE" --quand "$QUAND"
+        env:
+          HISTOIRE: ${{ matrix.v.histoire }}
+          QUAND: ${{ matrix.v.quand }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+      - name: Garder les images et les planches de contrôle
+        if: success()
+        run: |
+          B="rendu-${HISTOIRE%%-*}"; cd rendu && git init -q . && git config user.name robot-horreur && git config user.email robot@users.noreply.github.com && git add . && git commit -qm "$HISTOIRE"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/$B
+        env: { HISTOIRE: "${{ matrix.v.histoire }}" }
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: video-${{ matrix.v.histoire }}
+          path: sortie/*.mp4
+          retention-days: 7
+          if-no-files-found: ignore
