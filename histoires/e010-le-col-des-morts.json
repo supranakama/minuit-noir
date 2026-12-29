@@ -50,7 +50,7 @@
    ]
   },
   {
-   "dit": "Trois semaines plus tard, les secours trouvent la tente. Vide.",
+   "dit": "Les secours trouvent la tente. Vide.",
    "image": "A half collapsed canvas tent buried in snow at night, long slashes in its side, flashlight beam, nobody.",
    "mv": "avance",
    "fx": [
@@ -70,17 +70,6 @@
    ],
    "sons": [
     "pas"
-   ]
-  },
-  {
-   "dit": "Et là, sous un arbre, il y a deux corps.",
-   "image": "Two long shapes entirely covered by grey blankets under a huge dead pine tree at night, snow, a lantern on the ground, seen from far away.",
-   "mv": "avance",
-   "fx": [
-    "lampe"
-   ],
-   "sons": [
-    "coup_sourd"
    ]
   },
   {
@@ -144,7 +133,7 @@
    "alt_neuf": true
   },
   {
-   "dit": "On parle d'une avalanche. Beaucoup n'y croient toujours pas.",
+   "dit": "On parle d'une avalanche. Beaucoup n'y croient pas.",
    "image": "The huge black mountain at night under the moon, a tiny silhouette with very long limbs standing on the ridge.",
    "mv": "recule",
    "fx": [
