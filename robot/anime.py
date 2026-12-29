@@ -59,9 +59,9 @@ class Atmosphere:
     def __init__(self, graine):
         r = np.random.default_rng(graine); self.n1, self.n2 = nuage(H // 4, L // 2, graine), nuage(H // 4, L // 2, graine + 1, 9)
         self.grain = [np.clip(cv2.GaussianBlur(r.normal(0, 1, (H // 2 + 64, L // 2 + 64)).astype(np.float32), (0, 0), .7) * 11 + 128, 0, 255).astype(np.uint8) for _ in range(5)]
-        y, x = np.mgrid[0:H // 4, 0:L // 4].astype(np.float32); q = ((x / (L / 4) - .5) / .74) ** 2 + ((y / (H / 4) - .47) / .70) ** 2; self.vig = np.clip(1.08 - .62 * q ** 1.4, .30, 1).astype(np.float32)
+        y, x = np.mgrid[0:H // 4, 0:L // 4].astype(np.float32); q = ((x / (L / 4) - .5) / .74) ** 2 + ((y / (H / 4) - .47) / .70) ** 2; self.vig = np.clip(1.08 - .70 * q ** 1.3, .22, 1).astype(np.float32)
         self.x, self.y = x * 4, y * 4; self.p = r.random((70, 5)); self.r = r
-        t = np.arange(256) / 255; c = np.clip(t ** .74 * 1.06, 0, 1); c = c * c * (3 - 2 * c) * .35 + c * .65  # contraste, noirs profonds légèrement bleutés
+        t = np.arange(256) / 255; c = np.clip(t ** .81 * 1.05, 0, 1); c = c * c * (3 - 2 * c) * .35 + c * .65  # contraste, noirs profonds légèrement bleutés
         self.lut = np.stack([np.clip(c * .97 + .020 * (1 - c), 0, 1), np.clip(c * .975 + .006 * (1 - c), 0, 1), np.clip(c * 1.02, 0, 1)], -1)[None] * 255
         self.lut = self.lut.astype(np.uint8)
 
@@ -90,7 +90,7 @@ def surveillance(img, t0, t, texte, r):
     return o
 
 
-def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), texte="CUISINE", t_abs=0., coupe=None, tension=(0., 0.), battements=()):
+def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), texte="CUISINE", t_abs=0., coupe=None, tension=(0., 0.), battements=(), spectre=None):
     """Produit les n images d'un plan. alt = variante qui apparaît au moment « bascule » (0 à 1), quand la lumière lâche."""
     r = np.random.default_rng(graine); g = graine % 97; tb = int(n * bascule)
     for i in range(n):
@@ -99,6 +99,7 @@ def plan(im, n, mv, fx, graine, atm, alt=None, bascule=.5, foyer=(.5, .45), text
             q = i - tb
             if q >= 0: src = alt.bgr if q not in (3, 4) else im.bgr
             if -7 <= q < 9: lum = (.55, .9, .12, .5, .05, .02, .02, 1.25, 1.1, .9, .04, .04, .95, .35, 1.05, 1.0)[q + 7]
+        if "apercu" in fx and spectre is not None and 0 <= i - int(n * .58) < 5: src = spectre.bgr; lum = (.75, .85, .6, .3, .08)[i - int(n * .58)]  # le visage passe, trop vite pour être sûr de l'avoir vu
         if "neon" in fx: v = np.sin(t * 13 + g) + np.sin(t * 31.7 + g * 2) + np.sin(t * 5.3); lum *= .45 if v > 1.7 else .8 if v > 1.25 else 1.08
         m2, u2, z2 = mv, u, 1.0
         if coupe:  # plan long : on recadre plus serré à la fin d'une phrase, dans un autre mouvement

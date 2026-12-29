@@ -14,6 +14,7 @@ from . import voix as VX
 from .son import SR, battements, courbe, mixer
 
 RACINE = Path(__file__).resolve().parent.parent
+AVANT, APRES, VOIX_MAX = .15, .95, 57.5  # la vidéo entière dure moins de 59 secondes et se coupe net, pour repartir en boucle
 
 
 def hms(t): c = int(round(max(t, 0) * 100)); return f"{c // 360000}:{c // 6000 % 60:02d}:{c // 100 % 60:02d}.{c % 100:02d}"
@@ -25,7 +26,7 @@ def sous_titres(h, plans, chemin):
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
          "Style: Mot,Anton,104,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1", "Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1",
          "Style: Vrai,Anton,46,&H00FFFFFF,&H00FFFFFF,&H001A1AB0,&H00000000,0,0,0,0,100,100,4,0,3,14,0,5,80,80,0,1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-    L += [f"Dialogue: 2,{hms(0)},{hms(2.5)},Acc,,0,0,0,,{{\\pos(540,470)\\fad(0,300)}}{h['accroche']}", f"Dialogue: 2,{hms(0)},{hms(2.5)},Vrai,,0,0,0,,{{\\pos(540,360)\\fad(0,300)}}INSPIRÉ DE FAITS RÉELS"]
+    L += [f"Dialogue: 2,{hms(0)},{hms(2.2)},Acc,,0,0,0,,{{\\pos(540,335)\\fad(0,200)}}{h['accroche']}", f"Dialogue: 2,{hms(0)},{hms(2.2)},Vrai,,0,0,0,,{{\\pos(540,225)\\fad(0,200)}}INSPIRÉ DE FAITS RÉELS"]
     M = [(m.replace("{", "(").replace("}", ")"), a, b, i) for i, p in enumerate(plans) for m, a, b in p["mots"]]; G, g = [], []
     for k in range(1, len(M)):  # jamais deux mots au même instant, même quand la voix accélère
         if M[k][1] < M[k - 1][1] + .07: M[k] = (M[k][0], M[k - 1][1] + .07, max(M[k][2], M[k - 1][1] + .14), M[k][3])
@@ -46,7 +47,7 @@ def sous_titres(h, plans, chemin):
 def monter(h, images, sortie, x, entendus):
     """x = voix traitée (44,1 kHz), entendus = [(début, fin, mot)]"""
     sortie = Path(sortie); images = Path(images).resolve(); tmp = sortie.parent / ("_" + sortie.stem); tmp.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 90000
-    P = [dict(p) for p in h["plans"]]; cal = VX.caler(P, entendus, x); AV = .10; tot = AV + len(x) / SR + 1.6; ids = {p["id"]: i for i, p in enumerate(P) if p.get("id")}
+    P = [dict(p) for p in h["plans"]]; cal = VX.caler(P, entendus, x); AV = AVANT; tot = AV + len(x) / SR + APRES; ids = {p["id"]: i for i, p in enumerate(P) if p.get("id")}
     for i, p in enumerate(P): p["mots"] = [(m, a + AV, b + AV) for m, a, b in cal[i]]; p["t0"] = 0. if i == 0 else p["mots"][0][1] - .10
     for i, p in enumerate(P): p["t1"] = P[i + 1]["t0"] if i + 1 < len(P) else tot
     n = [round(p["t0"] * A.FPS) for p in P] + [round(tot * A.FPS)]; 
@@ -63,14 +64,15 @@ def monter(h, images, sortie, x, entendus):
     im = lambda k: A.Image(cv2.imread(str(next(q for q in (images / f"{k}_hd.jpg", images / f"{k}.png") if q.exists())))); deb = int(min(8000, 88e6 * 8 / 1000 / tot - 170))
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-x264-params", "aq-mode=3", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", f"volume={gain:.1f}dB,alimiter=limit=0.86:attack=4:release=60:level=disabled", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
+    spectre = next((im(f"{i:02d}b") for i, p in enumerate(P) if p.get("alt") and "choc" in p.get("sons", [])), None)
     for i, p in enumerate(P):
         k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
         c = None
-        if not p.get("alt") and p.get("coupe", True) and "video" not in p.get("fx", []) and p["t1"] - p["t0"] > 3.3:  # coupe à la fin d'une phrase, vers le milieu
+        if not p.get("alt") and p.get("coupe", True) and "video" not in p.get("fx", []) and p["t1"] - p["t0"] > 3.0:  # coupe à la fin d'une phrase, vers le milieu
             Q = [b_ for (m, _, _), (_, b_, _) in zip(p["mots"], p["mots"][1:]) if m[-1:] in ".!?,…"]; Q = [q for q in Q if q - p["t0"] > 1.1 and p["t1"] - q > 1.1]
             if Q: c = round((min(Q, key=lambda q: abs(q - (p["t0"] + p["t1"]) / 2)) - .08) * A.FPS) - n[i]
-        for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if "choc" in p.get("sons", []) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)),
-                        p.get("cam", "CUISINE"), n[i] / A.FPS, c, tuple(float(courbe(p[q], tot, choc)) for q in ("t0", "t1")), coeur): ff.stdin.write(o.tobytes())
+        for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if {"choc", "frappe"} & set(p.get("sons", [])) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)),
+                        p.get("cam", "CUISINE"), n[i] / A.FPS, c, tuple(float(courbe(p[q], tot, choc)) for q in ("t0", "t1")), coeur, spectre): ff.stdin.write(o.tobytes())
     ff.stdin.close()
     if ff.wait(): raise RuntimeError("encodage interrompu")
     (tmp / "v.mp4").replace(sortie); return tot

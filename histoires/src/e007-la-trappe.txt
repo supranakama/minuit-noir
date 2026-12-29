@@ -1,5 +1,5 @@
-titre: La police avait fouillé partout. Sauf là-haut.
-accroche: IL ÉTAIT AU-DESSUS
+titre: Il y avait un homme dans leur plafond.
+accroche: IL T'ÉCOUTE DORMIR
 annee: Denver, 1941
 tags: +denver +truecrime
 source: Wikipédia, « Theodore Coneys »
@@ -7,32 +7,23 @@ p.philip: an old American man with white hair and round glasses, wearing a brown
 p.veuve: an old American woman with white hair in a bun, wearing a black dress with a cameo brooch
 p.gouv: a middle-aged housekeeper with dark hair, wearing a dark 1940s dress and a white apron
 p.agent: an American police officer in a dark 1940s uniform and cap
-p.homme: an extremely thin man with skeletal limbs, hollow cheeks, sunken wild eyes, long dirty hair and beard, wearing filthy torn grey clothes
-legende: La police avait fouillé partout. Sauf là-haut. 🕳️\nEt toi, tu as déjà regardé au-dessus de ton placard ?
+p.homme: an extremely thin man with skeletal limbs, chalk white skin, hollow cheeks, sunken wild pale eyes, long dirty hair and beard, wearing filthy torn grey clothes
+legende: Il y avait un homme dans leur plafond. 🕳️\nEt toi, au-dessus de ton placard, il y a quoi ?
 ---
-Dans le plafond d'un placard, il y a une petite trappe. # avance lampe # coup_sourd # Looking up at the ceiling of a dark narrow closet, a very small square wooden trapdoor, slightly open onto blackness.
-Elle est tellement petite que la police a dit : personne ne peut passer là-dedans. # avance # # Two police officers in dark 1940s uniforms pointing a flashlight at a tiny trapdoor in a closet ceiling, seen from below, one shaking his head.
-Et c'est là qu'ils se sont trompés. # avance neon # coup # Looking up at a dark closet ceiling at night: a small square wooden trapdoor slightly lifted, and in the black gap two wide staring human eyes shining in the darkness, looking down at the viewer, no hands.
-On est à Denver, aux États-Unis, en octobre 1941. # recule brume # # An old dark two-storey American brick house at night in autumn, dead leaves, one window lit, 1940s car.
-Philip est un vieil homme. Sa femme est à l'hôpital, alors il vit seul depuis quelques semaines. # avance # # {philip} eating alone at a small kitchen table by a hanging lamp, an empty chair in front of him.
-Et un soir, il entend du bruit dans sa cuisine. # avance neon # grince # {philip} waking up in his bed in a dark bedroom, sitting up, listening, frightened.
-Il descend. Et devant son frigo ouvert, il y a quelqu'un. # avance tremble # pas # A dark 1940s kitchen seen from the doorway, an open fridge with cold light and the silhouette of {homme} crouching in front of it, seen from behind.
-Philip n'en réchappera pas. # avance brume # coup_sourd # A pair of round broken glasses lying on a dark kitchen floor, cold light of an open fridge.
-Quand la police arrive, toutes les portes sont fermées. De l'intérieur. # avance gyro # sirene # {agent} in front of a locked wooden front door with a chain at night, trying the handle, seen from behind.
-Aucune fenêtre cassée, aucune trace. Personne n'a pu sortir. # gauche lampe # pas # {agent} searching a dark 1940s living room with a flashlight, seen from behind, long shadows.
-Alors l'enquête s'arrête là. Et sa veuve rentre à la maison. # avance brume # # {veuve} standing in the dark hallway of an old house with a suitcase, looking at the staircase, seen from behind.
-Elle n'est pas seule, une gouvernante vit avec elle. # avance # # {veuve} and {gouv} sitting by a lamp in a dark living room, both looking up at the ceiling.
-Et très vite, la nuit, il y a des bruits. # avance neon # toc # A dark staircase in an old house at night seen from the bottom, a faint shadow on the wall at the top.
-Des pas. De la vaisselle qui bouge. De la nourriture qui disparaît. # droite # pas # Close-up of an open kitchen cupboard at night with an empty plate, crumbs and an overturned glass, dim light.
-La gouvernante est persuadée que la maison est hantée. Elle s'en va. # avance brume # # {gouv} leaving an old dark house in a hurry at night with a suitcase, looking back at an upstairs window.
-Et la veuve aussi finit par partir. # recule brume # coup_sourd # The old brick house at night with closed shutters and a dead garden, abandoned.
-La maison est vide. Et pourtant, les voisins voient des lumières s'allumer. # avance neon # coup # The abandoned old house at night seen from the street, a faint light behind an upstairs curtain and a thin human shadow.
-Alors des policiers la surveillent. Et neuf mois après le meurtre, ils entendent un verrou, à l'étage. # avance tremble # verrou # {agent} in a dark hallway at night looking up at the ceiling, flashlight in his hand, tense face.
-Ils montent en courant. Et dans le placard... # avance lampe tremble # pas # Point of view running up a dark old staircase with a flashlight beam, an open closet door at the top.
-Ils voient deux jambes, qui remontent dans la trappe. # avance lampe tremble # grince # Low angle view inside a dark closet: {homme} seen from behind climbing up into a small square hole in the ceiling, his head and shoulders already inside the hole, his body, torn trousers and bare feet still hanging below against the wall, flashlight beam from below.
-Un policier attrape une cheville. Il tire. # avance coeur tremble # souffle # {agent} standing on a chair in a dark closet, reaching up with both arms and pulling with all his strength on the leg of a man in torn grey trousers who is climbing into a dark hole in the ceiling, dramatic flashlight.
-<whispers> Et là-haut... quelqu'un le regarde. # vite tremble # silence choc # Looking up into a tiny square black hole in a dark ceiling, everything else in darkness. # Extreme close-up filling the whole frame: the face of {homme} looking down from total darkness, wild wide eyes, open mouth, staring straight at the viewer, terrifying, harsh flashlight. @ regarde @ neuf
-Il vivait là. Dans un espace grand comme un cercueil. # avance lampe # souffle # A tiny cramped attic space under a roof with filthy blankets, tin cans and spider webs, lit by a flashlight.
-Il était entré avant le meurtre. Et il n'était jamais ressorti. # avance neon # # Close-up portrait of {homme} in darkness, head bowed, looking up at the viewer.
-Et chaque nuit, pendant des mois, il avait écouté la veuve, juste en dessous. # avance brume # souffle # View through a crack in a wooden ceiling looking down at {veuve} sleeping in her bed in a dark bedroom, moonlight.
-<whispers> Et toi... tu as déjà regardé ce qu'il y a au-dessus de ton placard ? # avance sombre # grince coup_sourd # Looking up at the ceiling of a dark modern walk-in closet with hanging clothes, a small closed square hatch in the ceiling. # Keep exactly the same closet and clothes. The ceiling hatch is now open and the pale face of {homme} is looking down from the blackness at the viewer. @ placard
+Il y a un homme dans ton plafond. Et il t'écoute dormir. # vite tremble # frappe rale # Looking up from a bed at night: a square black hole in a dark ceiling, the chalk white skeletal face of {homme} leaning out of it upside down, long hair hanging, wide wild eyes staring straight at the viewer, terrifying.
+C'est arrivé à Denver, en 1941. # avance brume # coup_sourd # An old dark two-storey American brick house at night, dead trees, one window lit upstairs, thick fog.
+Un soir, Philip entend du bruit, en bas. Il descend. # avance neon # craque # {philip} seen from behind going down a dark staircase at night, one hand on the wall, a cold light glowing from the kitchen below.
+Quelqu'un est accroupi devant son frigo. # avance tremble # rale # A dark 1940s kitchen seen from the doorway, an open fridge with cold light and the skeletal silhouette of {homme} crouching in front of it, seen from behind, spine visible through torn clothes.
+Philip ne remontera jamais. # avance brume # coup # A pair of round broken glasses lying on a dark kitchen floor, cold light of an open fridge, a long shadow stretching across the tiles.
+La police arrive. Tout est fermé. De l'intérieur. # avance lampe # verrou # Close-up of an old wooden front door locked from the inside with a heavy chain and bolt, flashlight beam, darkness.
+Personne n'a pu entrer. Personne n'a pu sortir. # gauche lampe apercu # pas # {agent} searching a dark 1940s living room with a flashlight, seen from behind, long distorted shadows.
+Sa femme revient vivre ici. Et la nuit, elle entend des pas. # avance neon # pas # {veuve} sitting up in bed in a dark bedroom, terrified, staring at the ceiling, one small lamp.
+La nourriture disparaît. Les assiettes bougent. # droite # grince # Close-up of an open kitchen cupboard at night, an empty dirty plate and crumbs, long bony fingers reaching out of the darkness behind the plate.
+Elle finit par s'enfuir. La maison est vide. # recule brume # coup_sourd # The old brick house at night with closed shutters and a dead garden, abandoned, thick fog.
+Et pourtant, une lumière s'allume. # avance neon # coup # The abandoned old house at night seen from the street, one upstairs window faintly lit, the thin skeletal shadow of a man standing behind the curtain.
+Alors des policiers montent. Et dans le placard, deux jambes disparaissent dans le plafond. # avance lampe tremble # pas grince # Low angle view inside a dark closet: {homme} seen from behind climbing up into a small square hole in the ceiling, his head and shoulders already inside the hole, his body, torn trousers and bare feet still hanging below against the wall, flashlight beam from below.
+L'un d'eux attrape une cheville. Il tire... # avance coeur tremble # craque # Looking up from below at a small square black hole in a closet ceiling, a policeman's arm in a dark uniform sleeve reaching up into the blackness, flashlight beam.
+<whispers> Et ça se retourne vers lui. # vite tremble # silence choc # Looking up into a tiny square black hole in a dark ceiling, everything else in total darkness. # Extreme close-up filling the whole frame: the chalk white skeletal face of {homme} coming down from total darkness, wild wide eyes, mouth wide open with rotten teeth, staring straight at the viewer, terrifying, harsh flashlight. @ lui @ neuf
+Il vivait là-haut depuis des mois. Dans un trou grand comme un cercueil. # avance lampe # rale # A tiny cramped attic space under a roof, filthy blankets, tin cans, spider webs, scratch marks on the wood, lit by a flashlight.
+Et chaque nuit, il l'écoutait dormir. # avance brume # souffle # View through a crack in a wooden ceiling looking down at {veuve} sleeping in her bed in a dark bedroom, moonlight, one pale eye reflected at the edge of the crack.
+<whispers> Et toi... au-dessus de ton placard, il y a quoi ? # avance sombre # grince frappe # Looking up at the ceiling of a dark modern walk-in closet with hanging clothes, a small closed square hatch in the ceiling. # Keep exactly the same closet and clothes. The ceiling hatch is now open and the chalk white face of {homme} is leaning out of the blackness, looking down at the viewer. @ quoi

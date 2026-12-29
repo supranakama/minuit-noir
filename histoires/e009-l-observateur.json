@@ -3,55 +3,30 @@
   "pere": "an American man in his forties with short brown hair and light stubble, wearing a dark blue shirt",
   "mere": "an American woman in her forties with shoulder length blond hair, wearing a cream sweater",
   "agent": "an American police detective in a dark coat and tie",
-  "homme": "a thin human silhouette in a dark raincoat and hood, face completely hidden in shadow, only pale eyes faintly visible"
+  "homme": "a tall thin figure in a black raincoat and deep hood, chalk white expressionless face, wide pale staring eyes"
  },
- "titre": "La première lettre est arrivée au bout de trois jours.",
- "accroche": "IL VOUS REGARDE",
+ "titre": "Il connaissait le prénom de leurs enfants.",
+ "accroche": "IL REGARDE TA FENÊTRE",
  "annee": "Westfield, 2014",
  "tags": "#thewatcher #mystere",
  "source": "Today, Salon et NBC New York",
- "legende": "La première lettre est arrivée au bout de trois jours. ✉️\nEt toi, tes rideaux sont bien fermés ce soir ?",
+ "legende": "Il connaissait le prénom de leurs enfants. ✉️\nEt toi, ton rideau est bien fermé ce soir ?",
  "plans": [
   {
-   "dit": "Ils viennent d'acheter la maison de leurs rêves.",
-   "image": "{pere} and {mere} seen from behind holding hands in front of a large beautiful American house at sunset, long shadows.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Et trois jours plus tard, il y a une lettre dans la boîte.",
-   "image": "Close-up of a white envelope sticking out of an old American mailbox at dusk, dark blurry street behind.",
-   "mv": "avance",
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Elle n'est pas signée. Enfin, si. Elle est signée : l'Observateur.",
-   "image": "Close-up of trembling hands holding a sheet of paper under a dim lamp in a dark room, blurry unreadable handwriting.",
-   "mv": "avance",
+   "dit": "Quelqu'un regarde ta fenêtre. Là, maintenant. Et il connaît le prénom de tes enfants.",
+   "image": "A dark window at night seen from inside a room: the chalk white face of {homme} right behind the wet glass, two long pale hands pressed on it, wide eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
    "fx": [
-    "neon"
+    "tremble"
    ],
    "sons": [
-    "souffle"
+    "frappe",
+    "rale"
    ]
   },
   {
-   "dit": "On est aux États-Unis, en juin 2014, dans une petite ville tranquille.",
-   "image": "A quiet rich American suburban street at night with big houses and old trees, fog, street lamps.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Et au début, la lettre est gentille. Elle leur souhaite la bienvenue.",
-   "image": "{pere} standing in a dark empty hallway with paint buckets, reading a letter, slight smile fading.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Et puis elle dit : cette maison, je la surveille. Et avant moi, mon père la surveillait.",
-   "image": "The large house at night seen from behind trees across the street, all windows dark except one, point of view of someone hiding.",
+   "dit": "C'est arrivé à une famille, aux États-Unis, en 2014.",
+   "image": "A large American suburban wooden house at night, fog, one window lit, a black silhouette standing under a tree in the garden.",
    "mv": "avance",
    "fx": [
     "brume"
@@ -61,79 +36,8 @@
    ]
   },
   {
-   "dit": "Elle parle de leurs enfants. Il en a compté trois.",
-   "image": "Three small bicycles lying on a dark lawn at night in front of a big house, seen from far away between branches.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Et il demande s'ils ont trouvé ce qu'il y a dans les murs.",
-   "image": "Close-up of a torn old wallpaper in a dark empty room with a black hole in the wall behind it, flashlight beam.",
-   "mv": "droite",
-   "fx": [
-    "lampe"
-   ],
-   "sons": [
-    "toc"
-   ]
-  },
-  {
-   "dit": "Le père vérifie les portes, il éteint toutes les lumières, et il regarde la rue.",
-   "image": "{pere} standing at a dark window at night, looking outside between the curtains, worried, faint street light on his face.",
-   "mv": "avance",
-   "sons": [
-    "verrou"
-   ]
-  },
-  {
-   "dit": "Il n'y a personne.",
-   "image": "An empty dark suburban street at night seen from an upstairs window, one street lamp, a parked car.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Et quelques semaines après, une deuxième lettre arrive.",
-   "image": "Close-up of a second white envelope on a dark wooden floor behind a front door, faint light under the door.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Cette fois, il connaît les prénoms des enfants.",
-   "image": "Close-up portrait of {mere} reading a letter in the dark, hand on her mouth, terrified eyes.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Il demande qui va dormir dans les chambres qui donnent sur la rue.",
-   "image": "The front of the big house at night seen from below, two upstairs bedroom windows, a faint light, someone watching from the bushes.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Il demande si les enfants vont jouer dans la cave. Tout seuls.",
-   "image": "Looking down a dark basement staircase of an American house, a child's red ball at the bottom, total darkness behind.",
+   "dit": "Ils viennent d'acheter la maison de leurs rêves. Trois jours après, il y a une lettre.",
+   "image": "Close-up of an old metal mailbox open at night with one single white envelope inside, darkness all around.",
    "mv": "avance",
    "fx": [
     "lampe"
@@ -143,73 +47,123 @@
    ]
   },
   {
-   "dit": "Parce que là-bas, il écrit, personne ne vous entendra crier.",
-   "image": "An empty dark basement with a concrete floor and an old furnace, one weak light bulb swinging.",
+   "dit": "Elle est signée : l'Observateur.",
+   "image": "{pere} reading a letter in a dark kitchen, seen from the front, frightened face, a hooded silhouette barely visible behind the window in his back.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Il dit qu'il surveille cette maison. Comme son père, avant lui.",
+   "image": "View of a lit house at night from behind black bushes, a gloved hand pushing a branch aside in the foreground.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Il a compté leurs enfants. Trois.",
+   "image": "Three small empty beds side by side in a dark children's bedroom at night, moonlight, the shadow of a hooded man falling across them through the window.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Il demande s'ils ont trouvé ce qu'il y a dans les murs.",
+   "image": "Close-up of a cracked old wall with torn wallpaper in a dark room, a black hole in the plaster, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "apercu"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Et dans la lettre suivante, il connaît leurs prénoms.",
+   "image": "{mere} holding a letter with trembling hands in the dark, one hand over her mouth, terrified, single lamp.",
    "mv": "avance",
    "fx": [
     "tremble"
    ],
    "sons": [
-    "goutte"
+    "coup"
    ]
   },
   {
-   "dit": "La police interroge tout le quartier. Elle ne trouve rien.",
-   "image": "{agent} standing at the door of a neighbor's house at night with a notebook, police lights in the street behind.",
-   "mv": "gauche",
-   "fx": [
-    "gyro"
-   ],
-   "sons": [
-    "sirene"
-   ]
-  },
-  {
-   "dit": "Alors essaie d'imaginer. Tu installes une caméra, et tu attends, la nuit, dans la maison vide.",
-   "image": "{pere} sitting alone on the floor of a dark empty living room at night, lit by the glow of a laptop screen.",
+   "dit": "Il veut savoir qui dort côté rue. Et si les enfants jouent seuls à la cave.",
+   "image": "Top of a steep old staircase going down into a pitch-black cellar, a small teddy bear lying on the first step, one bulb.",
    "mv": "avance",
    "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte",
+    "pas"
+   ]
+  },
+  {
+   "dit": "Parce qu'en bas, personne ne les entendra crier.",
+   "image": "A pitch-black cellar, one hanging bulb barely glowing, the silhouette of {homme} standing motionless in the far corner.",
+   "mv": "avance",
+   "fx": [
+    "sombre",
+    "coeur"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Trois heures du matin. Tu es seul dans cette maison.",
+   "image": "Point of view standing in a dark living room at night, a large window with a closed curtain at the end, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
     "coeur"
    ]
   },
   {
-   "dit": "Sur l'écran, tu vois ton jardin. Vide.",
-   "image": "High angle security camera view of an empty dark front yard at night with a path, a mailbox and trees.",
-   "mv": "fixe",
-   "fx": [
-    "video"
-   ],
-   "id": "rue"
-  },
-  {
-   "dit": "Et puis d'un coup...",
-   "base": "rue",
-   "mv": "fixe",
-   "fx": [
-    "video"
-   ],
-   "sons": [
-    "souffle"
-   ],
-   "alt": "Keep exactly the same front yard and camera angle. Add {homme} standing motionless on the path, looking toward the house.",
-   "au": "coup"
-  },
-  {
-   "dit": "Tu te lèves. Tu t'approches de la fenêtre.",
-   "image": "{pere} seen from behind walking slowly toward a large dark window with closed curtains in an empty living room.",
+   "dit": "Quelque chose gratte contre la vitre.",
+   "image": "Close-up of a closed curtain at night, the shadow of a long thin hand visible through the fabric.",
    "mv": "avance",
    "fx": [
-    "tremble",
-    "coeur"
+    "coeur",
+    "tremble"
    ],
    "sons": [
-    "pas",
+    "craque"
+   ]
+  },
+  {
+   "dit": "Tu attrapes le rideau...",
+   "image": "Point of view of a trembling hand grabbing the edge of a dark curtain, darkness.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
     "souffle"
    ]
   },
   {
-   "dit": "<whispers> Tu ouvres le rideau... et il est là.",
-   "image": "A dark window pane at night with the edge of a curtain on the left, only blackness outside.",
+   "dit": "<whispers> Et il est collé à la vitre.",
+   "image": "A black window at night in almost total darkness, only the edge of the curtain visible.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -218,22 +172,14 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: a pale face under a black hood pressed against a dark window glass, wide staring eyes, breath on the glass, staring straight at the viewer, terrifying.",
-   "au": "là",
+   "alt": "Extreme close-up filling the whole frame: the chalk white face of {homme} pressed against wet glass, mouth wide open, breath on the glass, wide pale eyes staring straight at the viewer, terrifying, harsh light.",
+   "au": "vitre",
    "alt_neuf": true
   },
   {
-   "dit": "Eux, ils ont vécu avec cette peur, tous les soirs.",
-   "image": "An empty dark front yard at night seen through a window with a handprint on the glass.",
+   "dit": "La famille n'a jamais dormi là. Pas une seule nuit.",
+   "image": "The dark empty suburban house at night, every window black, dead leaves, fog.",
    "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "La famille n'a jamais dormi dans cette maison. Pas une seule nuit.",
-   "image": "A big empty dark children's bedroom with no furniture, moonlight through the window on a wooden floor.",
-   "mv": "avance",
    "fx": [
     "brume"
    ],
@@ -242,34 +188,29 @@
    ]
   },
   {
-   "dit": "Ils ont mis cinq ans à la revendre. Et l'Observateur, on ne l'a jamais retrouvé.",
-   "image": "The big house at dusk with a wooden sign on the lawn, dead leaves, nobody, dark windows.",
-   "mv": "recule"
-  },
-  {
-   "dit": "Il est peut-être encore là, à regarder les fenêtres.",
-   "image": "{homme} seen from behind standing under a tree at night, looking at a lit house across the street.",
+   "dit": "Et lui, on ne l'a jamais retrouvé.",
+   "image": "A dark empty suburban street at night, one street lamp, {homme} standing under it, seen from far away.",
    "mv": "avance",
    "fx": [
     "brume"
    ],
    "sons": [
-    "souffle"
+    "rale"
    ]
   },
   {
-   "dit": "<whispers> Et toi... tes rideaux... ils sont bien fermés, ce soir ?",
-   "image": "A dark modern bedroom at night with a big window without curtains, only darkness outside, faint blue light.",
+   "dit": "<whispers> Et toi... ton rideau, il est bien fermé ?",
+   "image": "A dark modern bedroom at night with a window and half open curtains, blackness outside, faint blue light.",
    "mv": "avance",
    "fx": [
     "sombre"
    ],
    "sons": [
-    "souffle",
-    "coup_sourd"
+    "craque",
+    "frappe"
    ],
-   "alt": "Keep exactly the same bedroom and window. {homme} is now standing right behind the window glass, looking at the viewer.",
-   "au": "soir"
+   "alt": "Keep exactly the same bedroom and curtains. The chalk white face of {homme} is now behind the window between the curtains, staring at the viewer.",
+   "au": "fermé"
   }
  ]
 }

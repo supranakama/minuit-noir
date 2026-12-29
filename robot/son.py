@@ -24,6 +24,22 @@ class Bruits:
         t = tps(3.4); s = sum(np.sin(2 * np.pi * np.cumsum(f * (1 + .10 * np.exp(-t * 3) + .012 * np.sin(2 * np.pi * (5 + k) * t))) / SR + 2.2 * np.sin(2 * np.pi * f * 1.41 * t) * np.exp(-t * 2)) for k, f in enumerate((311, 329, 466, 494, 622, 659, 932, 988))) / 6
         return .62 * filt(s, 6000, "low") * np.exp(-t * 1.5) + 1.0 * np.sin(2 * np.pi * (34 * t + 9 * (1 - np.exp(-t * 8)))) * np.exp(-t * 1.7) + .5 * filt(self.b(3.4), 1500, "high") * np.exp(-t * 10)
 
+    def frappe(self):
+        """Coup d'ouverture et coup final : aussi brutal que le choc, mais il laisse vite la place à la voix."""
+        s = self.choc(); return s * np.exp(-np.arange(len(s)) / SR * 2.6)
+
+    def rale(self):
+        """Râle de gorge, saccadé, tout près de l'oreille."""
+        t = tps(2.0); f = 27 + 9 * np.sin(2 * np.pi * .8 * t) + np.cumsum(self.r.normal(0, .02, len(t))) * .5; p = np.maximum(0, np.sin(2 * np.pi * np.cumsum(np.clip(f, 14, 48)) / SR)) ** 9
+        return (filt(p * (1 + .5 * self.b(2.0)), [240, 900], "band") + .7 * filt(p * self.b(2.0), [900, 3000], "band")) * env(len(t), .15, .7)
+
+    def craque(self):
+        """Os ou bois qui craque, irrégulier."""
+        s = np.zeros(int(1.5 * SR)); k = .03
+        while k < 1.2:
+            q = tps(.05); c = filt(self.b(.05), [500, 4200], "band") * np.exp(-q * self.r.uniform(90, 190)) * self.r.uniform(.4, 1); i = int(k * SR); s[i:i + len(c)] += c; k += self.r.choice([.03, .05, .09, .28], p=[.35, .3, .2, .15])
+        return s
+
     def montee(self, d=2.2):
         t = tps(d); k = t / d; return (filt(self.b(d), [300, 5000], "band") * .6 + .3 * np.sin(2 * np.pi * np.cumsum(90 * 2 ** (k * 2.6)) / SR) + .3 * np.sin(2 * np.pi * np.cumsum(95 * 2 ** (k * 2.6)) / SR)) * k ** 3
 
@@ -88,13 +104,13 @@ class Bruits:
 
 def courbe(t, duree, choc):
     """Tension de 0 à 1 : elle monte sans relâche jusqu'à la révélation, retombe à peine, puis remonte jusqu'à la fin."""
-    t = np.asarray(t, float); c = choc if choc else duree * .75; a = .12 + .88 * np.clip(t / c, 0, 1) ** 1.7; b = .42 + .50 * np.clip((t - c) / max(duree - c, 1), 0, 1) ** 1.2
+    t = np.asarray(t, float); c = choc if choc else duree * .75; a = .32 + .68 * np.clip(t / c, 0, 1) ** 1.7; b = .55 + .45 * np.clip((t - c) / max(duree - c, 1), 0, 1) ** 1.2
     return np.where(t < c, a, b)
 
 
 def battements(duree, choc, silences):
     """Heures des battements de cœur : discrets puis de plus en plus rapides (58 à 135 par minute)."""
-    out, t = [], 6.0
+    out, t = [], 1.6
     while t < duree - .5:
         k = float(courbe(t, duree, choc))
         if not any(a <= t < b for a, b in silences): out.append(t)
@@ -105,7 +121,7 @@ def battements(duree, choc, silences):
 def nappe(d, g, silences, choc, coeur):
     """Bourdon, cordes dissonantes qui grimpent, cœur qui accélère, tic-tac : tout se coupe net juste avant la révélation."""
     r = np.random.default_rng(g); n = int(d * SR); t = np.arange(n) / SR; f = r.choice([43.65, 46.25, 41.2, 49.0]); k = courbe(t, d, choc); out = []; c0 = choc if choc else d * .75
-    ph = 2 * np.pi * np.cumsum(1 + .30 * np.clip((t - c0 + 24) / 24, 0, 1) ** 2 * (t < c0)) / SR  # la dernière montée : les cordes glissent vers l'aigu
+    ph = 2 * np.pi * np.cumsum(1 + .30 * np.clip((t - c0 + 17) / 17, 0, 1) ** 2 * (t < c0)) / SR  # la dernière montée : les cordes glissent vers l'aigu
     for c in range(2):
         s = sum(np.sin(2 * np.pi * f * m * t + r.uniform(0, 6) + 1.2 * np.sin(2 * np.pi * r.uniform(.03, .09) * t)) * a for m, a in ((1, 1), (1.006, .8), (1.498, .35), (2.003, .4), (3.0, .12)))
         v = filt(r.standard_normal(n), [140, 520], "band") * (.55 + .45 * np.sin(2 * np.pi * .07 * t + c)) * .9
@@ -117,12 +133,12 @@ def nappe(d, g, silences, choc, coeur):
     for b in coeur:
         kb = float(courbe(b, d, choc))
         for dt, a in ((0, 1.), (.17 + .06 * (1 - kb), .65)): q = tps(.32); w = np.sin(2 * np.pi * (52 * q - 34 * q * q)) * np.exp(-q * 13) * a * (.18 + .95 * kb); i = int((b + dt) * SR); w = w[:max(n - i, 0)]; s[:, i:i + len(w)] += w
-    x = 9.0  # tic-tac d'horloge, à peine audible au début
+    x = 3.5  # tic-tac d'horloge, à peine audible au début
     while x < c0 - .3:
         kb = float(courbe(x, d, choc)); q = tps(.05); w = (np.sin(2 * np.pi * 2300 * q) + .6 * np.sin(2 * np.pi * 3700 * q)) * np.exp(-q * 160) * (.03 + .10 * kb); i = int(x * SR); s[int(x * 2) % 2, i:i + len(w)] += w; x += .5
     p = np.ones(n)
     for a, b in silences: i, j = int(max(a, 0) * SR), int(min(b, d) * SR); p[i:j] = .0
-    p = np.convolve(p, np.ones(2600) / 2600, "same"); return s * p * env(n, .6, 1.4)
+    p = np.convolve(p, np.ones(2600) / 2600, "same"); return s * p * env(n, .03, .12)
 
 
 def reverb(x, d, g, gr):
@@ -131,7 +147,7 @@ def reverb(x, d, g, gr):
     return np.stack(o)
 
 
-VOL = dict(coup=.85, coup_sourd=.85, coeur=.30, vibre=.26, verrou=.22, pas=.30, goutte=.12, souffle=.15, glisse=.26, grince=.17, sirene=.07, toc=.45, cri=.28, pluie=.08)
+VOL = dict(coup=.85, coup_sourd=.85, coeur=.30, vibre=.26, verrou=.22, pas=.30, goutte=.12, souffle=.15, glisse=.26, grince=.17, sirene=.07, toc=.45, cri=.28, pluie=.08, frappe=1.15, rale=.24, craque=.26)
 
 
 def mixer(duree, voix, plans, graine, choc=None, coeur=(), silences=()):
@@ -148,7 +164,8 @@ def mixer(duree, voix, plans, graine, choc=None, coeur=(), silences=()):
             if s == "silence": continue
             elif s == "choc": poser(B.montee(), q - 2.2, .26); poser(B.choc(), q, 1.7)
             elif s in ("coeur", "pas", "souffle", "pluie"): poser(getattr(B, s)(l), d, VOL[s], B.r.uniform(-.35, .35))
+            elif s == "frappe": poser(B.frappe(), q if p.get("alt") else 0. if p is plans[0] else q, VOL[s])
             elif s in ("coup", "coup_sourd"): poser(getattr(B, s)(), q, VOL[s])
             elif s in VOL: poser(getattr(B, s)(), q if p.get("alt") and s == "grince" else d + .1, VOL[s], B.r.uniform(-.4, .4))
     niv = np.sqrt(np.convolve(v ** 2, np.ones(8000) / 8000, "same")); duck = np.convolve(1 - .42 * np.clip(niv / .08, 0, 1), np.ones(12000) / 12000, "same")
-    return np.tanh(reverb(np.stack([v, v]), .9, .07, 3) * 1.0 + nappe(duree, graine, silences, choc, coeur) * .52 * duck + reverb(fx, 2.4, .32, 5)).astype(np.float32)
+    return np.tanh(reverb(np.stack([v, v]), .9, .07, 3) * 1.0 + nappe(duree, graine, silences, choc, coeur) * .60 * duck + reverb(fx, 2.4, .32, 5)).astype(np.float32)

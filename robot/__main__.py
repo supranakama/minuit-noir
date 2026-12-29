@@ -62,7 +62,7 @@ def fabriquer(a):
     if deja: x, E = deja; print("Voix : déjà prête")
     else:
         for essai in range(3):  # une nouvelle prise si la voix ne colle pas au texte
-            try: x = V.traiter(*V.gemini([p["dit"] for p in h["plans"]], c), c.get("tempo", 1.0)); E = V.ecouter(x, ""); V.caler(h["plans"], E, x); break
+            try: x = V.minuter(V.gemini([p["dit"] for p in h["plans"]], c), c.get("tempo", 1.0), video.VOIX_MAX); E = V.ecouter(x, ""); V.caler(h["plans"], E, x); break
             except Exception as e: err = e; print("Nouvelle prise de voix :", str(e)[:200], flush=True)
         else: raise SystemExit(f"Voix impossible : {err}")
     video.monter(h, R / "images", f, x, E); print(f"Vidéo prête : {f.name} ({f.stat().st_size / 1e6:.0f} Mo)"); post = buffer.programmer(f, legende(h), a.quand, CFG) if a.quand else ""
@@ -99,7 +99,9 @@ def reparer(a):
 
 def verifier(_):
     from . import histoire as H
-    for f in H.toutes(R / "histoires"): h = H.lire(f); print("OK ", f.name, len(h["plans"]), "plans")
+    faites = json.loads(ETAT.read_text(encoding="utf-8"))["faites"] if ETAT.exists() else []
+    for f in H.toutes(R / "histoires"):
+        if f.name not in faites: h = H.lire(f); print("OK ", f.name, len(h["plans"]), "plans,", sum(len(H.nue(p["dit"]).split()) for p in h["plans"]), "mots")
 
 
 p = argparse.ArgumentParser(prog="robot"); s = p.add_subparsers(required=True)

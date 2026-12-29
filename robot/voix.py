@@ -67,6 +67,14 @@ def traiter(x, sr, tempo=1.0):
     return (x / np.abs(x).max() * .92).astype(np.float32)
 
 
+def minuter(brut, tempo, maxi):
+    """La vidéo entière doit durer moins d'une minute : la voix est à peine accélérée si besoin, sinon on refait une prise."""
+    x = traiter(*brut, tempo); d = len(x) / SR
+    if d > maxi: x = traiter(*brut, tempo * min(d / (maxi - .6), 1.12)); print(f"Voix resserrée : {d:.1f} s -> {len(x) / SR:.1f} s", flush=True)
+    if len(x) / SR > maxi: raise RuntimeError(f"voix trop longue ({len(x) / SR:.0f} s)")
+    return x
+
+
 def lettres(s):
     s = unicodedata.normalize("NFKD", s.lower().replace("œ", "oe")).encode("ascii", "ignore").decode(); return re.sub(r"[^a-z0-9]", "", s)
 

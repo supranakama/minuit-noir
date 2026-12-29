@@ -4,7 +4,7 @@
   "femme": "a young Russian woman with a brown braid, wearing a thick grey wool sweater",
   "groupe": "a group of nine young Russian hikers in 1950s winter clothes with wooden skis and big backpacks",
   "sauv": "a Russian search party member in a heavy winter coat and fur hat",
-  "chose": "a huge pale gaunt humanoid creature with frozen grey skin, long limbs, empty black eyes and an open mouth, covered with frost"
+  "chose": "a huge gaunt humanoid creature with chalk white frozen skin, long limbs, empty black eyes and a wide open mouth, covered with frost"
  },
  "titre": "Ils ont découpé leur tente. De l'intérieur.",
  "accroche": "ILS ONT FUI QUOI ?",
@@ -14,156 +14,111 @@
  "legende": "Ils ont découpé leur tente. De l'intérieur. 🏔️\nEt toi, qu'est-ce qui te ferait sortir pieds nus dans la neige ?",
  "plans": [
   {
-   "dit": "En pleine nuit, neuf personnes découpent leur tente au couteau. De l'intérieur.",
-   "image": "A knife blade cutting through the canvas of a dark tent from the inside, a faint lamp light, snow blowing through the cut.",
-   "mv": "avance",
+   "dit": "Neuf personnes ont découpé leur tente, de l'intérieur, pour fuir quelque chose.",
+   "image": "View from inside a dark canvas tent at night: a long slash in the fabric, and through it the chalk white frozen face of {chose} looking in, empty black eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
    "fx": [
     "tremble"
    ],
    "sons": [
-    "souffle"
+    "frappe",
+    "rale"
    ]
   },
   {
-   "dit": "Et elles s'enfuient dans la neige. Sans chaussures.",
-   "image": "Several people in socks and light clothes running away in deep snow at night, seen from behind, a torn tent behind them.",
+   "dit": "Elles sont parties sans chaussures. Par moins vingt-cinq.",
+   "image": "Several small human silhouettes running away down a snowy mountain slope at night in a blizzard, seen from behind, a torn tent in the foreground.",
    "mv": "avance",
    "fx": [
     "brume",
     "tremble"
    ],
    "sons": [
-    "pas"
-   ]
-  },
-  {
-   "dit": "Il fait moins vingt-cinq.",
-   "image": "A vast frozen mountain slope at night in a snowstorm, a tiny torn tent, black sky.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "coup_sourd"
-   ]
-  },
-  {
-   "dit": "On est en Union soviétique, en février 1959, dans les montagnes de l'Oural.",
-   "image": "{groupe} skiing in a line across a vast white mountain landscape under a grey sky, seen from far away.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Ce sont des étudiants. Des randonneurs, et ils ont l'habitude.",
-   "image": "{chef} and {femme} smiling with friends around a small camp stove inside a tent, warm lamp light.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Ce soir-là, ils plantent leur tente sur le flanc d'une montagne.",
-   "image": "A single large canvas tent on a bare snowy mountain slope at dusk, wind, footprints around it.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Et dans la langue des gens d'ici, cette montagne s'appelle la montagne morte.",
-   "image": "A huge dark bare mountain under a stormy night sky, snow blowing from its summit, seen from below.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "coup_sourd"
-   ]
-  },
-  {
-   "dit": "Ils mangent. Ils enlèvent leurs bottes. Ils s'endorment.",
-   "image": "Nine pairs of old leather boots lined up inside the entrance of a dark tent, a small lamp, sleeping shapes under blankets behind.",
-   "mv": "gauche",
-   "sons": [
     "souffle"
    ]
   },
   {
-   "dit": "Trois semaines plus tard, les secours arrivent. La tente est vide.",
-   "image": "{sauv} standing with a flashlight in front of a collapsed torn tent half covered with snow, seen from behind.",
-   "mv": "avance",
+   "dit": "Oural, 1959. Des étudiants campent sur une montagne. Ici, on l'appelle la montagne morte.",
+   "image": "Wide view of a huge bare black mountain at night in a blizzard, one tiny lit tent on its slope.",
+   "mv": "recule",
    "fx": [
     "brume"
+   ],
+   "sons": [
+    "coup_sourd"
    ]
   },
   {
-   "dit": "Tout est resté dedans. Les manteaux, les bottes, la nourriture.",
-   "image": "The inside of an abandoned frozen tent, neatly folded coats, boots, a plate of food covered with frost, flashlight beam.",
+   "dit": "Trois semaines plus tard, les secours trouvent la tente. Vide.",
+   "image": "A half collapsed canvas tent buried in snow at night, long slashes in its side, flashlight beam, nobody.",
    "mv": "avance",
    "fx": [
     "lampe"
    ],
    "sons": [
-    "goutte"
-   ]
-  },
-  {
-   "dit": "Et dehors, il y a des traces, qui descendent vers la forêt.",
-   "image": "A line of bare footprints and sock prints in the snow going down toward a black forest, seen from above.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Des traces de pieds nus.",
-   "image": "Extreme close-up of a deep bare footprint in blue snow at night.",
-   "mv": "avance",
-   "sons": [
     "coup"
    ]
   },
   {
-   "dit": "Ils les suivent. Et sous un grand arbre, ils trouvent les deux premiers.",
-   "image": "{sauv} kneeling in front of a huge dark cedar tree in the snow with a small burnt out campfire, taking off his hat, the ground hidden behind him.",
+   "dit": "Les manteaux, les bottes... tout est resté dedans.",
+   "image": "Inside a dark collapsed tent, rows of old leather boots and coats covered with frost, flashlight beam.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Dehors, des traces de pieds nus descendent vers la forêt.",
+   "image": "High aerial view at night of a wide snowy slope, one thin dotted trail of tiny distant steps going down into a black pine forest.",
    "mv": "avance",
    "fx": [
-    "brume"
+    "brume",
+    "apercu"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Et là, sous un arbre, il y a deux corps.",
+   "image": "Two long shapes entirely covered by grey blankets under a huge dead pine tree at night, snow, a lantern on the ground, seen from far away.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
    ],
    "sons": [
     "coup_sourd"
    ]
   },
   {
-   "dit": "Sur le tronc, les branches sont cassées, jusqu'à cinq mètres de haut.",
-   "image": "Looking up at a tall dark cedar tree trunk with broken branches and scratched bark, snow falling, night sky.",
+   "dit": "Les branches sont cassées, jusqu'à cinq mètres de haut. Comme si quelqu'un avait grimpé pour guetter.",
+   "image": "Looking up along the trunk of a huge black pine tree at night, broken branches, snow falling, darkness at the top.",
    "mv": "haut",
-   "sons": [
-    "grince"
-   ]
-  },
-  {
-   "dit": "Comme si quelqu'un avait grimpé, pour regarder quelque chose.",
-   "image": "View from high in a dark tree through the branches of a distant tiny tent on a mountain slope at night, faint light.",
-   "mv": "avance",
    "fx": [
-    "neon"
+    "tremble"
    ],
    "sons": [
-    "souffle"
+    "craque"
    ]
   },
   {
-   "dit": "Ils retrouvent les quatre derniers au printemps, sous quatre mètres de neige.",
-   "image": "{sauv} and other men digging a deep hole in the snow in a dark ravine with a lantern.",
+   "dit": "Les derniers ont les os broyés. Et presque rien sur la peau.",
+   "image": "A dark snowy ravine at night, a rescuer with a lantern seen from behind looking down into a black hole in the snow.",
    "mv": "avance",
    "fx": [
     "brume"
+   ],
+   "sons": [
+    "rale"
    ]
   },
   {
-   "dit": "Et là, les médecins ne comprennent plus. Certains ont les os brisés, comme après un accident de voiture. Et sur la peau, il n'y a presque rien.",
-   "image": "A doctor in a white coat holding an old x-ray of a rib cage in front of a lamp in a dark room, disturbed face.",
-   "mv": "gauche",
+   "dit": "Maintenant, imagine. Tu dors dans cette tente.",
+   "image": "Inside a dark canvas tent at night, a sleeping bag in the foreground, one dying lantern, the canvas moving with the wind.",
+   "mv": "avance",
    "fx": [
     "neon"
    ],
@@ -172,31 +127,31 @@
    ]
   },
   {
-   "dit": "Alors essaie d'imaginer. Il fait nuit, tu dors dans cette tente.",
-   "image": "The inside of a dark tent at night seen from a sleeping bag, canvas walls, wind, a weak lamp.",
-   "mv": "avance",
+   "dit": "Dehors, il y a des pas. Ils font le tour.",
+   "image": "View from inside a tent at night, the enormous thin shadow of a humanoid creature with long limbs passing behind the canvas.",
+   "mv": "gauche",
    "fx": [
     "coeur"
    ],
    "sons": [
-    "souffle"
+    "pas"
    ]
   },
   {
-   "dit": "Et dehors, quelque chose marche dans la neige.",
-   "image": "Close-up portrait of {femme} lying awake in a dark tent, wide terrified eyes, looking at the canvas wall.",
+   "dit": "Et puis plus rien. Juste un souffle, contre la toile...",
+   "image": "Close-up of tent canvas at night from inside, the shape of a face pressing against the fabric from outside.",
    "mv": "avance",
    "fx": [
     "coeur",
     "tremble"
    ],
    "sons": [
-    "pas"
+    "souffle"
    ]
   },
   {
-   "dit": "<whispers> Ça s'arrête... juste derrière la toile.",
-   "image": "The canvas wall of a tent in almost total darkness, a faint shape pressing against it from outside.",
+   "dit": "<whispers> Et la toile se déchire.",
+   "image": "Dark tent canvas in almost total darkness, one faint fold visible.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -205,56 +160,45 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the face of {chose} bursting out of total darkness through torn canvas, staring straight at the viewer, terrifying, harsh light.",
-   "au": "toile",
+   "alt": "Extreme close-up filling the whole frame: the chalk white frozen face of {chose} bursting through torn canvas, mouth wide open, empty black eyes, frost, staring straight at the viewer, terrifying, harsh light.",
+   "au": "déchire",
    "alt_neuf": true
   },
   {
-   "dit": "En vrai, on ne sait pas ce qu'ils ont entendu.",
-   "image": "The torn tent flapping alone on the dark slope in the snowstorm, seen from far away.",
+   "dit": "Le dossier est refermé sur ces mots : une force irrésistible.",
+   "image": "Close-up of an old closed cardboard folder with a string on a dark desk, one dying lamp, a long shadow of a hand.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "On parle d'une avalanche. Beaucoup n'y croient toujours pas.",
+   "image": "The huge black mountain at night under the moon, a tiny silhouette with very long limbs standing on the ridge.",
    "mv": "recule",
    "fx": [
     "brume"
-   ]
-  },
-  {
-   "dit": "En 1959, le dossier est refermé sur une seule phrase : une force irrésistible.",
-   "image": "Close-up of an old Soviet cardboard file with a red stamp on a dark desk, a dim lamp, unreadable text.",
-   "mv": "avance",
-   "sons": [
-    "coup_sourd"
-   ]
-  },
-  {
-   "dit": "Soixante ans après, la justice russe a parlé d'une avalanche. Et des chercheurs pensent que c'est possible.",
-   "image": "A wall of snow sliding down a dark mountain slope at night toward a tiny lit tent.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Mais pour beaucoup de gens, ça n'explique pas tout.",
-   "image": "Nine old black and white portrait photographs with blurred faces hanging on a wall in a dark room, a single candle.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "<whispers> Et toi... qu'est-ce qui te ferait sortir pieds nus, dans la neige, en pleine nuit ?",
-   "image": "View from inside a torn tent through a big cut in the canvas, a dark snowy slope at night, nobody.",
-   "mv": "avance",
-   "fx": [
-    "sombre",
-    "brume"
    ],
    "sons": [
-    "souffle",
-    "coup_sourd"
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... qu'est-ce qui te ferait fuir pieds nus dans la neige ?",
+   "image": "View from inside a small modern camping tent at night, closed zipper, faint blue light, a sleeping bag.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
    ],
-   "alt": "Keep exactly the same tent opening and slope. {chose} is now standing far away in the snow, looking at the viewer.",
-   "au": "nuit"
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same tent. The zipper is now open onto blackness and the chalk white frozen face of {chose} is looking in at the viewer.",
+   "au": "neige"
   }
  ]
 }

@@ -3,18 +3,30 @@
   "mere": "a pale American woman in her thirties with brown hair in an Edwardian bun, wearing a long white high-collared 1912 dress",
   "pere": "a pale American man in his forties with a dark moustache, wearing a dark 1912 suit",
   "frere": "a man in his thirties with a short beard and round glasses, wearing a grey 1912 coat and a hat",
-  "dame": "a dead looking woman in a long black Victorian mourning dress with a grey rotten face, empty dark eyes and black veil"
+  "dame": "a dead looking woman in a long black Victorian mourning dress and black veil, chalk white rotten skull-like face, empty black eye sockets, extremely long thin fingers"
  },
  "titre": "Ce n'était pas un fantôme. C'était pire.",
- "accroche": "NE T'ENDORS PAS",
+ "accroche": "ELLE EST AU PIED DU LIT",
  "annee": "États-Unis, 1912",
  "tags": "#maisonhantee #science",
  "source": "W. H. Wilmer, American Journal of Ophthalmology, 1921",
- "legende": "Ce n'était pas un fantôme. C'était pire. 🕯️\nEt toi, tu dors avec un détecteur de monoxyde ?",
+ "legende": "Ce n'était pas un fantôme. C'était pire. 🕯️\nEt toi, tu as un détecteur de monoxyde chez toi ?",
  "plans": [
   {
-   "dit": "Cette maison hantée, elle est décrite dans une vraie revue médicale.",
-   "image": "A large dark Victorian mansion at night in the fog seen from the gate, one window lit, dead trees.",
+   "dit": "Elle est debout au pied de ton lit. Et tu n'arrives plus à respirer.",
+   "image": "View from a bed in a pitch-black bedroom at night: {dame} standing right at the foot of the bed, leaning forward over it, black veil lifted, chalk white rotten face staring straight at the viewer, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "États-Unis, 1912. Une famille emménage dans une vieille maison.",
+   "image": "A large dark Victorian mansion at night in the fog seen from the gate, one window lit, dead trees, a small family with luggage seen from behind.",
    "mv": "avance",
    "fx": [
     "brume"
@@ -24,33 +36,26 @@
    ]
   },
   {
-   "dit": "Et la fin est bien pire qu'un fantôme.",
-   "image": "Close-up of a very old medical journal open on a desk by an oil lamp, blurry unreadable text, a drawing of an eye.",
+   "dit": "Au bout de quelques jours, les plantes meurent. Toutes.",
+   "image": "A row of dead black plants in pots on a dark window sill, dead leaves, grey light, a long thin shadow of a hand on the curtain.",
+   "mv": "gauche",
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Les enfants deviennent pâles. Ils ne jouent plus.",
+   "image": "A dark Victorian nursery at night, two pale children in long white nightgowns standing still side by side, seen from behind, facing a black corner of the room.",
    "mv": "avance",
    "fx": [
     "neon"
+   ],
+   "sons": [
+    "souffle"
    ]
   },
   {
-   "dit": "On est aux États-Unis, en novembre 1912. Une famille s'installe dans une grande maison, vide depuis des années.",
-   "image": "{pere} and {mere} seen from behind with luggage in the huge dark entrance hall of an old mansion, furniture covered with white sheets.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Et au bout de quelques jours, ils se sentent mal. Épuisés, tristes, sans savoir pourquoi.",
-   "image": "{mere} sitting on the edge of a bed in grey light, exhausted, dark circles under her eyes, wilted flowers beside her.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Les enfants deviennent tout pâles. Même les plantes meurent, une par une.",
-   "image": "A row of dead black plants in pots on a window sill, grey light, dead leaves on the floor, a child's shadow behind the curtain.",
-   "mv": "gauche"
-  },
-  {
-   "dit": "Et puis un soir, la mère entend marcher, juste au-dessus d'elle.",
+   "dit": "Et la nuit, ça marche à l'étage. Il n'y a personne à l'étage.",
    "image": "{mere} alone in a dark dining room by candlelight, looking up at the ceiling, terrified, the chandelier swinging.",
    "mv": "avance",
    "fx": [
@@ -61,90 +66,37 @@
    ]
   },
   {
-   "dit": "Elle monte en courant. La pièce est vide.",
-   "image": "One single large empty attic room of an old mansion at night, bare wooden floor, one old armchair covered with a white sheet in the middle, one tall window with moonlight, nobody in the room.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "pas",
-    "coup"
-   ]
-  },
-  {
-   "dit": "Et ça recommence, toutes les nuits.",
-   "image": "A very long dark hallway in a mansion at night with many closed doors, one oil lamp on the wall.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "grince"
-   ]
-  },
-  {
-   "dit": "Des portes qui claquent. Des casseroles qui tombent. Et il n'y a jamais personne.",
-   "image": "Copper pans falling and scattered on the floor of a dark old kitchen at night, a door swinging open.",
-   "mv": "droite",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Et puis ils commencent à les voir.",
-   "image": "The silhouette of {dame} standing motionless at the end of a dark hallway in a mansion, seen from far away.",
+   "dit": "Et puis ils la voient. Une femme en noir, au bout du couloir.",
+   "image": "The silhouette of {dame} standing motionless at the far end of a very long dark hallway in a mansion, tiny, seen from far away.",
    "mv": "avance",
    "fx": [
     "brume"
    ],
    "sons": [
-    "souffle"
+    "rale"
    ]
   },
   {
-   "dit": "Une femme en noir, debout, au pied du lit.",
-   "image": "View from a bed in a dark bedroom at night of {dame} standing at the foot of the bed, face hidden by a black veil.",
-   "mv": "avance",
+   "dit": "Le lendemain, elle est plus près.",
+   "image": "{dame} standing motionless in the middle of a long dark hallway in a mansion, much closer, face hidden by a black veil, long thin fingers hanging, one oil lamp dying on the wall.",
+   "mv": "vite",
    "fx": [
     "neon"
    ],
    "sons": [
-    "souffle"
+    "coup"
    ]
   },
   {
-   "dit": "Et la seconde d'après, plus rien.",
-   "image": "The same kind of dark empty bedroom at night seen from the bed, curtains moving slightly, nobody.",
-   "mv": "avance",
-   "sons": [
-    "goutte"
-   ]
-  },
-  {
-   "dit": "Une nuit, le père se réveille en sursaut. Il n'arrive plus à respirer.",
-   "image": "Portrait of {pere} sitting up in bed at night, his whole face visible, eyes wide open in panic, mouth open gasping for air, sweat on his pale skin, both hands on his shirt collar, cold blue moonlight.",
+   "dit": "Une nuit, le père se réveille. Des doigts serrent sa gorge.",
+   "image": "Close-up portrait of {pere} lying in bed at night, eyes wide open in panic, mouth open gasping for air, the black shadow of a long bony hand across his throat, cold moonlight.",
    "mv": "avance",
    "fx": [
     "tremble",
     "coeur"
    ],
    "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Il sent des doigts, autour de sa gorge.",
-   "image": "Close-up of a man's throat in the dark, his own hand trying to pull at invisible fingers, the shadow of a long bony hand on his neck.",
-   "mv": "avance",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "souffle"
+    "rale"
    ]
   },
   {
@@ -152,15 +104,16 @@
    "image": "Close-up of {mere} alone, lying completely still in a bed with her eyes closed, very pale face on a white pillow in cold blue moonlight, nobody else in the picture.",
    "mv": "avance",
    "fx": [
-    "coeur"
+    "coeur",
+    "apercu"
    ],
    "sons": [
-    "souffle"
+    "craque"
    ]
   },
   {
    "dit": "Et au-dessus d'elle...",
-   "image": "Looking up from a bed at a dark ceiling with heavy curtains around the bed, total darkness between the curtains.",
+   "image": "Looking up from a bed at a dark ceiling with heavy black curtains around the bed, total darkness between the curtains.",
    "mv": "avance",
    "fx": [
     "coeur",
@@ -171,7 +124,7 @@
    ]
   },
   {
-   "dit": "<whispers> Il y a quelqu'un.",
+   "dit": "<whispers> Ça sourit.",
    "image": "Heavy black bed curtains in almost total darkness, a thin black gap between them.",
    "mv": "vite",
    "fx": [
@@ -181,71 +134,13 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the face of {dame} leaning down from total darkness, black veil lifted, mouth open, staring straight at the viewer, terrifying, harsh candle light from below.",
-   "au": "quelqu'un",
+   "alt": "Extreme close-up filling the whole frame: the chalk white rotten face of {dame} leaning down from total darkness, black veil lifted, empty black eye sockets, an impossibly wide smile full of thin teeth, staring straight at the viewer, terrifying, harsh candle light from below.",
+   "au": "sourit",
    "alt_neuf": true
   },
   {
-   "dit": "Alors ils sont sûrs que la maison veut les tuer.",
-   "image": "{pere} and {mere} holding each other in a dark hallway at night with a candle, terrified, seen from far away.",
-   "mv": "recule",
-   "fx": [
-    "brume"
-   ]
-  },
-  {
-   "dit": "Et ils ont raison.",
-   "image": "Close-up of an old iron wall vent in a dark bedroom, a faint grey mist slowly coming out of it.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "coup"
-   ]
-  },
-  {
-   "dit": "Un jour, le beau-frère vient les voir. Il écoute tout, et il leur dit : ne cherchez pas un fantôme.",
-   "image": "{frere} sitting in a dark living room facing {pere}, leaning forward, serious face, oil lamp between them.",
-   "mv": "avance"
-  },
-  {
-   "dit": "Regardez votre chaudière.",
-   "image": "An enormous old black iron furnace in a dark cellar, cracked, with an orange glow inside and pipes going up everywhere.",
-   "mv": "avance",
-   "fx": [
-    "lampe"
-   ],
-   "sons": [
-    "pas",
-    "grince"
-   ]
-  },
-  {
-   "dit": "Elle était cassée. Et chaque nuit, elle envoyait du monoxyde de carbone, dans toutes les chambres.",
-   "image": "Close-up of a long crack in an old iron furnace pipe with grey smoke leaking out in the dark.",
-   "mv": "gauche",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "C'est un gaz qui n'a pas d'odeur, pas de couleur. Il te fait voir et entendre des choses. Et puis il te tue.",
-   "image": "A sleeping family in a big dark bedroom at night, a thin pale mist floating just above the beds, seen from above.",
-   "mv": "avance",
-   "fx": [
-    "brume"
-   ],
-   "sons": [
-    "souffle"
-   ]
-  },
-  {
-   "dit": "Les fantômes n'ont jamais existé. Mais la mort, elle, était vraiment dans la maison.",
-   "image": "The dark mansion at dawn seen from outside, all windows wide open, curtains blowing outside.",
+   "dit": "Cette maison essayait vraiment de les tuer.",
+   "image": "{pere} and {mere} holding each other in a dark hallway at night with a candle, terrified, enormous black shadow of a woman on the wall behind them.",
    "mv": "recule",
    "fx": [
     "brume"
@@ -255,12 +150,40 @@
    ]
   },
   {
-   "dit": "Alors si un jour tu entends des bruits chez toi, et que tu as mal à la tête... ouvre les fenêtres, et sors.",
-   "image": "Close-up of a small modern white carbon monoxide detector on a wall in a dark room, a tiny red light.",
-   "mv": "avance"
+   "dit": "Mais ce n'était pas un fantôme. C'était la chaudière.",
+   "image": "An enormous old black iron furnace in a pitch-black cellar, cracked open like a mouth, orange glow inside, pipes going up everywhere like limbs.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "grince"
+   ]
   },
   {
-   "dit": "<whispers> Et toi... tu dors avec un détecteur ?",
+   "dit": "Un gaz invisible. Il te fait voir des choses. Et puis il te tue, dans ton sommeil.",
+   "image": "A dark Victorian bedroom at night seen from above, two adults asleep in a bed, thin pale mist shaped like long hands floating just above them.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Le cas est décrit dans une vraie revue médicale.",
+   "image": "Close-up of a very old medical journal open on a desk by a dying oil lamp, blurry unreadable text, a drawing of an eye.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... si tu la vois, cette nuit... ouvre la fenêtre, et sors.",
    "image": "A dark modern bedroom at night seen from the bed, a closed door, faint blue light, an empty corner.",
    "mv": "avance",
    "fx": [
@@ -268,10 +191,10 @@
    ],
    "sons": [
     "souffle",
-    "coup_sourd"
+    "frappe"
    ],
-   "alt": "Keep exactly the same bedroom. {dame} is now standing in the corner of the room, looking at the viewer.",
-   "au": "détecteur"
+   "alt": "Keep exactly the same bedroom. {dame} is now standing at the foot of the bed, very close, leaning toward the viewer, chalk white face.",
+   "au": "sors"
   }
  ]
 }
