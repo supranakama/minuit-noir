@@ -5,7 +5,8 @@
 Format d'une leçon : `[confiance faible | moyenne | forte] règle concrète à appliquer (observée sur : numéros des histoires, date)`.
 
 ## Leçons
-Aucune pour l'instant : première analyse le dimanche 3 janvier 2027.
+- [confiance moyenne] L'ancien format long, qui commence par poser le décor, fait partir les gens dès les premières secondes et n'apporte pas d'abonnés, même quand TikTok montre la vidéo (observée sur e001, e002, e004, chiffres donnés par la personne le 29/12/2026). Donc : menace et visage dès la 1re image, jamais de contexte avant la 2e phrase, 1re phrase dite en moins de 4 secondes.
+- [confiance faible, à vérifier] Rien n'invitait à s'abonner : bandeau « Abonne-toi » sur le dernier plan et ligne dans la légende depuis le 29/12/2026 au soir (e003 et e005 en version courte, puis e006 et suivantes).
 
 ## Essai de la semaine
 Un seul changement testé à la fois, sur une partie des vidéos, pour savoir ce qui marche.
