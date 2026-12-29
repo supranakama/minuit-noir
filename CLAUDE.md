@@ -1,6 +1,6 @@
 # Minuit Noir : guide pour Claude
 
-Chaîne TikTok `minuitblack`, en français : 3 histoires d'horreur illustrées par jour, inspirées de faits réels. La personne ne code pas : lui parler simplement, en français, sans jargon.
+Chaîne TikTok `minuitapres`, en français : 3 histoires d'horreur illustrées par jour, inspirées de faits réels. La personne ne code pas : lui parler simplement, en français, sans jargon.
 
 ## Comment ça marche
 - `.github/workflows/robot.yml` tourne chaque jour vers 14 h 17 (Paris) et prépare les 3 vidéos **du lendemain** (12:30, 18:30, 21:30, heure de Paris), puis les programme dans Buffer. `etat.json` note ce qui est déjà fait : ne pas le modifier à la main sans raison.
