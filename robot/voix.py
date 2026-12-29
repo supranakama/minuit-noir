@@ -67,6 +67,22 @@ def traiter(x, sr, tempo=1.0):
     return (x / np.abs(x).max() * .92).astype(np.float32)
 
 
+def resserrer(x, entendus, debut=.32, suite=.55):
+    """Raccourcit les silences (surtout dans les 8 premières secondes, où le spectateur décide de rester) et recale les mots."""
+    e = energie(x); s = np.convolve(e, np.ones(3) / 3, "same") < max(.012, np.percentile(e, 95) * .06); out, enleves, der, i = [], [], 0, 0
+    while i < len(s):
+        if not s[i]: i += 1; continue
+        j = i
+        while j < len(s) and s[j]: j += 1
+        lim = int((debut if i < 800 else suite) * 100)
+        if i > 0 and j < len(s) and j - i > lim + 4: a, b = i + lim // 2, j - (lim - lim // 2); out.append(x[der * 441:a * 441].copy()); enleves.append((a / 100, b / 100)); der = b
+        i = j
+    out.append(x[der * 441:].copy()); k = np.linspace(0, 1, 441, dtype=np.float32)
+    for u, v in zip(out, out[1:]): u[-441:] *= k[::-1]; v[:441] *= k
+    t = lambda q: q - sum(min(q, b) - a for a, b in enleves if q > a)
+    print(f"Silences resserrés : {sum(b - a for a, b in enleves):.1f} s en moins", flush=True); return np.concatenate(out), [(t(a), t(b), m) for a, b, m in entendus]
+
+
 def minuter(brut, tempo, maxi):
     """La vidéo entière doit durer moins d'une minute : la voix est à peine accélérée si besoin, sinon on refait une prise."""
     x = traiter(*brut, tempo); d = len(x) / SR

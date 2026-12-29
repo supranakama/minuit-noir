@@ -54,7 +54,7 @@ def recadrer(bgr, zoom, dy=0.):
 
 def monter(h, images, sortie, x, entendus):
     """x = voix traitée (44,1 kHz), entendus = [(début, fin, mot)]"""
-    sortie = Path(sortie); images = Path(images).resolve(); tmp = sortie.parent / ("_" + sortie.stem); tmp.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 90000
+    x, entendus = VX.resserrer(x, entendus); sortie = Path(sortie); images = Path(images).resolve(); tmp = sortie.parent / ("_" + sortie.stem); tmp.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 90000
     P = [dict(p) for p in h["plans"]]; cal = VX.caler(P, entendus, x); AV = AVANT; tot = AV + len(x) / SR + APRES; ids = {p["id"]: i for i, p in enumerate(P) if p.get("id")}
     for i, p in enumerate(P): p["mots"] = [(m, a + AV, b + AV) for m, a, b in cal[i]]; p["t0"] = 0. if i == 0 else p["mots"][0][1] - .10
     for i, p in enumerate(P): p["t1"] = P[i + 1]["t0"] if i + 1 < len(P) else tot
@@ -63,10 +63,8 @@ def monter(h, images, sortie, x, entendus):
         if p.get("alt") and p.get("au"):
             q = next((a for m, a, _ in p["mots"] if VX.lettres(m) == VX.lettres(p["au"])), None)
             if q: p["bascule"] = min(max((q - p["t0"]) / (p["t1"] - p["t0"]), .1), .9)
-    p = P[0]; p["coupes"] = []  # accroche : une nouvelle image toutes les 1,3 s environ, calée sur un mot, avec un coup sourd
-    for cible in (1.35, 2.65):
-        q = min((a - .05 for _, a, _ in p["mots"]), key=lambda t: abs(t - cible))
-        if abs(q - cible) < .55 and p["t1"] - q > .7 and q - (p["coupes"] or [0])[-1] > .7: p["coupes"].append(q)
+    p = P[0]; p["coupes"] = []; q = 1.25  # accroche : une nouvelle image toutes les 1,3 s environ, sur le début d'un mot si possible, avec un coup sourd
+    while q < p["t1"] - .75: m = min((a - .05 for _, a, _ in p["mots"]), key=lambda t: abs(t - q)); q = m if abs(m - q) < .3 else q; p["coupes"].append(q); q += 1.3
     quand = lambda p: p["t0"] + (p["t1"] - p["t0"]) * p.get("bascule", .5) if p.get("alt") else p["t0"]
     choc = next((quand(p) for p in P if "choc" in p.get("sons", [])), None); sil = [(max(p["t0"] - .1, quand(p) - 1.3), quand(p)) for p in P if "silence" in p.get("sons", [])]; coeur = battements(tot, choc, sil); son = mixer(tot, (AV, x), P, g, choc, coeur, sil)
     with wave.open(str(tmp / "son.wav"), "wb") as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(son.T, -1, 1) * 32000).astype("<i2").tobytes())
@@ -80,7 +78,7 @@ def monter(h, images, sortie, x, entendus):
     numero = re.match(r"e(\d+)", sortie.stem); vues = MI.animer(MI.composer(h, cv2.imread(str(next(q for q in (images / "00_hd.jpg", images / "00.png") if q.exists()))), int(numero[1]) if numero else 0))
     f0 = [0] + [round(q * A.FPS) for q in P[0]["coupes"]] + [n[1]]; brut = cv2.imread(str(next(q for q in (images / "00_hd.jpg", images / "00.png") if q.exists())))
     for j, (d, e) in enumerate(zip(f0, f0[1:])):
-        for o in A.plan(A.Image(brut if not j else recadrer(brut, (1, 1.8, 1.35)[j], (0, -.10, .16)[j])), e - d, ("vite", "avance", "vite")[j], P[0].get("fx", []) + ([] if j else ["choc"]), g + j * 31, atm, None, .5, P[0].get("foyer", (.5, .45)), "CUISINE", d / A.FPS, None,
+        for o in A.plan(A.Image(brut if not j else recadrer(brut, *((1.35, .16), (1.8, -.10), (1.15, 0.), (2.3, -.14))[j % 4])), e - d, ("vite" if j % 2 == 0 else "avance"), P[0].get("fx", []) + ([] if j else ["choc"]), g + j * 31, atm, None, .5, P[0].get("foyer", (.5, .45)), "CUISINE", d / A.FPS, None,
                         tuple(float(courbe(P[0][q], tot, choc)) for q in ("t0", "t1")), coeur): ff.stdin.write(next(vues, o).tobytes())
     for i, p in enumerate(P):
         if i == 0: continue
