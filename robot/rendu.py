@@ -17,10 +17,12 @@ def planche(L, chemin, l=230, col=9):
 
 def ecrire(h, images, video, x, entendus, dossier, **info):
     images, d = Path(images), Path(dossier); d.mkdir(parents=True, exist_ok=True); L = []
-    for nom, p, r in sorted((x_ for g in lots(h) for x_ in g)): im = cv2.imread(str(images / f"{nom}.png")); cv2.imwrite(str(d / f"{nom}.jpg"), im, [1, 94]); L.append((nom, im)); info.setdefault("images", {})[nom] = empreinte(p, r)
+    for nom, p, r in sorted((x_ for g in lots(h) for x_ in g)): im = cv2.imread(str(images / f"{nom}.png")); cv2.imwrite(str(d / f"{nom}.jpg"), im, [1, 94]); L.append((nom, im)); hd = images / f"{nom}_hd.jpg"; (d / hd.name).unlink(missing_ok=True); hd.exists() and (d / hd.name).write_bytes(hd.read_bytes()); info.setdefault("images", {})[nom] = empreinte(p, r)
     planche(L, d / "planche-images.jpg"); c = cv2.VideoCapture(str(video)); fps = c.get(5) or 30; n = int(c.get(7)); V = []
     for t in np.arange(.6, n / fps - .1, 2.2): c.set(1, int(t * fps)); ok, f = c.read(); V += [(f"{t:.0f}s", f)] if ok else []
     c.set(1, max(n - 8, 0)); ok, f = c.read(); V += [("fin", f)] if ok else []
+    for q, u in enumerate((.2, .5, .8), 1):  # trois vues en taille réelle, pour juger la netteté
+        c.set(1, int(n * u)); ok, f = c.read(); ok and cv2.imwrite(str(d / f"vue-{q}.jpg"), f, [1, 95])
     planche(V, d / "planche-video.jpg", 200, 11); np.savez_compressed(d / "voix.npz", x=(x * 32000).astype(np.int16)); (d / "mots.json").write_text(json.dumps([(float(a), float(b), m) for a, b, m in entendus], ensure_ascii=False))
     info["texte"] = " ".join(p["dit"] for p in h["plans"]); info["duree"] = round(n / fps, 1); (d / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
 

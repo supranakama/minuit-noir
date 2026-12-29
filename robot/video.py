@@ -60,9 +60,9 @@ def monter(h, images, sortie, x, entendus):
     e = subprocess.run(["ffmpeg", "-hide_banner", "-i", str(tmp / "son.wav"), "-af", "ebur128", "-f", "null", "-"], capture_output=True, text=True).stderr; gain = -13.5 - float(re.findall(r"I:\s+(-?[\d.]+) LUFS", e)[-1])  # volume fixe : les silences restent des silences
     sous_titres(h, P, tmp / "t.ass"); atm = A.Atmosphere(g)
     print(f"« {h['titre']} » : {tot:.1f} s, {len(P)} plans, {n[-1]} images", flush=True)
-    im = lambda k: A.Image(cv2.imread(str(images / f"{k}.png"))); deb = int(min(6800, 88e6 * 8 / 1000 / tot - 170))
+    im = lambda k: A.Image(cv2.imread(str(next(q for q in (images / f"{k}_hd.jpg", images / f"{k}.png") if q.exists())))); deb = int(min(8000, 88e6 * 8 / 1000 / tot - 170))
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
-                           "-c:v", "libx264", "-preset", "veryfast", "-crf", "22", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", f"volume={gain:.1f}dB,alimiter=limit=0.86:attack=4:release=60:level=disabled", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
+                           "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-x264-params", "aq-mode=3", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", f"volume={gain:.1f}dB,alimiter=limit=0.86:attack=4:release=60:level=disabled", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
     for i, p in enumerate(P):
         k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
         c = None

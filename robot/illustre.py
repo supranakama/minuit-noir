@@ -58,7 +58,24 @@ def reprendre(rendu, nom, texte, sortie, ref=None):
     print(f"image {nom} : déjà prête", flush=True); return True
 
 
+def nettete(nom, sortie, rendu="rendu", reprise=False):
+    """Version nette de l'image (agrandissement Real-ESRGAN, adouci avec le dessin d'origine). En cas d'échec, le dessin d'origine suffit."""
+    import shutil
+    f = Path(sortie) / f"{nom}_hd.jpg"; m = H / "nettete.pth"; tmp = Path(sortie) / f"{nom}_x4.tmp.png"
+    if reprise and (Path(rendu) / f.name).exists(): shutil.copy(Path(rendu) / f.name, f); return True
+    f.unlink(missing_ok=True)
+    try:
+        from PIL import Image
+        t = time.time(); subprocess.run([str(H / "sd/sd-cli"), "-M", "upscale", "--upscale-model", str(m), "-i", str(Path(sortie) / f"{nom}.png"), "-o", str(tmp), "-t", "4"], capture_output=True, check=True, timeout=900)
+        T = (1188, 2112); a = Image.open(tmp).convert("RGB").resize(T, Image.LANCZOS); b = Image.open(Path(sortie) / f"{nom}.png").convert("RGB").resize(T, Image.LANCZOS)
+        Image.blend(b, a, .7).save(f, quality=94, subsampling=0); print(f"image {nom} : rendue nette en {time.time() - t:.0f} s", flush=True); return True
+    except Exception as e: print(f"::warning::image {nom} : netteté impossible ({str(e)[:150]}), dessin d'origine gardé", flush=True); return False
+    finally: tmp.unlink(missing_ok=True)
+
+
 def illustrer(chemin, lot, nb, sortie, rendu="rendu"):
     h = json.loads(Path(chemin).read_text(encoding="utf-8")); sortie = Path(sortie); sortie.mkdir(parents=True, exist_ok=True); g = zlib.crc32(h["titre"].encode()) % 10 ** 6
     for f, p, r in repartir(h, nb)[lot]:
-        if not reprendre(rendu, f, p, sortie, r): dessiner(f, p, sortie, g + int(f[:2]) * 10, r)
+        deja = reprendre(rendu, f, p, sortie, r)
+        if not deja: dessiner(f, p, sortie, g + int(f[:2]) * 10, r)
+        nettete(f, sortie, rendu, deja)

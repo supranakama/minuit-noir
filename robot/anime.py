@@ -29,7 +29,7 @@ class Image:
     def __init__(self, bgr):
         h, l = bgr.shape[:2]; self.l, self.h = int(L * MARGE), int(H * MARGE); k = max(self.l / l, self.h / h)
         g = cv2.resize(bgr, (int(np.ceil(l * k)), int(np.ceil(h * k))), interpolation=cv2.INTER_LANCZOS4 if k > 1 else cv2.INTER_AREA); x, y = (g.shape[1] - self.l) // 2, (g.shape[0] - self.h) // 2
-        g = g[y:y + self.h, x:x + self.l]; self.bgr = cv2.addWeighted(g, 1.55, cv2.GaussianBlur(g, (0, 0), 1.6), -.55, 0)
+        g = g[y:y + self.h, x:x + self.l]; n = .55 if k > 1.02 else .2; self.bgr = cv2.addWeighted(g, 1 + n, cv2.GaussianBlur(g, (0, 0), 1.6), -n, 0)
 
 
 MOUV = {  # zoom début, zoom fin, décalage x début -> fin, y début -> fin (image rigide : rien ne se déforme jamais)
@@ -50,7 +50,7 @@ def camera(bgr, mv, u, t, g, fx, foyer, serre=1.0, tension=0.):
     cx, cy = (foyer[0] - .5) * L * .6, (foyer[1] - .5) * H * .6; hx = (z * bgr.shape[1] - L) / 2 - 14; hy = (z * bgr.shape[0] - H) / 2 - 10  # jamais de bord visible
     tx = float(np.clip(dx + cx * (1 - z), -hx, hx)); ty = float(np.clip(dy + cy * (1 - z), -hy, hy)); M = cv2.getRotationMatrix2D((bgr.shape[1] / 2, bgr.shape[0] / 2), float(np.clip(r, -.6, .6)), float(z))
     M[0, 2] += L / 2 - bgr.shape[1] / 2 + tx; M[1, 2] += H / 2 - bgr.shape[0] / 2 + ty
-    return cv2.warpAffine(bgr, M, (L, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REPLICATE)
+    return cv2.warpAffine(bgr, M, (L, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
 
 
 class Atmosphere:

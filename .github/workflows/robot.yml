@@ -88,6 +88,11 @@ jobs:
           B="rendu-${HISTOIRE%%-*}"; mkdir -p rendu; if git fetch -q --depth 1 origin "$B" 2>/dev/null; then git archive FETCH_HEAD | tar x -C rendu; fi; ls rendu | wc -l
         env: { HISTOIRE: "${{ matrix.v.histoire }}" }
       - run: python3 -c "import PIL" 2>/dev/null || pip install -q --break-system-packages pillow
+      - name: Outil de netteté
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 4 -o /tmp/n.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+          echo "f872d837d3c90ed2e05227bed711af5671a6fd1c9f7d7e91c911a61f155e99da  /tmp/n.pth" | sha256sum -c && mv /tmp/n.pth ~/nettete.pth
       - run: python3 -m robot illustrer "$HISTOIRE" --lot "$LOT"
         env:
           HISTOIRE: ${{ matrix.v.histoire }}
@@ -95,7 +100,9 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: images-${{ matrix.v.histoire }}-${{ matrix.v.lot }}
-          path: images/*.png
+          path: |
+            images/*.png
+            images/*.jpg
           retention-days: 3
   video:
     needs: [preparer, dessiner]
@@ -162,6 +169,11 @@ jobs:
         run: |
           B="rendu-${HISTOIRE%%-*}"; mkdir -p rendu; if git fetch -q --depth 1 origin "$B" 2>/dev/null; then git archive FETCH_HEAD | tar x -C rendu; fi; ls rendu | wc -l
         env: { HISTOIRE: "${{ steps.h.outputs.n }}" }
+      - name: Outil de netteté
+        continue-on-error: true
+        run: |
+          curl -fsSL --retry 4 -o /tmp/n.pth https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.2.4/RealESRGAN_x4plus_anime_6B.pth
+          echo "f872d837d3c90ed2e05227bed711af5671a6fd1c9f7d7e91c911a61f155e99da  /tmp/n.pth" | sha256sum -c && mv /tmp/n.pth ~/nettete.pth
       - run: python -m robot reparer "$N" --plans "$PLANS"
         env:
           N: ${{ steps.h.outputs.n }}

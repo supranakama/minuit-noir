@@ -82,7 +82,9 @@ def reparer(a):
         info["images"][nom] = illustre.empreinte(p, r) if nom not in refaire else ""
     (D / "info.json").write_text(json.dumps(info, ensure_ascii=False), encoding="utf-8")
     for nom, p, r in T:
-        if nom in refaire or not illustre.reprendre(D, nom, p, I, r): illustre.dessiner(nom, p, I, random.randrange(10 ** 6), r)
+        deja = nom not in refaire and illustre.reprendre(D, nom, p, I, r)
+        if not deja: illustre.dessiner(nom, p, I, random.randrange(10 ** 6), r)
+        illustre.nettete(nom, I, D, deja)
     v = rendu.voix(h, D)
     if not v: raise SystemExit("Le texte a changé : relance plutôt une fabrication complète (mode test).")
     f = R / "sortie" / (a.histoire + ".mp4"); video.monter(h, I, f, *v); post = ""
