@@ -10,6 +10,7 @@ import cv2
 import numpy as np
 
 from . import anime as A
+from . import miniature as MI
 from . import voix as VX
 from .son import SR, battements, courbe, mixer
 
@@ -26,7 +27,7 @@ def sous_titres(h, plans, chemin):
          "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
          "Style: Mot,Anton,104,&H00EAF2F5,&H00FFFFFF,&H00050505,&HA0000000,0,0,0,0,100,100,1.5,0,1,6,3,5,80,80,0,1", "Style: Acc,Anton,128,&H00EAF2F5,&H00FFFFFF,&H00050505,&HC0000000,0,0,0,0,100,100,2,0,1,7,5,5,70,70,0,1",
          "Style: Vrai,Anton,46,&H00FFFFFF,&H00FFFFFF,&H001A1AB0,&H00000000,0,0,0,0,100,100,4,0,3,14,0,5,80,80,0,1", "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-    L += [f"Dialogue: 2,{hms(0)},{hms(2.2)},Acc,,0,0,0,,{{\\pos(540,335)\\fad(0,200)}}{h['accroche']}", f"Dialogue: 2,{hms(0)},{hms(2.2)},Vrai,,0,0,0,,{{\\pos(540,225)\\fad(0,200)}}INSPIRÉ DE FAITS RÉELS"]
+    L += [f"Dialogue: 2,{hms(MI.IMAGES / A.FPS)},{hms(2.2)},Vrai,,0,0,0,,{{\\pos(540,225)\\fad(0,200)}}INSPIRÉ DE FAITS RÉELS"]
     M = [(m.replace("{", "(").replace("}", ")"), a, b, i) for i, p in enumerate(plans) for m, a, b in p["mots"]]; G, g = [], []
     for k in range(1, len(M)):  # jamais deux mots au même instant, même quand la voix accélère
         if M[k][1] < M[k - 1][1] + .07: M[k] = (M[k][0], M[k - 1][1] + .07, max(M[k][2], M[k - 1][1] + .14), M[k][3])
@@ -39,7 +40,8 @@ def sous_titres(h, plans, chemin):
         fin = min(max(M[g[-1]][2] + .35, M[g[-1]][1] + .3), M[G[q + 1][0]][1] - .04 if q + 1 < len(G) else 1e9); rouge = "choc" in plans[M[g[0]][3]].get("sons", [])
         for k, i in enumerate(g):
             a = M[i][1] - .04; b = M[g[k + 1]][1] - .04 if k + 1 < len(g) else fin
-            if hms(a) == hms(b): continue
+            a = max(a, MI.IMAGES / A.FPS)  # rien par-dessus la miniature
+            if b <= a or hms(a) == hms(b): continue
             t = " ".join(("" if j <= i else "{\\alpha&HFF&}") + ("{\\c&H2626D8&}" if rouge else "") + M[j][0].upper() for j in g); L.append(f"Dialogue: 0,{hms(a)},{hms(b)},Mot,,0,0,0,,{{\\pos(540,1330)}}{t}")
     Path(chemin).write_text("\n".join(L) + "\n", encoding="utf-8")
 
@@ -65,6 +67,7 @@ def monter(h, images, sortie, x, entendus):
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{A.L}x{A.H}", "-r", str(A.FPS), "-i", "-", "-i", "son.wav", "-vf", f"ass=t.ass:fontsdir={RACINE / 'polices'},format=yuv420p",
                            "-c:v", "libx264", "-preset", "medium", "-crf", "18", "-x264-params", "aq-mode=3", "-maxrate", f"{deb}k", "-bufsize", f"{deb}k", "-af", f"volume={gain:.1f}dB,alimiter=limit=0.86:attack=4:release=60:level=disabled", "-ar", "44100", "-c:a", "aac", "-b:a", "160k", "-movflags", "+faststart", "-shortest", "v.mp4"], stdin=subprocess.PIPE, cwd=tmp)
     spectre = next((im(f"{i:02d}b") for i, p in enumerate(P) if p.get("alt") and "choc" in p.get("sons", [])), None)
+    vues = MI.animer(MI.composer(h, cv2.imread(str(next(q for q in (images / "00_hd.jpg", images / "00.png") if q.exists())))))
     for i, p in enumerate(P):
         k = f"{ids[p['base']] if p.get('base') else i:02d}"; b = im(f"{i:02d}b") if p.get("alt") else None
         c = None
@@ -72,7 +75,7 @@ def monter(h, images, sortie, x, entendus):
             Q = [b_ for (m, _, _), (_, b_, _) in zip(p["mots"], p["mots"][1:]) if m[-1:] in ".!?,…"]; Q = [q for q in Q if q - p["t0"] > 1.1 and p["t1"] - q > 1.1]
             if Q: c = round((min(Q, key=lambda q: abs(q - (p["t0"] + p["t1"]) / 2)) - .08) * A.FPS) - n[i]
         for o in A.plan(im(k), n[i + 1] - n[i], p.get("mv", "avance"), p.get("fx", []) + (["choc"] if {"choc", "frappe"} & set(p.get("sons", [])) and not b else []), g + i * 13, atm, b, p.get("bascule", .5), p.get("foyer", (.5, .45)),
-                        p.get("cam", "CUISINE"), n[i] / A.FPS, c, tuple(float(courbe(p[q], tot, choc)) for q in ("t0", "t1")), coeur, spectre): ff.stdin.write(o.tobytes())
+                        p.get("cam", "CUISINE"), n[i] / A.FPS, c, tuple(float(courbe(p[q], tot, choc)) for q in ("t0", "t1")), coeur, spectre): ff.stdin.write(next(vues, o).tobytes())
     ff.stdin.close()
     if ff.wait(): raise RuntimeError("encodage interrompu")
     (tmp / "v.mp4").replace(sortie); return tot

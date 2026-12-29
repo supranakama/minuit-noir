@@ -8,6 +8,8 @@ import urllib.error
 import urllib.request
 from pathlib import Path
 
+from .miniature import INSTANT
+
 API, DEPOT = "https://api.buffer.com", "https://uploads.buffer.com/uploads"
 
 
@@ -79,7 +81,7 @@ def programmer(fichier, texte, quand, cfg):
     org, canal, nom = canal_tiktok()
     video = televerser(fichier, org)
     entree = {"text": texte, "channelId": canal, "schedulingType": cfg.get("publication", "automatic"), "mode": "customScheduled", "dueAt": quand,
-              "assets": [{"video": {"id": video, "metadata": {"thumbnailOffset": 1200}}}],
+              "assets": [{"video": {"id": video, "metadata": {"thumbnailOffset": INSTANT}}}],
               "metadata": {"tiktok": {"isAiGenerated": bool(cfg.get("etiquette_ia", True))}}}
     for i in range(6):
         r = requete(POST, input=entree)["createPost"]

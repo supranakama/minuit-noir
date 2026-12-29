@@ -7,6 +7,7 @@ Chaîne TikTok `minuitapres`, en français : 3 histoires d'horreur illustrées p
 - Histoires : `histoires/src/eNNN-nom.txt` (format compact, à écrire), converties par `python3 outils/convertir.py histoires/src/eNNN-*.txt` en `histoires/eNNN-nom.json`. Vérifier avec `python3 -m robot verifier` (numpy, scipy et opencv requis).
 - Après chaque vidéo, la branche `rendu-eNNN` contient `planche-images.jpg` (toutes les images, numérotées), `planche-video.jpg` (la vidéo finie, une vue toutes les 2 s), chaque image `NN.jpg` / `NNb.jpg`, et `info.json` (heure prévue `quand`, numéro du `post` Buffer).
 - Netteté : chaque dessin (576x1024) est agrandi par IA (`NN_hd.jpg`, Real-ESRGAN, environ 3 min par image) ; si ça échoue, le dessin d'origine est utilisé. `vue-1.jpg` à `vue-3.jpg` montrent la vidéo finie en taille réelle. Vidéo limitée à environ 88 Mo (Buffer refuse plus de 100 Mo).
+- Miniature : fabriquée automatiquement (`robot/miniature.py`) avec l'image 00 et `accroche:` (ou `miniature:` si on veut un autre texte, 3 à 6 mots), dernière ligne en rouge. Elle occupe les 0,4 premières secondes et Buffer la désigne à TikTok (200 ms). La contrôler : `miniature.jpg` dans `rendu-eNNN` (visage bien visible, titre lisible en petit). Pour seulement refaire le montage d'une vidéo en attente : mode `reparer` avec `plans` vide.
 - Images et voix déjà dans `rendu-eNNN` sont réutilisées si la consigne et le texte n'ont pas changé.
 
 ## Commandes (gh)

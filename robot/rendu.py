@@ -23,6 +23,7 @@ def ecrire(h, images, video, x, entendus, dossier, **info):
     c.set(1, max(n - 8, 0)); ok, f = c.read(); V += [("fin", f)] if ok else []
     for q, u in enumerate((.2, .5, .8), 1):  # trois vues en taille réelle, pour juger la netteté
         c.set(1, int(n * u)); ok, f = c.read(); ok and cv2.imwrite(str(d / f"vue-{q}.jpg"), f, [1, 95])
+    c.set(1, 6); ok, f = c.read(); ok and cv2.imwrite(str(d / "miniature.jpg"), f, [1, 95])  # telle que TikTok la prendra
     planche(V, d / "planche-video.jpg", 200, 11); np.savez_compressed(d / "voix.npz", x=(x * 32000).astype(np.int16)); (d / "mots.json").write_text(json.dumps([(float(a), float(b), m) for a, b, m in entendus], ensure_ascii=False))
     info["texte"] = " ".join(p["dit"] for p in h["plans"]); info["duree"] = round(n / fps, 1); (d / "info.json").write_text(json.dumps(info, ensure_ascii=False, indent=1), encoding="utf-8")
 
