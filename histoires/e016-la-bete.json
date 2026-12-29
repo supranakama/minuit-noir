@@ -1,0 +1,214 @@
+{
+ "persos": {
+  "bete": "a huge gaunt wolf-like beast with reddish fur, a dark black stripe along its back, a very long narrow muzzle full of teeth, very wide pale glowing eyes, thin long legs",
+  "chasseur": "a French 18th century hunter with a grey moustache, wearing a dark green coat and a black tricorn hat, holding a long musket",
+  "paysan": "a French 18th century peasant in his forties with a short beard, wearing a brown wool cloak"
+ },
+ "titre": "En France, on n'a jamais su ce que c'était.",
+ "accroche": "ELLE VISE LA GORGE",
+ "annee": "Gévaudan, 1764",
+ "tags": "#betedugevaudan #france #legende",
+ "source": "Wikipédia, « Beast of Gévaudan »",
+ "legende": "En France, on n'a jamais su ce que c'était. 🐺\nEt toi, ce qui gratte à ta porte, tu es sûr que c'est ton chien ?",
+ "plans": [
+  {
+   "dit": "Elle est juste derrière toi. Et elle vise la gorge.",
+   "image": "Extreme close-up of the head of {bete} coming out of a pitch-black forest at night, facing the viewer, filling the frame, open jaws, wide pale eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "France, 1764. Dans les montagnes du Gévaudan, des gens ne rentrent pas.",
+   "image": "A tiny old French stone village in black mountains at night, fog, one window lit, a dark forest all around.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Un. Puis deux. Puis dix.",
+   "image": "A row of simple wooden crosses on a dark foggy hill at night, dead grass, a large four-legged silhouette far behind them.",
+   "mv": "gauche",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Ceux qui s'échappent parlent d'une bête. Rousse, avec une ligne noire sur le dos.",
+   "image": "{paysan} sitting by a dying fire in a dark stone house, terrified wide eyes, blanket on his shoulders, huge shadow of a wolf-like beast on the wall behind him.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Plus grosse qu'un loup. Presque comme une vache.",
+   "image": "{bete} seen from the side standing on a black ridge at night against the moon, enormous, next to a small stone hut that shows its size.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Certains jurent qu'ils l'ont touchée. Et qu'elle s'est relevée.",
+   "image": "{chasseur} seen from behind firing a musket into a black foggy forest at night, bright flash, smoke.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "apercu"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Alors le roi envoie son meilleur chasseur. Il abat un loup énorme.",
+   "image": "{chasseur} standing in a dark forest at night with a lantern at his feet, seen from the front, tired face, a large dark animal shape lying far behind him in the fog.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Tout le monde respire.",
+   "image": "An old French village street at night, warm windows, empty, fog, two pale glowing eyes in a black alley.",
+   "mv": "recule",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et deux mois après, ça recommence.",
+   "image": "A wooden house door at night covered with deep long claw marks, door half open onto blackness, snow on the ground.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Tu rentres seul, par le bois.",
+   "image": "View of a narrow path through a pitch-black forest at night, one lantern held in the foreground, fog between the trees.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "coeur"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Derrière toi, ça marche. Tu t'arrêtes. Ça s'arrête...",
+   "image": "Close-up portrait of {paysan} in a black forest at night, frozen, eyes looking sideways, terrified, two pale dots of light in the darkness behind him.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "sombre"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Tu te retournes, doucement...",
+   "image": "A foggy black forest path at night, empty, black tree trunks, one tree trunk that seems to have fur.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et elle est debout.",
+   "image": "Black forest in almost total darkness, only the edge of one tree trunk visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the head of {bete} standing upright like a man, towering over the viewer, jaws wide open, very wide pale eyes staring straight at the viewer, terrifying, harsh lantern light from below.",
+   "au": "debout",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Une centaine de morts. En trois ans.",
+   "image": "A dark foggy valley at night seen from above, dozens of tiny candle lights scattered in the blackness.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "En 1767, un homme du pays abat une dernière bête. Et ça s'arrête.",
+   "image": "An 18th century man in a brown cloak with a smoking musket, seen from behind on a black mountain slope at night, fog.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Mais ce que c'était, on ne le sait toujours pas.",
+   "image": "A black mountain forest at night, a tall silhouette standing on two legs between the trees, two pale eyes, seen from far away.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ce qui gratte à ta porte, tu es sûr que c'est ton chien ?",
+   "image": "A dark modern hallway at night with a front door slightly open onto blackness, faint blue light, a dog leash on a hook.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "craque",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same hallway. The head of {bete} is now pushing through the open door, very close and large in the frame, wide pale eyes staring straight at the viewer.",
+   "au": "chien"
+  }
+ ]
+}

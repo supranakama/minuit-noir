@@ -1,0 +1,213 @@
+{
+ "persos": {
+  "femme": "a Spanish woman in her fifties with black hair in a bun, wearing a black dress and a blue apron",
+  "mari": "a Spanish man in his fifties with short grey hair, wearing a white shirt and dark trousers",
+  "visage": "a ghostly human face made of grey cement, very pale, very wide open eyes, long sad mouth, fine cracks across the skin"
+ },
+ "titre": "Elle a frotté. Le visage est revenu.",
+ "accroche": "IL EST DANS TON SOL",
+ "annee": "Espagne, 1971",
+ "tags": "#belmez #espagne #mystere",
+ "source": "Wikipédia, « Bélmez Faces », et Historic Mysteries",
+ "legende": "Elle a frotté. Le visage est revenu. 🧱\nEt toi, la tache par terre, elle était là hier ?",
+ "plans": [
+  {
+   "dit": "Il y a un visage dans ton sol. Et il vient d'ouvrir les yeux.",
+   "image": "View straight down at a dark cracked cement floor: {visage} emerging from the cement, filling the frame, very wide pale eyes staring straight up at the viewer, terrifying, harsh side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Espagne, 1971. Une femme est seule dans sa cuisine.",
+   "image": "{femme} seen from behind standing in a dark old Spanish village kitchen at night, one oil lamp, bare cement floor, thick shadows.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Par terre, il y a une tache. Elle frotte. Ça ne part pas.",
+   "image": "{femme} kneeling on a dark cement floor, scrubbing a large dark stain with a brush, one lamp on the ground.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Et là, la tache a deux yeux. Et une bouche.",
+   "image": "Close-up of a grey cement floor at night, a dark stain that forms the blurry shape of a human face with two eyes and a mouth, lamp light from the side.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Alors son mari prend une pioche. Il casse tout.",
+   "image": "{mari} seen from the side raising a pickaxe above a cement floor in a dark kitchen at night, dust in the air, huge shadow on the wall.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Ils coulent du ciment neuf. C'est fini.",
+   "image": "A dark kitchen at night with a perfectly smooth new grey cement floor, empty, one lamp, a black doorway at the back.",
+   "mv": "recule",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Sauf que le visage revient.",
+   "image": "{femme} standing in a dark doorway holding an oil lamp, looking down at the floor, terrified, one hand over her mouth.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "apercu"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et cette fois, il n'est pas seul.",
+   "image": "High view of a dark cement kitchen floor at night, five pale blurry human faces visible in the cement, all with wide open eyes.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Alors on creuse. Juste sous la cuisine.",
+   "image": "A deep black rectangular pit dug in the middle of a dark kitchen floor, broken cement around, a lantern on the edge, a shovel.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Presque trois mètres plus bas, il y a des squelettes.",
+   "image": "View down into a deep dark earth pit lit by one lantern, a few old bones half buried in the soil, darkness around.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Certains n'ont pas de tête.",
+   "image": "{mari} holding a lantern at the edge of a black pit, seen from the front, terrified wide eyes, darkness behind him.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "On enlève les os. On rebouche. Et la nuit, le sol craque...",
+   "image": "A dark kitchen at night seen from a doorway, a thin fresh crack running across the smooth cement floor toward the viewer.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "coeur"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Elle s'approche. Elle se penche...",
+   "image": "Close-up portrait of {femme} seen from below, bending down toward the viewer with an oil lamp, terrified wide eyes, blackness behind.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et un visage sort du sol.",
+   "image": "A dark cement floor in almost total darkness, one thin crack barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: {visage} bursting out of broken cement toward the viewer, mouth wide open, very wide pale eyes, dust, terrifying, harsh lamp light from below.",
+   "au": "visage",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Des experts disent que c'est un trucage. D'autres n'ont trouvé aucune peinture.",
+   "image": "A block of cement with a blurry pale human face on it, lying on a dark laboratory table under one lamp, nobody around.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et la famille raconte qu'ils sont revenus pendant trente ans.",
+   "image": "{femme} as an old woman sitting alone on a chair in a dark kitchen at night, seen from behind, pale blurry faces in the cement floor around her feet.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... la tache, par terre, elle était là hier ?",
+   "image": "A dark modern kitchen at night, smooth grey tiled floor, a small dark stain in the middle, faint blue light from the fridge.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "goutte",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same kitchen. The stain is now {visage}, very large in the foreground, rising out of the floor, wide pale eyes staring straight at the viewer.",
+   "au": "hier"
+  }
+ ]
+}

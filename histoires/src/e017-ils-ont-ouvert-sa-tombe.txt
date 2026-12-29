@@ -1,0 +1,23 @@
+titre: Ils ont ouvert sa tombe. Pour vérifier.
+accroche: ELLE N'A PAS CHANGÉ
+annee: États-Unis, 1892
+tags: +vampire +cimetiere
+source: History.com, « The Last American Vampire », et Wikipédia
+p.mercy: a dead young woman of nineteen with long loose dark red hair, wearing a high-collared white 1890s burial dress, the human face of a corpse with chalk white skin, faint pink cheeks, very wide pale eyes, dark red lips
+p.frere: a sick young man in his twenties with messy blond hair, wearing a cream 1890s nightshirt, pale face
+p.pere: an old American farmer with a white beard, wearing a black 1890s coat and hat
+legende: Ils ont ouvert sa tombe. Pour vérifier. ⚰️\nEt toi, si on frappe cette nuit, tu demandes qui est là ?
+format: court
+---
+Elle est morte depuis deux mois. Et il y a du sang dans son cœur. # vite tremble # frappe rale # View straight down into a dark open wooden coffin: {mercy} lying inside, her human face filling the upper half of the frame, eyes wide open staring straight at the viewer, lantern light, terrifying.
+États-Unis, 1892. Dans cette famille, ils meurent un par un. # avance brume # coup_sourd # An isolated old American wooden farmhouse at night in winter, bare trees, one window lit, three wooden crosses on the hill behind.
+La mère. La grande sœur. Et puis Mercy, dix-neuf ans. # gauche brume # coup # Three old blank tombstones in a foggy cemetery at night, the last grave with fresh dark earth.
+Maintenant, c'est son frère. Il s'affaiblit chaque nuit. # avance neon apercu # souffle # {frere} lying weak in a bed in a dark bedroom at night, one candle, a long thin shadow of a woman's hand on the wall above him.
+Pour le village, l'une des mortes revient. # avance lampe # craque # A small group of villagers in dark 1890s coats with lanterns standing in the night fog, seen from the front, frightened faces.
+Ils ouvrent les tombes. Les deux premières, rien. # avance lampe # grince # {pere} standing at the edge of a black open grave at night with a lantern, seen from behind, a shovel in the earth.
+Il reste le cercueil de Mercy. Le couvercle se soulève... # avance coeur tremble # grince # A closed old wooden coffin in the dark, the lid lifted a few centimeters, total blackness inside, lantern light, four pale fingers in the gap.
+<whispers> Et elle n'a pas changé. # vite tremble # silence choc # The dark gap of a coffin lid in almost total darkness, only one edge of wood visible. # Extreme close-up filling the whole frame: the human face of {mercy} rising out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, long dark red hair, terrifying, harsh lantern light from below. @ changé @ neuf
+Ils brûlent son cœur. Et ils font boire les cendres à son frère. # avance neon # rale # {frere} sitting in a dark bedroom holding a cup of grey water with both hands, looking at it with fear, one candle, a pale woman standing in the doorway behind him.
+Il meurt quand même. # recule brume # coup_sourd # An empty unmade bed in a dark old bedroom, a cup fallen on the floor, a blown out candle still smoking.
+C'était la tuberculose. Mercy n'avait rien fait. # avance brume # souffle # One old blank tombstone at night in the fog, seen from close, a pale young woman in a white dress standing far behind it with her back turned.
+<whispers> Et toi... si on frappe, cette nuit, tu demandes qui est là ? # avance sombre # toc frappe # A dark modern entrance hall at night, a front door with a glass panel, blackness outside, faint blue light. # Keep exactly the same entrance hall. The door is now wide open and {mercy} is standing in the doorway, very close and large in the frame, chalk white human face, staring straight at the viewer. @ là

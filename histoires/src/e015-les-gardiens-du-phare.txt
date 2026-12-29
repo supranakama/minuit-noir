@@ -1,0 +1,26 @@
+titre: Trois gardiens. Un phare. Plus personne.
+accroche: IL FRAPPE À LA VITRE
+annee: Écosse, 1900
+tags: +phare +disparition +mystere
+source: Wikipédia, « Flannan Isles Lighthouse »
+p.gardien: a Scottish man in his forties with a thick brown beard, wearing a dark navy wool sweater
+p.marin: a young Scottish sailor with a cap and a heavy navy blue coat
+p.noye: a drowned lighthouse keeper with a wet dark beard and dripping hair, wearing a soaked black oilskin coat, the human face of a corpse with chalk white skin, very wide pale eyes, blue lips
+legende: Trois gardiens. Un phare. Plus personne. 🌊\nEt toi, si on frappe à ta vitre cette nuit, tu regardes ?
+---
+Il frappe à la vitre du phare. Et dehors, il n'y a que la mer. # vite tremble # frappe toc # A dark wet window at night seen from inside a lighthouse: the human face of {noye} pressed right behind the glass, very close, filling the frame, one white hand flat on the glass, wide pale eyes staring straight at the viewer, terrifying.
+Écosse, 1900. Une île déserte. Un phare. Et trois gardiens. # avance brume # coup_sourd # A lonely white lighthouse on a high black rocky island at night in a storm, huge waves, one tiny light.
+Un soir de décembre, un bateau passe. Et le phare est éteint. # recule brume # coup # Dark lighthouse seen from the sea at night, totally black with no light at all, heavy rain, black waves in the foreground.
+Il faut onze jours pour arriver jusqu'à eux. # gauche brume # pluie # A small old steamship fighting enormous black waves at night in a storm, one lantern on the deck.
+Un homme monte, seul. Il appelle. Personne ne répond. # avance lampe # pas # {marin} seen from behind climbing a long stone staircase up a dark cliff at night with a lantern, the black lighthouse above him.
+La porte est fermée. Dedans, les lits sont défaits. # avance lampe apercu # grince # A small dark round room in an old lighthouse, three narrow unmade beds with thrown back blankets, lantern light, nobody.
+L'horloge est arrêtée. # avance # verrou # Close-up of an old wooden wall clock in the dark with a blank dusty dial without any numbers, both hands stopped, a wet hand print on the wall next to it.
+Et au mur, il reste un ciré. L'un d'eux est sorti sans, en plein hiver. # avance neon # goutte # One single black oilskin coat hanging on a hook on a dark stone wall, two empty hooks next to it, water dripping on the floor.
+Dehors, à trente mètres au-dessus des vagues, le fer est tordu. # avance brume tremble # craque # Twisted broken iron railings at the top of a high black cliff at night, storm, enormous wave rising behind.
+Maintenant, imagine. Tu es le dernier. Les deux autres sont sortis. # avance neon coeur # coeur # {gardien} sitting alone at a wooden table in a dark round lighthouse room at night, one oil lamp, two empty chairs, frightened look toward the door.
+Et en bas, la porte s'ouvre... # avance sombre coeur # grince # View down a dark spiral stone staircase inside a lighthouse at night, faint cold light at the very bottom, wet steps.
+Des pas mouillés montent l'escalier... # avance coeur tremble # pas goutte # Close-up of dark spiral stone steps at night, a trail of water, one white wet hand gripping the edge of a step from below.
+<whispers> Et ils sont revenus. # vite tremble # silence choc # The top of a dark spiral staircase in almost total darkness, only the edge of one wet step visible. # Extreme close-up filling the whole frame: the human corpse face of {noye} lunging out of total darkness, mouth wide open with water running out, very wide pale eyes staring straight at the viewer, terrifying, harsh lantern light. @ revenus @ neuf
+L'enquête a conclu à une vague géante. # recule brume # coup_sourd # A gigantic black wave rising higher than a tiny lighthouse at night, storm, seen from far away.
+Mais on n'a jamais retrouvé un seul corps. # avance brume # rale # Three dark human silhouettes standing motionless in the black sea up to their waists at night, fog, seen from the shore.
+<whispers> Et toi... si on frappe à ta vitre, cette nuit, tu regardes ? # avance sombre # toc frappe # A dark modern bedroom at night with a large window, rain on the glass, blackness outside, faint blue light. # Keep exactly the same bedroom. {noye} is now right behind the window, very large in the frame, his chalk white face and both hands pressed on the wet glass, staring straight at the viewer. @ regardes

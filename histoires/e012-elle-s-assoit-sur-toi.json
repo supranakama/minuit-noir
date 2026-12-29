@@ -1,0 +1,158 @@
+{
+ "persos": {
+  "homme": "a healthy man in his thirties with short black hair, wearing a plain blue pyjama shirt",
+  "medecin": "an American doctor in his fifties with grey hair, wearing a white coat",
+  "esprit": "an old spectral woman with very long tangled white hair, wearing a long grey shroud that covers her body, the human face of a corpse with chalk white skin, very wide pale eyes, thin grey lips, extremely long bony fingers"
+ },
+ "titre": "Ils s'endormaient en pleine forme. Ils ne se réveillaient pas.",
+ "accroche": "ELLE EST SUR TOI",
+ "annee": "États-Unis, années 1980",
+ "tags": "#paralysiedusommeil #cauchemar",
+ "source": "Encyclopedia.com, « Sudden Unexpected Nocturnal Death Syndrome », et Wikipédia",
+ "legende": "Ils s'endormaient en pleine forme. Ils ne se réveillaient pas. 🛏️\nEt toi, tu t'es déjà réveillé sans pouvoir bouger ?",
+ "format": "court",
+ "plans": [
+  {
+   "dit": "Elle s'assoit sur ta poitrine. Et ton cœur s'arrête.",
+   "image": "View from someone lying on their back in a pitch-black bedroom: {esprit} crouching right above the viewer, bending down very close, her human face filling the upper half of the frame, long white hair hanging down, wide pale eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "États-Unis, années 80. Des hommes en pleine forme meurent la nuit. En dormant.",
+   "image": "A dark American apartment building at night in the fog, one single window lit, an empty wet street.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Plus de cent. Presque tous des réfugiés venus d'Asie.",
+   "image": "A long dark dormitory at night seen from the end, a row of empty iron beds with white sheets, cold blue light, a tall thin shadow on the far wall.",
+   "mv": "gauche",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Les médecins ne comprennent pas.",
+   "image": "{medecin} standing alone in a dark hospital corridor at night, seen from the front, worried face, one flickering lamp, a pale female silhouette far behind him.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Les familles, elles, parlent d'un esprit.",
+   "image": "A dark bedroom at night, {homme} asleep in bed under a blanket, the door slightly open onto blackness, long pale fingers curled around the edge of the door.",
+   "mv": "avance",
+   "fx": [
+    "brume",
+    "apercu"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Tu te réveilles. Tu vois tout. Mais tu ne peux plus bouger.",
+   "image": "Close-up portrait of {homme} lying on his back in bed at night, rigid, eyes wide open in panic, mouth closed, cold moonlight.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Et au pied du lit, le matelas s'enfonce.",
+   "image": "Foot of a dark bed at night seen from the pillow, a grey blanket with two deep hollows pressed into it by invisible weight, faint moonlight, nobody.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Ça monte. Sur tes jambes... sur ton ventre...",
+   "image": "View from the pillow along a dark bed at night, two extremely long pale bony hands gripping the blanket, crawling toward the viewer, blackness behind them.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et ça colle son visage au tien.",
+   "image": "A dark bedroom ceiling in almost total darkness, only a faint grey line of light on the left.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {esprit} lunging down out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, long white hair falling around, terrifying, harsh cold light.",
+   "au": "visage",
+   "alt_neuf": true
+  },
+  {
+   "dit": "On soupçonne une maladie du cœur. Mais on n'a jamais tout expliqué.",
+   "image": "An empty unmade bed in a dark bedroom at night, the shape of a body still visible in the sheets, cold light from the window.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et cette histoire vraie a inspiré un film. Freddy.",
+   "image": "An old television glowing in a pitch-black living room at night, the screen showing only grey static, an empty armchair in front of it, a thin female silhouette behind the armchair.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... tu t'es déjà réveillé sans pouvoir bouger ?",
+   "image": "A dark modern bedroom at night seen from the bed, the end of the blanket, a closed wardrobe, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {esprit} is now crouching on the end of the bed, very close and large in the frame, chalk white human face, staring straight at the viewer.",
+   "au": "bouger"
+  }
+ ]
+}
