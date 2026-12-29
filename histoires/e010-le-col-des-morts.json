@@ -12,6 +12,7 @@
  "tags": "#dyatlov #mystere",
  "source": "Wikipédia, « Dyatlov Pass incident »",
  "legende": "Ils ont découpé leur tente. De l'intérieur. 🏔️\nEt toi, qu'est-ce qui te ferait sortir pieds nus dans la neige ?",
+ "format": "court",
  "plans": [
   {
    "dit": "Neuf personnes ont découpé leur tente, de l'intérieur, pour fuir quelque chose.",
@@ -38,7 +39,7 @@
    ]
   },
   {
-   "dit": "Oural, 1959. Des étudiants campent sur une montagne. Ici, on l'appelle la montagne morte.",
+   "dit": "Oural, 1959. Ils campaient sur une montagne qu'on appelle la montagne morte.",
    "image": "Wide view of a huge bare black mountain at night in a blizzard, one tiny lit tent on its slope.",
    "mv": "recule",
    "fx": [
@@ -57,17 +58,6 @@
    ],
    "sons": [
     "coup"
-   ]
-  },
-  {
-   "dit": "Les manteaux, les bottes... tout est resté dedans.",
-   "image": "Inside a dark collapsed tent, rows of old leather boots and coats covered with frost, flashlight beam.",
-   "mv": "gauche",
-   "fx": [
-    "lampe"
-   ],
-   "sons": [
-    "craque"
    ]
   },
   {
@@ -94,17 +84,6 @@
    ]
   },
   {
-   "dit": "Les branches sont cassées, jusqu'à cinq mètres de haut. Comme si quelqu'un avait grimpé pour guetter.",
-   "image": "Looking up along the trunk of a huge black pine tree at night, broken branches, snow falling, darkness at the top.",
-   "mv": "haut",
-   "fx": [
-    "tremble"
-   ],
-   "sons": [
-    "craque"
-   ]
-  },
-  {
    "dit": "Les derniers ont les os broyés. Et presque rien sur la peau.",
    "image": "A dark snowy ravine at night, a rescuer with a lantern seen from behind looking down into a black hole in the snow.",
    "mv": "avance",
@@ -116,7 +95,7 @@
    ]
   },
   {
-   "dit": "Maintenant, imagine. Tu dors dans cette tente.",
+   "dit": "Imagine. Tu dors dans cette tente.",
    "image": "Inside a dark canvas tent at night, a sleeping bag in the foreground, one dying lantern, the canvas moving with the wind.",
    "mv": "avance",
    "fx": [
@@ -127,7 +106,7 @@
    ]
   },
   {
-   "dit": "Dehors, il y a des pas. Ils font le tour.",
+   "dit": "Dehors, des pas. Ils font le tour.",
    "image": "View from inside a tent at night, the enormous thin shadow of a humanoid creature with long limbs passing behind the canvas.",
    "mv": "gauche",
    "fx": [
@@ -163,17 +142,6 @@
    "alt": "Extreme close-up filling the whole frame: the chalk white frozen face of {chose} bursting through torn canvas, mouth wide open, empty black eyes, frost, staring straight at the viewer, terrifying, harsh light.",
    "au": "déchire",
    "alt_neuf": true
-  },
-  {
-   "dit": "Le dossier est refermé sur ces mots : une force irrésistible.",
-   "image": "Close-up of an old closed cardboard folder with a string on a dark desk, one dying lamp, a long shadow of a hand.",
-   "mv": "avance",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "coup_sourd"
-   ]
   },
   {
    "dit": "On parle d'une avalanche. Beaucoup n'y croient toujours pas.",

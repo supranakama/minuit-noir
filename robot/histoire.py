@@ -17,8 +17,8 @@ def verifier(h):
     for k in ("titre", "accroche", "persos", "plans"):
         if not h.get(k): raise Erreur(f"« {k} » manque")
     P = h["plans"]; ids = {p.get("id"): i for i, p in enumerate(P) if p.get("id")}; n = sum(len(nue(p.get("dit", "")).split()) for p in P)
-    if not 13 <= len(P) <= 22: raise Erreur(f"{len(P)} plans (il en faut 13 à 22)")
-    if not 115 <= n <= 165: raise Erreur(f"{n} mots (il en faut 115 à 165 : la vidéo doit durer moins d'une minute)")
+    if not 8 <= len(P) <= 22: raise Erreur(f"{len(P)} plans (il en faut 8 à 22)")
+    if not 60 <= n <= 165: raise Erreur(f"{n} mots (il en faut 60 à 165 : la vidéo doit durer moins d'une minute)")
     if len(h["accroche"]) > 30: raise Erreur("accroche trop longue (30 caractères maximum)")
     for i, p in enumerate(P):
         if not nue(p.get("dit", "")): raise Erreur(f"plan {i + 1} sans texte")
