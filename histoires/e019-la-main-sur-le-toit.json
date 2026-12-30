@@ -1,0 +1,158 @@
+{
+ "persos": {
+  "homme": "an American farmer in his twenties with short blond hair, wearing blue denim overalls and a white shirt",
+  "mere": "an American woman in her fifties with grey hair in a bun, wearing a long brown dress",
+  "chose": "a small thin creature with a large round hairless head, chalk white wrinkled skin, huge pointed ears, enormous glowing pale yellow eyes, a wide thin mouth and very long clawed hands"
+ },
+ "titre": "Douze personnes. Une ferme. Et quelque chose sur le toit.",
+ "accroche": "C'EST SUR TON TOIT",
+ "annee": "Kentucky, 1955",
+ "tags": "#kentucky #extraterrestre #mystere",
+ "source": "History.com et Wikipédia, « Kelly–Hopkinsville encounter »",
+ "legende": "Douze personnes. Une ferme. Et quelque chose sur le toit. 🌾\nEt toi, ce bruit au-dessus de toi, tu es sûr que c'est la pluie ?",
+ "format": "court",
+ "plans": [
+  {
+   "dit": "Une main descend du toit. Et elle te touche les cheveux.",
+   "image": "View looking straight up from a dark porch at night: {chose} hanging head down from the edge of the roof, its face filling the upper half of the frame, one long clawed hand reaching down toward the viewer, glowing eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Kentucky, 1955. Une ferme isolée. Douze personnes à l'intérieur.",
+   "image": "An isolated old wooden American farmhouse at night in the middle of dark fields, fog, one window lit, a tiny shape crouching on the roof.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Une lumière tombe derrière les arbres.",
+   "image": "{homme} seen from behind next to a stone well at night, looking at a cold white glow behind a black line of trees.",
+   "mv": "avance",
+   "fx": [
+    "eclair"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Une heure après, quelque chose sort du noir. Les mains en l'air.",
+   "image": "A dark field at night seen from a farmhouse door, a small thin silhouette with very long raised arms and two glowing yellow eyes far away in the fog.",
+   "mv": "avance",
+   "fx": [
+    "brume",
+    "apercu"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Ils tirent. Ça bascule. Et ça revient à la fenêtre.",
+   "image": "{homme} in a dark farmhouse living room at night holding an old hunting rifle pointed at the floor, terrified face seen from the front, a small shape with pointed ears behind the window at his back.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Pendant des heures, ça gratte sur le toit.",
+   "image": "View of a dark old wooden ceiling from below at night, dust falling between the boards, one swinging oil lamp.",
+   "mv": "haut",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Ils foncent chercher la police. Qui ne trouve rien.",
+   "image": "Two police officers in 1950s uniforms with flashlights in a dark field at night, seen from behind, an old farmhouse in the fog in front of them.",
+   "mv": "gauche",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "sirene"
+   ]
+  },
+  {
+   "dit": "Les policiers repartent. On éteint. Et la vitre se met à grincer...",
+   "image": "{mere} lying in bed in a dark bedroom at night, blanket up to her chin, terrified wide eyes turned toward the viewer, faint yellow light on her face.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "<whispers> Et ça la regarde dormir.",
+   "image": "A dark bedroom window in almost total darkness, only the edge of the wooden frame barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the face of {chose} pressed against a dark window, wide mouth open, enormous glowing eyes staring straight at the viewer, claws on the glass, terrifying, harsh cold light.",
+   "au": "dormir",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Pour certains chercheurs, c'étaient de grands hiboux.",
+   "image": "A bare black tree at night in the fog, one large dark shape with two glowing yellow eyes sitting on a branch.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Le lendemain, la maison était vide.",
+   "image": "The old wooden farmhouse at night, every window black, front door wide open, dead leaves on the porch.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ce bruit, au-dessus de toi, tu es sûr que c'est la pluie ?",
+   "image": "A dark modern attic bedroom at night with a closed roof window above the bed, blackness outside, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "craque",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. The face of {chose} is now behind the roof window, very large in the frame, claws on the glass, glowing eyes staring straight at the viewer.",
+   "au": "pluie"
+  }
+ ]
+}

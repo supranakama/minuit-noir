@@ -1,0 +1,203 @@
+{
+ "persos": {
+  "pere": "a British farmer in his fifties with thin grey hair, wearing a brown wool vest over a white shirt",
+  "mere": "a British woman in her fifties with grey hair in a bun, wearing a long black dress",
+  "fille": "a thirteen year old girl with long dark braids, wearing a thick grey wool coat over a long dress",
+  "chose": "a small thin creature with patchy yellowish fur, a chalk white almost human face, very wide pale yellow eyes, tiny sharp teeth and small human hands with long fingers"
+ },
+ "titre": "Ça grattait dans le mur. Puis ça a parlé.",
+ "accroche": "ÇA PARLE DANS LE MUR",
+ "annee": "Île de Man, 1931",
+ "tags": "#gef #iledeman #mystere",
+ "source": "Wikipédia, « Gef »",
+ "legende": "Ça grattait dans le mur. Puis ça a parlé. 🧱\nEt toi, ce bruit dans le mur, tu es sûr que c'est un tuyau ?",
+ "plans": [
+  {
+   "dit": "Il y a quelque chose dans ton mur. Et ça connaît ton prénom.",
+   "image": "Close-up of a dark cracked wooden wall at night with a wide black gap between two boards: inside the gap, one huge pale yellow eye and half of the face of {chose} staring straight at the viewer, thin fingers gripping the board, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Île de Man, 1931. Une ferme perdue. Un couple, et leur fille.",
+   "image": "An isolated old stone farmhouse on a bare hill at night, thick fog, one window lit, no trees.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Au début, ça gratte derrière le bois.",
+   "image": "{pere} seen from behind holding an oil lamp close to a dark wood-panelled wall at night, listening.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Ensuite, ça pleure. Comme un bébé.",
+   "image": "{mere} standing in a dark old living room at night, seen from the front, one hand over her mouth, a wood-panelled wall behind her with a black gap.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Et un soir, ça parle.",
+   "image": "A dark wood-panelled wall at night in a small old room, one board slightly open onto total blackness, one candle in front.",
+   "mv": "vite",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Il dit qu'il s'appelle Gef. Et qu'il est né en 1852.",
+   "image": "Close-up of a black hole in an old wooden wall at night, small thin fingers with long nails coming out over the edge.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "La nuit, il réveille ceux qui dorment.",
+   "image": "{fille} seen from behind sitting up in a small iron bed in a dark bedroom at night, looking at a wooden wall, one candle.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "apercu"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Le jour, il les suit au marché. Caché derrière les haies.",
+   "image": "{fille} walking on a dark foggy country road at dusk seen from behind, two pale yellow eyes glowing in the black hedge beside her.",
+   "mv": "gauche",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Un visiteur dort là. Il regarde sous son lit. Deux yeux jaunes.",
+   "image": "The dark space under an old iron bed at night seen from the floor, two pale yellow eyes glowing in the blackness.",
+   "mv": "bas",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "« J'ai des mains. J'ai des pieds. Si tu me voyais, tu t'évanouirais. »",
+   "image": "The large shadow of a small hunched creature with long fingers cast on a dark wood-panelled wall by a candle at night.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Tu es seul. Tu colles ton oreille au mur...",
+   "image": "Point of view very close to a dark wooden wall at night, a hand pressed flat on the boards, one weak lamp.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "coeur"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Plus rien. Alors tu regardes dans la fente...",
+   "image": "Extreme close-up of a narrow black gap between two old wooden boards, dust, faint light on the edges.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et ça sort.",
+   "image": "A narrow gap between two boards in almost total darkness, only one edge of wood barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the almost human face of {chose} bursting through broken wooden boards, mouth wide open, very wide yellow eyes staring straight at the viewer, terrifying, harsh lamp light.",
+   "au": "sort",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Des enquêteurs sont venus. Beaucoup pensent que la voix, c'était la fille.",
+   "image": "Two men in dark 1930s coats and hats with flashlights examining a wood-panelled wall in a dark old farmhouse, seen from behind.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Elle a juré que non. Jusqu'à sa mort, en 2005.",
+   "image": "An old woman with white hair sitting alone in an armchair in a dark living room at night, seen from behind, a wall with a small black hole in front of her.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ce bruit, dans le mur, tu es sûr que c'est un tuyau ?",
+   "image": "A dark modern bedroom at night, a plain white wall with a small ventilation grille beside the bed, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "toc",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. The grille is now lying on the floor and the face of {chose} is coming out of the hole in the wall, very large in the foreground, yellow eyes staring straight at the viewer.",
+   "au": "tuyau"
+  }
+ ]
+}

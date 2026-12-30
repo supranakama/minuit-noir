@@ -1,0 +1,27 @@
+titre: On l'avait enterrée trop vite.
+accroche: ELLE GRATTE ENCORE
+annee: Kentucky, 1891
+tags: +enterreevivante +cimetiere +legende
+source: Clio, « Octavia Hatcher », et Wikipédia, « Safety coffin »
+p.morte: a young woman of twenty one with very long tangled black hair, wearing a high-collared grey 1890s dress, the human face of a corpse with chalk white skin, very wide pale eyes, blue lips, dirty fingernails
+p.mari: an American man in his thirties with a brown moustache, wearing a black 1890s suit
+p.medecin: an old American doctor with a white beard, wearing a dark 1890s coat, holding a leather bag
+legende: On l'avait enterrée trop vite. ⚰️\nEt toi, quand tu dors, qui vérifie que tu respires ?
+---
+Elle est sous la terre depuis des jours. Et elle gratte. # vite tremble # frappe rale # A freshly dug grave at night in the fog: a chalk white hand with dirty fingernails coming out of the black earth in the foreground, reaching toward the viewer, and just behind it the human face of {morte} half out of the soil, very wide pale eyes staring straight at the viewer, terrifying, lantern light.
+Kentucky, 1891. Octavia est jeune. Elle ne se lève plus. # avance neon # coup_sourd # A dark 1890s bedroom at night, a young woman with very long black hair lying still under a white blanket, seen from the side, one candle.
+Un jour, elle ne répond plus. On la déclare morte. # avance lampe # goutte # {medecin} standing beside a bed in a dark 1890s bedroom at night, head down, seen from the front, a white sheet covering a shape on the bed.
+Il fait chaud. Alors on l'enterre vite. # avance brume # coup # A closed wooden coffin being lowered with ropes into a black grave at dusk, dark silhouettes of people around, fog.
+Sauf qu'on raconte que d'autres, en ville, s'endorment pareil. # gauche neon apercu # souffle # A row of three old iron beds in a dark room at night, three motionless shapes under white blankets, one candle.
+Et au bout de quelques jours... ils se réveillent. # vite tremble # rale # Close-up of an old man lying in a dark bed at night, eyes suddenly wide open staring at the ceiling, candle light.
+Là, son mari comprend. # avance tremble # coeur # Close-up portrait of {mari} in a dark living room at night, face frozen in horror, one lamp from the side.
+Il court au cimetière. Il fait creuser. # avance lampe # pas # {mari} digging with a shovel in a foggy cemetery at night, seen from behind, a lantern on the ground, blank tombstones.
+Maintenant, imagine. Tu ouvres les yeux. Tout est noir. # avance sombre # silence # Close-up of a woman's two wide open terrified eyes in almost total darkness, faint grey light.
+Tu lèves la main. Et tout de suite, tu touches du bois. # avance coeur # toc # Point of view lying down in a very narrow dark wooden box, a pale trembling hand pressed flat against the boards right above.
+Tu cries. Et personne ne t'entend. # recule brume # cri # A foggy cemetery at night, silent, one fresh mound of dark earth with no stone, bare trees, nobody.
+La pelle touche le bois. Le couvercle se lève... # avance coeur tremble # grince # View down into a deep black grave at night, an old wooden coffin with its lid lifted a few centimeters, blackness inside, lantern light.
+<whispers> Et elle a les yeux ouverts. # vite tremble # silence choc # The edge of a coffin lid in almost total darkness, one thin line of wood barely visible. # Extreme close-up filling the whole frame: the human face of {morte} seen from directly above in total darkness, long black hair spread around, mouth wide open, very wide pale eyes staring straight at the viewer, both hands clawing upward beside her face, terrifying, harsh lantern light. @ ouverts @ neuf
+Le tissu du couvercle est déchiré. Cette fois, elle est vraiment morte. # avance lampe # coup_sourd # Close-up of the inside of an open old coffin lid at night, white torn fabric with long parallel scratches, lantern light, nobody.
+C'est ce qu'on raconte là-bas. Aucun papier ne le prouve. # recule brume # rale # An old stone statue of a woman standing on a grave at night in the fog, seen from below, blank face, bare trees.
+Mais à l'époque, on fabriquait vraiment des cercueils avec une cloche. # avance neon # toc # A small old brass bell on an iron post above a grave at night in the fog, its rope going down into the dark earth.
+<whispers> Et toi... quand tu dors, qui vérifie que tu respires ? # avance sombre # craque frappe # A dark modern bedroom at night seen from the pillow, the blanket and the end of the bed, faint blue light. # Keep exactly the same bedroom. {morte} is now leaning over the bed, very close and large in the frame, long black hair hanging, chalk white human face, staring straight at the viewer. @ respires

@@ -1,0 +1,201 @@
+{
+ "persos": {
+  "tueur": "a very tall man in a long black 1910s overcoat and a black wide-brimmed hat, the human face of a corpse with chalk white skin, very wide pale eyes, thin grey lips",
+  "homme": "an American man in his forties with a dark moustache, wearing a white 1910s nightshirt",
+  "femme": "an American woman in her thirties with short wavy red hair, wearing a dark green 1910s dress"
+ },
+ "titre": "Il épargnait les maisons où il y avait de la musique.",
+ "accroche": "NE COUPE PAS LE SON",
+ "annee": "La Nouvelle-Orléans, 1919",
+ "tags": "#axeman #nouvelleorleans #affairenonresolue",
+ "source": "Wikipédia, « Axeman of New Orleans », et Open Culture",
+ "legende": "Il épargnait les maisons où il y avait de la musique. 🎷\nEt toi, ta porte de derrière est bien fermée ce soir ?",
+ "plans": [
+  {
+   "dit": "Si tu coupes la musique, il entre. Et il a une hache.",
+   "image": "A pitch-black bedroom doorway at night: {tueur} leaning in very close to the viewer, his human face filling the upper half of the frame under the hat brim, wide pale eyes staring straight at the viewer, terrifying, cold side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "La Nouvelle-Orléans, 1918. Des gens sont attaqués dans leur lit.",
+   "image": "A dark narrow New Orleans street at night in 1918, old wooden houses with balconies, fog, one gas lamp, a tall black silhouette with a hat far away.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Toujours pareil. Un carré de bois, découpé dans la porte de derrière.",
+   "image": "Close-up of an old wooden back door at night with one square panel missing at the bottom, total blackness inside the hole, lantern light.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Souvent, il n'a même pas de hache. Il prend la tienne.",
+   "image": "A dark old kitchen wall at night with an empty iron hook and the pale dusty outline of an axe that is no longer there, one lamp.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Mars 1919. Un journal reçoit une lettre.",
+   "image": "Close-up of a single folded old yellow envelope on a dark wooden desk at night, one oil lamp, the shadow of a large hand over it.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "apercu"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "« On ne m'a jamais attrapé. On ne m'attrapera jamais. »",
+   "image": "{tueur} standing motionless under a gas lamp in a foggy street at night, seen from the front, hat hiding his eyes.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Il dit qu'il passera mardi. À minuit et quart.",
+   "image": "A tall old grandfather clock in a dark hallway at night, moonlight, the long shadow of a man with a hat on the wall beside it.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Et qu'il épargnera les maisons où on joue du jazz.",
+   "image": "Close-up of an old gramophone with a big brass horn playing in a dark living room at night, one candle, a black window behind.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Ce soir-là, toute la ville joue. Personne n'ose arrêter.",
+   "image": "A dark old New Orleans living room at night, {femme} playing an upright piano, seen from the side, sweat and fear on her face, black doorway behind her.",
+   "mv": "gauche",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Minuit et quart. Ton disque s'arrête.",
+   "image": "Close-up of a gramophone needle at the end of a black record in the dark, one dying candle.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "silence"
+   ]
+  },
+  {
+   "dit": "Dans la cuisine, quelque chose gratte le bois...",
+   "image": "A long dark hallway at night leading to a kitchen door, a thin line of cold light under the door, the shadow of two feet in it.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Un pas. Et un autre, dans le couloir...",
+   "image": "Close-up portrait of {homme} sitting up in bed in the dark, terrified wide eyes looking at the viewer, blanket pulled to his chin.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "<whispers> Et il est au bout du lit.",
+   "image": "The end of an old iron bed in almost total darkness, only one metal bar barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {tueur} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, hat brim above, terrifying, harsh cold light.",
+   "au": "lit",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Cette nuit-là, il n'a tué personne. Mais il est revenu.",
+   "image": "A foggy New Orleans street at dawn, still very dark, wet cobblestones, a tall silhouette with a hat walking away seen from behind.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "La lettre était peut-être fausse. Les six morts, non. Et on ne l'a jamais trouvé.",
+   "image": "An empty unmade old iron bed in a dark bedroom at night, the door open onto blackness, an axe leaning against the wall.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ta porte de derrière, elle est bien fermée ?",
+   "image": "A dark modern kitchen at night with a closed glass back door, blackness outside, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same kitchen. The glass door is now wide open and {tueur} is standing inside the kitchen, very close and large in the frame, chalk white human face, staring straight at the viewer.",
+   "au": "fermée"
+  }
+ ]
+}

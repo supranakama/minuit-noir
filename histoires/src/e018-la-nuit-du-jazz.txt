@@ -1,0 +1,26 @@
+titre: Il épargnait les maisons où il y avait de la musique.
+accroche: NE COUPE PAS LE SON
+annee: La Nouvelle-Orléans, 1919
+tags: +axeman +nouvelleorleans +affairenonresolue
+source: Wikipédia, « Axeman of New Orleans », et Open Culture
+p.tueur: a very tall man in a long black 1910s overcoat and a black wide-brimmed hat, the human face of a corpse with chalk white skin, very wide pale eyes, thin grey lips
+p.homme: an American man in his forties with a dark moustache, wearing a white 1910s nightshirt
+p.femme: an American woman in her thirties with short wavy red hair, wearing a dark green 1910s dress
+legende: Il épargnait les maisons où il y avait de la musique. 🎷\nEt toi, ta porte de derrière est bien fermée ce soir ?
+---
+Si tu coupes la musique, il entre. Et il a une hache. # vite tremble # frappe rale # A pitch-black bedroom doorway at night: {tueur} leaning in very close to the viewer, his human face filling the upper half of the frame under the hat brim, wide pale eyes staring straight at the viewer, terrifying, cold side light.
+La Nouvelle-Orléans, 1918. Des gens sont attaqués dans leur lit. # avance brume # coup_sourd # A dark narrow New Orleans street at night in 1918, old wooden houses with balconies, fog, one gas lamp, a tall black silhouette with a hat far away.
+Toujours pareil. Un carré de bois, découpé dans la porte de derrière. # avance lampe # grince # Close-up of an old wooden back door at night with one square panel missing at the bottom, total blackness inside the hole, lantern light.
+Souvent, il n'a même pas de hache. Il prend la tienne. # avance neon # coup # A dark old kitchen wall at night with an empty iron hook and the pale dusty outline of an axe that is no longer there, one lamp.
+Mars 1919. Un journal reçoit une lettre. # avance lampe apercu # craque # Close-up of a single folded old yellow envelope on a dark wooden desk at night, one oil lamp, the shadow of a large hand over it.
+« On ne m'a jamais attrapé. On ne m'attrapera jamais. » # recule brume # rale # {tueur} standing motionless under a gas lamp in a foggy street at night, seen from the front, hat hiding his eyes.
+Il dit qu'il passera mardi. À minuit et quart. # avance neon # toc # A tall old grandfather clock in a dark hallway at night, moonlight, the long shadow of a man with a hat on the wall beside it.
+Et qu'il épargnera les maisons où on joue du jazz. # avance lampe # coeur # Close-up of an old gramophone with a big brass horn playing in a dark living room at night, one candle, a black window behind.
+Ce soir-là, toute la ville joue. Personne n'ose arrêter. # gauche neon # coup_sourd # A dark old New Orleans living room at night, {femme} playing an upright piano, seen from the side, sweat and fear on her face, black doorway behind her.
+Maintenant, imagine. Minuit et quart. Ton disque s'arrête. # avance sombre # silence # Close-up of a gramophone needle at the end of a black record in the dark, one dying candle.
+Dans la cuisine, quelque chose gratte le bois... # avance coeur # grince # A long dark hallway at night leading to a kitchen door, a thin line of cold light under the door, the shadow of two feet in it.
+Un pas. Et un autre, dans le couloir... # avance coeur tremble # pas # Close-up portrait of {homme} sitting up in bed in the dark, terrified wide eyes looking at the viewer, blanket pulled to his chin.
+<whispers> Et il est au bout du lit. # vite tremble # silence choc # The end of an old iron bed in almost total darkness, only one metal bar barely visible. # Extreme close-up filling the whole frame: the human face of {tueur} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, hat brim above, terrifying, harsh cold light. @ lit @ neuf
+Cette nuit-là, il n'a tué personne. Mais il est revenu. # recule brume # coup_sourd # A foggy New Orleans street at dawn, still very dark, wet cobblestones, a tall silhouette with a hat walking away seen from behind.
+La lettre était peut-être fausse. Les six morts, non. Et on ne l'a jamais trouvé. # avance neon # rale # An empty unmade old iron bed in a dark bedroom at night, the door open onto blackness, an axe leaning against the wall.
+<whispers> Et toi... ta porte de derrière, elle est bien fermée ? # avance sombre # pas frappe # A dark modern kitchen at night with a closed glass back door, blackness outside, faint blue light. # Keep exactly the same kitchen. The glass door is now wide open and {tueur} is standing inside the kitchen, very close and large in the frame, chalk white human face, staring straight at the viewer. @ fermée

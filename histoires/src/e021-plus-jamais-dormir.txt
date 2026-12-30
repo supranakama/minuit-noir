@@ -1,0 +1,23 @@
+titre: Dans cette famille, un jour, on ne dort plus.
+accroche: TU NE DORMIRAS PLUS
+annee: Venise, 1765
+tags: +insomnie +maladierare +italie
+source: Discover Magazine et MDWiki, « Fatal insomnia »
+p.ombre: a gaunt bald man in a dirty grey nightshirt, the human face of a corpse with chalk white skin, enormous wide open pale eyes with deep dark circles, thin grey lips
+p.homme: an Italian man in his fifties with grey hair and a short grey beard, wearing dark red pyjamas
+p.medecin: an Italian doctor in his forties with black hair and glasses, wearing a white coat
+legende: Dans cette famille, un jour, on ne dort plus. 👁️\nEt toi, cette nuit, tu crois que tu vas dormir ?
+format: court
+---
+Tu ne dors pas ce soir. Ni demain. Ni plus jamais. # vite tremble # frappe rale # View from a pillow in a pitch-black bedroom: {ombre} lying on the same pillow right next to the viewer, his human face filling the frame sideways, enormous eyes staring straight at the viewer, terrifying, cold light.
+Venise, 1765. Un homme meurt d'un mal que personne ne connaît. # avance brume # coup_sourd # A dark narrow Venice canal at night in the fog, old houses, one window lit, an empty black boat.
+Et dans sa famille, ça continue. # gauche neon # coup # A row of old dark empty portrait frames on a wall in a dark Italian house at night, one candle, the shadow of a thin man on the wall.
+Ça commence par une nuit blanche. Puis une autre. # avance neon # goutte # {homme} sitting on the edge of his bed in a dark bedroom at night, seen from the front, exhausted, dark circles under his eyes.
+Ensuite, la peur. Et des choses qui ne sont pas là. # avance sombre apercu # rale # A long dark hallway at night in an old Italian house, a thin pale figure in a nightshirt standing at the very end.
+Les somnifères ne font rien. Ils peuvent même aggraver. # avance lampe # craque # Close-up of a small glass of water and a few white pills on a bedside table at night, one weak lamp, long shadows.
+Années 80. Silvano reconnaît les signes. Ses deux sœurs en sont mortes. # avance neon # coup_sourd # {homme} looking at his own reflection in a dark bathroom mirror at night, seen from behind, his tired frightened face in the mirror.
+Imagine. Quatre heures du matin. Tu fixes le coin de la chambre... # avance coeur tremble # coeur # View from a bed at night of a dark empty bedroom corner, a chair with clothes on it, faint moonlight.
+<whispers> Et le coin te regarde. # vite tremble # silence choc # A bedroom corner in almost total darkness, only a faint vertical line of the wall visible. # Extreme close-up filling the whole frame: the human face of {ombre} lunging out of total darkness, mouth wide open, enormous wide pale eyes staring straight at the viewer, terrifying, harsh cold light. @ regarde @ neuf
+Il est mort, comme il l'avait dit. # recule brume # souffle # An empty hospital bed with white sheets in a dark room at night, {medecin} standing beside it with his head down.
+C'est rarissime. Mais il n'y a aucun remède. # avance neon # rale # A dark hospital corridor at night, one flickering lamp, all doors closed except one open onto blackness.
+<whispers> Et toi... cette nuit, tu crois que tu vas dormir ? # avance sombre # pas frappe # A dark modern bedroom at night seen from the bed, an open door onto a black hallway, faint blue light from a phone. # Keep exactly the same bedroom. {ombre} is now standing right beside the bed, very close and large in the frame, bending toward the viewer, enormous eyes staring straight at the viewer. @ dormir

@@ -1,0 +1,27 @@
+titre: Ça grattait dans le mur. Puis ça a parlé.
+accroche: ÇA PARLE DANS LE MUR
+annee: Île de Man, 1931
+tags: +gef +iledeman +mystere
+source: Wikipédia, « Gef »
+p.pere: a British farmer in his fifties with thin grey hair, wearing a brown wool vest over a white shirt
+p.mere: a British woman in her fifties with grey hair in a bun, wearing a long black dress
+p.fille: a thirteen year old girl with long dark braids, wearing a thick grey wool coat over a long dress
+p.chose: a small thin creature with patchy yellowish fur, a chalk white almost human face, very wide pale yellow eyes, tiny sharp teeth and small human hands with long fingers
+legende: Ça grattait dans le mur. Puis ça a parlé. 🧱\nEt toi, ce bruit dans le mur, tu es sûr que c'est un tuyau ?
+---
+Il y a quelque chose dans ton mur. Et ça connaît ton prénom. # vite tremble # frappe rale # Close-up of a dark cracked wooden wall at night with a wide black gap between two boards: inside the gap, one huge pale yellow eye and half of the face of {chose} staring straight at the viewer, thin fingers gripping the board, terrifying.
+Île de Man, 1931. Une ferme perdue. Un couple, et leur fille. # avance brume # coup_sourd # An isolated old stone farmhouse on a bare hill at night, thick fog, one window lit, no trees.
+Au début, ça gratte derrière le bois. # avance lampe # craque # {pere} seen from behind holding an oil lamp close to a dark wood-panelled wall at night, listening.
+Ensuite, ça pleure. Comme un bébé. # avance neon # rale # {mere} standing in a dark old living room at night, seen from the front, one hand over her mouth, a wood-panelled wall behind her with a black gap.
+Et un soir, ça parle. # vite sombre # coup # A dark wood-panelled wall at night in a small old room, one board slightly open onto total blackness, one candle in front.
+Il dit qu'il s'appelle Gef. Et qu'il est né en 1852. # avance neon # souffle # Close-up of a black hole in an old wooden wall at night, small thin fingers with long nails coming out over the edge.
+La nuit, il réveille ceux qui dorment. # avance tremble apercu # toc # {fille} seen from behind sitting up in a small iron bed in a dark bedroom at night, looking at a wooden wall, one candle.
+Le jour, il les suit au marché. Caché derrière les haies. # gauche brume # pas # {fille} walking on a dark foggy country road at dusk seen from behind, two pale yellow eyes glowing in the black hedge beside her.
+Un visiteur dort là. Il regarde sous son lit. Deux yeux jaunes. # bas coeur # coup # The dark space under an old iron bed at night seen from the floor, two pale yellow eyes glowing in the blackness.
+« J'ai des mains. J'ai des pieds. Si tu me voyais, tu t'évanouirais. » # avance sombre # rale # The large shadow of a small hunched creature with long fingers cast on a dark wood-panelled wall by a candle at night.
+Maintenant, imagine. Tu es seul. Tu colles ton oreille au mur... # avance neon coeur # coeur # Point of view very close to a dark wooden wall at night, a hand pressed flat on the boards, one weak lamp.
+Plus rien. Alors tu regardes dans la fente... # avance coeur tremble # souffle # Extreme close-up of a narrow black gap between two old wooden boards, dust, faint light on the edges.
+<whispers> Et ça sort. # vite tremble # silence choc # A narrow gap between two boards in almost total darkness, only one edge of wood barely visible. # Extreme close-up filling the whole frame: the almost human face of {chose} bursting through broken wooden boards, mouth wide open, very wide yellow eyes staring straight at the viewer, terrifying, harsh lamp light. @ sort @ neuf
+Des enquêteurs sont venus. Beaucoup pensent que la voix, c'était la fille. # avance lampe # coup_sourd # Two men in dark 1930s coats and hats with flashlights examining a wood-panelled wall in a dark old farmhouse, seen from behind.
+Elle a juré que non. Jusqu'à sa mort, en 2005. # recule brume # rale # An old woman with white hair sitting alone in an armchair in a dark living room at night, seen from behind, a wall with a small black hole in front of her.
+<whispers> Et toi... ce bruit, dans le mur, tu es sûr que c'est un tuyau ? # avance sombre # toc frappe # A dark modern bedroom at night, a plain white wall with a small ventilation grille beside the bed, faint blue light. # Keep exactly the same bedroom. The grille is now lying on the floor and the face of {chose} is coming out of the hole in the wall, very large in the foreground, yellow eyes staring straight at the viewer. @ tuyau

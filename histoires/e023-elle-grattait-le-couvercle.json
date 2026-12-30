@@ -1,0 +1,212 @@
+{
+ "persos": {
+  "morte": "a young woman of twenty one with very long tangled black hair, wearing a high-collared grey 1890s dress, the human face of a corpse with chalk white skin, very wide pale eyes, blue lips, dirty fingernails",
+  "mari": "an American man in his thirties with a brown moustache, wearing a black 1890s suit",
+  "medecin": "an old American doctor with a white beard, wearing a dark 1890s coat, holding a leather bag"
+ },
+ "titre": "On l'avait enterrée trop vite.",
+ "accroche": "ELLE GRATTE ENCORE",
+ "annee": "Kentucky, 1891",
+ "tags": "#enterreevivante #cimetiere #legende",
+ "source": "Clio, « Octavia Hatcher », et Wikipédia, « Safety coffin »",
+ "legende": "On l'avait enterrée trop vite. ⚰️\nEt toi, quand tu dors, qui vérifie que tu respires ?",
+ "plans": [
+  {
+   "dit": "Elle est sous la terre depuis des jours. Et elle gratte.",
+   "image": "A freshly dug grave at night in the fog: a chalk white hand with dirty fingernails coming out of the black earth in the foreground, reaching toward the viewer, and just behind it the human face of {morte} half out of the soil, very wide pale eyes staring straight at the viewer, terrifying, lantern light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Kentucky, 1891. Octavia est jeune. Elle ne se lève plus.",
+   "image": "A dark 1890s bedroom at night, a young woman with very long black hair lying still under a white blanket, seen from the side, one candle.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Un jour, elle ne répond plus. On la déclare morte.",
+   "image": "{medecin} standing beside a bed in a dark 1890s bedroom at night, head down, seen from the front, a white sheet covering a shape on the bed.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Il fait chaud. Alors on l'enterre vite.",
+   "image": "A closed wooden coffin being lowered with ropes into a black grave at dusk, dark silhouettes of people around, fog.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Sauf qu'on raconte que d'autres, en ville, s'endorment pareil.",
+   "image": "A row of three old iron beds in a dark room at night, three motionless shapes under white blankets, one candle.",
+   "mv": "gauche",
+   "fx": [
+    "neon",
+    "apercu"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Et au bout de quelques jours... ils se réveillent.",
+   "image": "Close-up of an old man lying in a dark bed at night, eyes suddenly wide open staring at the ceiling, candle light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Là, son mari comprend.",
+   "image": "Close-up portrait of {mari} in a dark living room at night, face frozen in horror, one lamp from the side.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Il court au cimetière. Il fait creuser.",
+   "image": "{mari} digging with a shovel in a foggy cemetery at night, seen from behind, a lantern on the ground, blank tombstones.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Tu ouvres les yeux. Tout est noir.",
+   "image": "Close-up of a woman's two wide open terrified eyes in almost total darkness, faint grey light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "silence"
+   ]
+  },
+  {
+   "dit": "Tu lèves la main. Et tout de suite, tu touches du bois.",
+   "image": "Point of view lying down in a very narrow dark wooden box, a pale trembling hand pressed flat against the boards right above.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Tu cries. Et personne ne t'entend.",
+   "image": "A foggy cemetery at night, silent, one fresh mound of dark earth with no stone, bare trees, nobody.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "cri"
+   ]
+  },
+  {
+   "dit": "La pelle touche le bois. Le couvercle se lève...",
+   "image": "View down into a deep black grave at night, an old wooden coffin with its lid lifted a few centimeters, blackness inside, lantern light.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "<whispers> Et elle a les yeux ouverts.",
+   "image": "The edge of a coffin lid in almost total darkness, one thin line of wood barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {morte} seen from directly above in total darkness, long black hair spread around, mouth wide open, very wide pale eyes staring straight at the viewer, both hands clawing upward beside her face, terrifying, harsh lantern light.",
+   "au": "ouverts",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Le tissu du couvercle est déchiré. Cette fois, elle est vraiment morte.",
+   "image": "Close-up of the inside of an open old coffin lid at night, white torn fabric with long parallel scratches, lantern light, nobody.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "C'est ce qu'on raconte là-bas. Aucun papier ne le prouve.",
+   "image": "An old stone statue of a woman standing on a grave at night in the fog, seen from below, blank face, bare trees.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Mais à l'époque, on fabriquait vraiment des cercueils avec une cloche.",
+   "image": "A small old brass bell on an iron post above a grave at night in the fog, its rope going down into the dark earth.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... quand tu dors, qui vérifie que tu respires ?",
+   "image": "A dark modern bedroom at night seen from the pillow, the blanket and the end of the bed, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "craque",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {morte} is now leaning over the bed, very close and large in the frame, long black hair hanging, chalk white human face, staring straight at the viewer.",
+   "au": "respires"
+  }
+ ]
+}

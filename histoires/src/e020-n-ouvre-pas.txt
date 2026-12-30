@@ -1,0 +1,26 @@
+titre: Il disait qu'il était de la police.
+accroche: SURTOUT, N'OUVRE PAS
+annee: Londres, 1838
+tags: +londres +springheeledjack +legende
+source: Wikipédia, « Spring-heeled Jack »
+p.jack: a tall thin man in a tight white oilskin suit and a large dark metal helmet, the human face of a corpse with chalk white skin, burning red eyes, a very wide mouth
+p.fille: a young English woman of twenty five with long brown hair tied back, wearing a dark blue high-collared 1830s dress
+p.soeur: an English woman in her thirties with black hair in a bun, wearing a dark red 1830s dress and a white shawl
+legende: Il disait qu'il était de la police. 🚪\nEt toi, si on frappe ce soir, tu ouvres ?
+---
+On frappe. « Police. Apportez une lumière. » Surtout, n'ouvre pas. # vite tremble # frappe rale # A front door half open onto a pitch-black night: {jack} pushing his face through the opening very close to the viewer, filling the upper half of the frame, burning red eyes staring straight at the viewer, a wide terrible smile, candle light, terrifying.
+Londres, 1838. Il fait nuit. Une jeune femme va à la porte. # avance brume # coup_sourd # {fille} seen from behind walking down a dark 19th century hallway toward a closed front door at night, holding nothing, one weak lamp.
+Depuis des mois, on parle d'une chose qui saute par-dessus les murs. # haut brume # souffle # A tall thin black silhouette crouching on top of a high brick wall at night in foggy 1830s London, full moon behind.
+« On l'a attrapé. Là, dans la ruelle. Vite, une bougie. » # avance neon # toc # Close-up of an old wooden front door from inside at night, a tall shadow of a man in a long cloak visible behind its frosted glass.
+Elle court la chercher. Elle la lui tend. # avance lampe apercu # pas # {fille} standing in an open doorway at night, holding out a lit candle toward a tall man in a long black cloak seen from behind.
+Et là, il jette son manteau. # vite tremble # coup # A long black cloak falling to the ground on dark wet stone steps at night, two thin legs in tight white oilskin behind it, candle light.
+Un casque. Un costume blanc, collé à la peau. Et des yeux rouges. # avance neon # rale # {jack} standing upright at the bottom of dark stone steps at night in the fog, seen from the front, arms open, red eyes glowing.
+De sa bouche, il sort une flamme bleue. # vite tremble # souffle # Side profile of {jack} in total darkness breathing a long bright blue and white flame from his mouth, blue light on his chalk white face.
+Elle se sauve. Il la rattrape par la robe. Avec des griffes en métal. # avance tremble coeur # grince # Close-up of a dark blue dress sleeve at night, a hand with long metal claws gripping the fabric, candle light, darkness around.
+Sa sœur la tire à l'intérieur. La porte claque. # vite tremble # coup verrou # {soeur} holding {fille} in her arms with her back against a closed wooden door in a dark hallway, both terrified, one candle on the floor.
+Maintenant, imagine. Tu es derrière cette porte. Plus un bruit... # avance neon coeur # coeur # Point of view of a dark old hallway at night in front of a closed wooden door, thin line of blue light underneath.
+Tu entrouvres. Juste pour voir... # avance coeur tremble # grince # Point of view of a trembling hand on an old brass door handle at night, the door open by a few centimeters onto total blackness.
+<whispers> Et il n'est jamais parti. # vite tremble # silence choc # The thin gap of a door in almost total darkness, only the edge of the wood barely visible. # Extreme close-up filling the whole frame: the human face of {jack} bursting out of total darkness, mouth wide open, burning red eyes staring straight at the viewer, terrifying, harsh blue light from below. @ parti @ neuf
+Un homme s'est vanté d'être lui. Mais il ne savait pas cracher du feu. # avance lampe # coup_sourd # A man in a long greatcoat sitting alone on a wooden bench in a dark 19th century courtroom, head down, seen from the side, one lamp.
+On l'a encore signalé en 1904. Soixante-six ans plus tard. # recule brume # rale # Dark old Liverpool rooftops at night in the fog, a thin silhouette with a helmet jumping between two chimneys.
+<whispers> Et toi... si on frappe ce soir, tu ouvres ? # avance sombre # toc frappe # A dark modern apartment hallway at night, a closed front door, faint blue light. # Keep exactly the same hallway. The front door is now open and {jack} is standing inside, very close and large in the frame, red eyes, staring straight at the viewer. @ ouvres
