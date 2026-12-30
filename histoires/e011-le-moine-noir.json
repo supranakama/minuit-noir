@@ -14,7 +14,7 @@
  "plans": [
   {
    "dit": "Il est penché sur ton lit. Il porte une capuche. Et il n'a pas de visage.",
-   "image": "View from a bed in a pitch-black bedroom at night: {moine} leaning over the viewer, deep black hood, only blackness inside where the face should be, long bony hands reaching down, terrifying.",
+   "image": "View from a bed in a pitch-black bedroom at night: a tall figure in a long black monk robe with a deep hood leaning down very close over the viewer, inside the hood a completely blank smooth chalk white face like an egg, no eyes, no nose, no mouth, only stretched pale skin, filling the upper half of the frame, long bony hands reaching down, terrifying, cold side light.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -70,7 +70,7 @@
   },
   {
    "dit": "Une nuit, son lit se retourne.",
-   "image": "A dark 1960s bedroom at night, an iron bed standing upside down in the middle of the room, sheets on the floor, nobody.",
+   "image": "A dark 1960s bedroom at night, an iron bed flipped completely upside down, its four metal legs pointing up toward the ceiling, the mattress and white sheets crushed on the floor underneath, nobody.",
    "mv": "avance",
    "fx": [
     "tremble"
@@ -128,7 +128,7 @@
     "silence",
     "choc"
    ],
-   "alt": "Extreme close-up filling the whole frame: the human corpse face of {moine} inside a black hood, eyelids sewn shut, jaw wide open, facing straight at the viewer, terrifying, harsh lantern light from below.",
+   "alt": "Extreme close-up filling the whole frame, only the head visible, no hands, no lamp: the human face of a corpse with chalk white skin inside a black monk hood, lunging out of total darkness, mouth wide open, black lips, very wide pale eyes staring straight at the viewer, terrifying, harsh cold light from below.",
    "au": "tête",
    "alt_neuf": true
   },
