@@ -1,0 +1,24 @@
+titre: Autour de cette montagne, les gens s'évanouissent.
+accroche: IL TE SUIT EN FORÊT
+annee: Vermont, 1945
+tags: +disparition +foret +mystere
+source: Wikipédia, « Bennington Triangle », et ExplorersWeb
+p.chose: a very tall gaunt man covered with grey moss and dead twigs, the human face of a corpse with chalk white skin, very wide pale eyes, long tangled black hair full of dead leaves, extremely long bony fingers
+p.chasseur: an old American hunter with a white moustache, wearing a green wool jacket and a brown cap, carrying a rifle
+p.fille: a young American woman with shoulder length blond hair, wearing a bright red jacket and blue jeans
+p.soldat: an old American man with short white hair, wearing a long grey 1940s overcoat
+legende: Autour de cette montagne, les gens s'évanouissent. 🌲\nEt toi, en forêt, tu te retournes ou tu cours ?
+format: court
+---
+Quelque chose te suit dans cette forêt. Et personne ne te retrouvera. # vite tremble # frappe rale # Extreme close-up in a pitch-black forest at night: {chose} leaning out from behind a black tree trunk, his human face filling the upper half of the frame, long fingers wrapped around the bark, wide pale eyes staring straight at the viewer, terrifying, cold light.
+États-Unis, 1945. Autour de cette montagne, cinq personnes vont disparaître. # avance brume # coup_sourd # A huge black forested mountain at night in the fog, a tiny empty road at its foot, no lights.
+Un vieux chasseur s'éloigne des autres. Il ne revient pas. # recule brume # pas # {chasseur} walking away alone into a dark foggy forest at dusk, seen from behind, a very tall thin silhouette between the trees far ahead.
+Un an après, une étudiante part marcher. # avance neon # craque # {fille} walking on a narrow forest path at dusk, seen from behind, black trees on both sides, fog.
+Des gens la croisent. Puis plus rien. # avance brume apercu # souffle # An empty narrow forest path at night in the fog, long thin tree shadows, nobody.
+Un ancien soldat prend le bus. On raconte qu'à l'arrivée, son siège était vide. # gauche neon # coup # Inside an old dark 1940s bus at night, rows of seats, one empty seat with a grey overcoat and an old suitcase left on it, one weak lamp.
+Une randonneuse, on la retrouve. Morte. Dans un coin déjà fouillé. # avance lampe # rale # Rescuers with lanterns seen from behind in a dark misty forest at night, standing still and looking at a black river between the trees.
+Imagine. Tu marches seul. Une branche craque... # avance lampe coeur # craque # Point of view on a narrow path in a pitch-black forest at night, a flashlight beam lighting fog and black trunks.
+Tu te retournes. Que des arbres... # avance coeur tremble # souffle # A wall of black tree trunks at night in the fog, weak flashlight beam, one trunk slightly thinner and paler than the others.
+<whispers> Et l'un d'eux a un visage. # vite tremble # silence choc # A black forest in almost total darkness, only the edge of one tree trunk barely visible. # Extreme close-up filling the whole frame: the human face of {chose} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, dead leaves in his hair, terrifying, harsh flashlight. @ visage @ neuf
+Les quatre autres, on ne les a jamais retrouvés. # recule brume # coup_sourd # The huge black forested mountain at night seen from far away under a pale moon, fog, one extremely tall thin silhouette standing on the ridge.
+<whispers> Et toi... en forêt, tu te retournes, ou tu cours ? # avance sombre # pas frappe # View through the windshield of a modern car parked at night on a forest road, headlights on an empty path and black trees. # Keep exactly the same car and road. {chose} is now standing right in front of the car in the headlights, very close and large in the frame, chalk white human face, staring straight at the viewer. @ cours

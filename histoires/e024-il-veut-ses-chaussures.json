@@ -1,0 +1,203 @@
+{
+ "persos": {
+  "mort": "a dead Serbian peasant in his sixties with a long tangled grey beard and long grey hair, wearing a dirty white linen burial shirt, the human face of a corpse with chalk white skin, very wide pale eyes, dark lips, very long fingernails",
+  "veuve": "a Serbian peasant woman in her fifties, wearing a black headscarf and a dark red wool dress",
+  "officiel": "an Austrian official in his forties with a white 18th century wig, wearing a dark blue coat",
+  "paysan": "a Serbian villager in his thirties with a black moustache, wearing a brown sheepskin vest over a white shirt"
+ },
+ "titre": "Il était mort. Il est revenu chercher ses chaussures.",
+ "accroche": "IL VEUT TES CHAUSSURES",
+ "annee": "Serbie, 1725",
+ "tags": "#vampire #serbie #histoire",
+ "source": "Smithsonian Magazine et Wikipédia, « Petar Blagojević »",
+ "legende": "Il était mort. Il est revenu chercher ses chaussures. 👞\nEt toi, les tiennes sont bien à leur place ce soir ?",
+ "plans": [
+  {
+   "dit": "Il te serre la gorge pendant que tu dors. Et il est déjà mort.",
+   "image": "View from someone lying in bed in a pitch-black room: {mort} leaning right over the viewer, his human face filling the upper half of the frame, two long pale hands reaching down toward the viewer, wide pale eyes staring straight at the viewer, terrifying, cold side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Serbie, 1725. Dans ce village, on vient d'enterrer un homme.",
+   "image": "A tiny old Serbian village of low wooden houses at night, thick fog, a small cemetery with plain wooden crosses in the foreground, one fresh mound of earth.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "La nuit, sa veuve entend frapper.",
+   "image": "{veuve} seen from behind holding a candle in a dark wooden house at night, facing a closed heavy wooden door.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "C'est lui. Et il réclame ses chaussures.",
+   "image": "A half open wooden door at night, the tall silhouette of a bearded man in a long white shirt standing outside in the fog, barefoot, an old pair of leather shoes on the floor in the foreground.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Elle quitte le village. Alors il va chez les autres.",
+   "image": "A dark muddy village street at night in the fog, {mort} walking away barefoot between the wooden houses, seen from behind.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "En huit jours, neuf personnes meurent.",
+   "image": "A row of nine simple wooden crosses on a dark foggy hill at night, fresh earth, one lantern on the ground.",
+   "mv": "gauche",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Et avant de mourir, elles disent la même chose.",
+   "image": "{paysan} lying sick in a dark wooden bed at night, seen from the side, sweating, eyes wide open looking at the ceiling, one candle.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "apercu"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "« Il s'est couché sur moi. Et il m'a étranglé. »",
+   "image": "The shadow of a bearded man with very long fingers cast on a rough white wall above an old wooden bed at night, candle light.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "coeur"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Alors ils ouvrent la tombe. Devant un officiel de l'Empire.",
+   "image": "{officiel} standing at the edge of an open grave in a foggy cemetery at night, holding a lantern, frightened face, dark silhouettes of villagers behind him.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Le corps est intact. Et il a du sang frais dans la bouche.",
+   "image": "View down into an open grave at night: {mort} lying still in a plain wooden coffin, eyes closed, mouth closed, hands crossed on his chest, lantern light, seen from a distance.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. C'est toi qui tiens la lanterne...",
+   "image": "Point of view of a trembling hand holding an old lantern above a deep black grave at night, fog.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Tu te penches. Ses ongles ont poussé...",
+   "image": "Close-up of two pale crossed hands with very long fingernails on a dirty white linen shirt, lantern light, darkness around.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et il ouvre les yeux.",
+   "image": "The inside of a dark coffin in almost total darkness, only the edge of a wooden board barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {mort} seen from directly above in total darkness, eyes wide open, mouth wide open, grey beard spread around, staring straight at the viewer, terrifying, harsh lantern light.",
+   "au": "yeux",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Ils lui plantent un pieu dans le cœur. Et ils le brûlent.",
+   "image": "A big bonfire burning in a dark field at night near a cemetery, black silhouettes of villagers standing around it seen from behind, smoke.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Ce n'est pas un conte. C'est un rapport officiel, imprimé dans un journal de Vienne.",
+   "image": "Close-up of a feather pen and a closed folded old paper with a red wax seal on a dark wooden desk at night, one candle, a long bearded shadow on the wall behind.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... tes chaussures, elles sont bien à leur place ?",
+   "image": "A dark modern apartment entrance hall at night, one pair of shoes on the floor near a closed front door, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same hall. The door is now wide open and {mort} is standing right behind the shoes, very close and large in the frame, bending toward the viewer, chalk white human face, staring straight at the viewer.",
+   "au": "place"
+  }
+ ]
+}

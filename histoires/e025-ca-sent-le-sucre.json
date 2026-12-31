@@ -1,0 +1,203 @@
+{
+ "persos": {
+  "gaz": "a very tall thin man in tight black clothes and a tight black cap covering his hair, the human face of a corpse with chalk white skin, very wide pale eyes, thin grey lips",
+  "femme": "an American woman in her thirties with curled light brown hair, wearing a pale yellow 1940s nightgown with long sleeves",
+  "mari": "an American taxi driver in his thirties with short black hair, wearing a brown leather jacket and a grey cap",
+  "voisine": "an American woman in her fifties with short grey hair, wearing a dark green 1940s dress"
+ },
+ "titre": "Une odeur sucrée. Et leurs jambes ne bougeaient plus.",
+ "accroche": "NE RESPIRE PLUS",
+ "annee": "Mattoon, 1944",
+ "tags": "#mattoon #mystere #affairenonresolue",
+ "source": "Wikipédia, « Mad Gasser of Mattoon », et Damn Interesting",
+ "legende": "Une odeur sucrée. Et leurs jambes ne bougeaient plus. 🪟\nEt toi, cette odeur dans ta chambre, elle vient d'où ?",
+ "plans": [
+  {
+   "dit": "Il souffle du gaz dans ta chambre. Et tes jambes ne bougent plus.",
+   "image": "View from a bed in a pitch-black bedroom at night: {gaz} leaning in very close to the viewer through pale smoke, his human face filling the upper half of the frame, holding an old metal hand sprayer in one hand, wide pale eyes staring straight at the viewer, terrifying, cold light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "États-Unis, 1944. Une petite ville tranquille. Une femme va dormir.",
+   "image": "A small American wooden house at night in 1944, quiet street, bare trees, fog, one window lit, a tall thin black silhouette beside the wall.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Elle sent une odeur. Sucrée. Trop sucrée.",
+   "image": "{femme} sitting up in bed in a dark 1940s bedroom at night, seen from the front, worried, a thin pale mist floating near the open window behind her.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Elle veut se lever. Ses jambes ne répondent plus.",
+   "image": "Close-up portrait of {femme} lying in bed at night, panicked wide eyes, both hands gripping the blanket, cold moonlight.",
+   "mv": "avance",
+   "fx": [
+    "tremble",
+    "coeur"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Son mari rentre du travail. Il y a quelqu'un à la fenêtre.",
+   "image": "{mari} seen from behind in a dark garden at night, facing a house wall where a tall thin man in black is crouching under a window.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Grand. Maigre. Tout en noir. Il s'enfuit.",
+   "image": "{gaz} running away down a dark foggy street at night, seen from behind, long thin legs, one street lamp.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Et ça recommence. Dans d'autres maisons.",
+   "image": "A row of small American wooden houses at night in the fog, all the windows black, one window wide open with a curtain blowing outward.",
+   "mv": "gauche",
+   "fx": [
+    "neon",
+    "apercu"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Une femme trouve un chiffon devant sa porte. Elle le sent. Sa gorge brûle.",
+   "image": "{voisine} standing on a dark wooden porch at night, seen from the front, one hand on her throat, a small white cloth in the other hand, frightened eyes.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Sous les fenêtres, il y a des traces de pas.",
+   "image": "Close-up of muddy shoe prints in dark wet earth under a house window at night, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "En deux semaines, plus de vingt alertes. Des hommes sortent armés.",
+   "image": "Dark silhouettes of men with flashlights and rifles walking down a foggy 1940s street at night, seen from behind.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "sirene"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Ta fenêtre est entrouverte. Et ça sent le sucre...",
+   "image": "A dark bedroom at night seen from the bed, a window slightly open, a white curtain moving, thin pale mist coming in.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Tu veux crier. Rien ne sort...",
+   "image": "View from the pillow along a dark bed at night, a blanket over two motionless legs, pale mist creeping over the bed.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et il est déjà à l'intérieur.",
+   "image": "A dark bedroom in almost total darkness, only the faint grey edge of a curtain visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {gaz} lunging out of total darkness and pale smoke, mouth wide open, very wide pale eyes staring straight at the viewer, terrifying, harsh cold light.",
+   "au": "intérieur",
+   "alt_neuf": true
+  },
+  {
+   "dit": "La police a parlé d'hystérie collective. Aucun coupable. Aucun poison retrouvé.",
+   "image": "An old American police station at night in the rain, a 1940s black car parked in front, empty street, no writing.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Mais le mari, lui, a couru après quelqu'un.",
+   "image": "Close-up portrait of {mari} standing in a dark street at night, haunted look, a tall thin black silhouette standing far behind him in the fog.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... cette odeur, dans ta chambre, elle vient d'où ?",
+   "image": "A dark modern bedroom at night with a window slightly open and a curtain, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {gaz} is now standing right beside the bed, very close and large in the frame, bending toward the viewer, chalk white human face, staring straight at the viewer, thin mist around him.",
+   "au": "où"
+  }
+ ]
+}

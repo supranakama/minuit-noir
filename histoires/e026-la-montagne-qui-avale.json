@@ -1,0 +1,160 @@
+{
+ "persos": {
+  "chose": "a very tall gaunt man covered with grey moss and dead twigs, the human face of a corpse with chalk white skin, very wide pale eyes, long tangled black hair full of dead leaves, extremely long bony fingers",
+  "chasseur": "an old American hunter with a white moustache, wearing a green wool jacket and a brown cap, carrying a rifle",
+  "fille": "a young American woman with shoulder length blond hair, wearing a bright red jacket and blue jeans",
+  "soldat": "an old American man with short white hair, wearing a long grey 1940s overcoat"
+ },
+ "titre": "Autour de cette montagne, les gens s'évanouissent.",
+ "accroche": "IL TE SUIT EN FORÊT",
+ "annee": "Vermont, 1945",
+ "tags": "#disparition #foret #mystere",
+ "source": "Wikipédia, « Bennington Triangle », et ExplorersWeb",
+ "legende": "Autour de cette montagne, les gens s'évanouissent. 🌲\nEt toi, en forêt, tu te retournes ou tu cours ?",
+ "format": "court",
+ "plans": [
+  {
+   "dit": "Quelque chose te suit dans cette forêt. Et personne ne te retrouvera.",
+   "image": "Extreme close-up in a pitch-black forest at night: {chose} leaning out from behind a black tree trunk, his human face filling the upper half of the frame, long fingers wrapped around the bark, wide pale eyes staring straight at the viewer, terrifying, cold light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "États-Unis, 1945. Autour de cette montagne, cinq personnes vont disparaître.",
+   "image": "A huge black forested mountain at night in the fog, a tiny empty road at its foot, no lights.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Un vieux chasseur s'éloigne des autres. Il ne revient pas.",
+   "image": "{chasseur} walking away alone into a dark foggy forest at dusk, seen from behind, a very tall thin silhouette between the trees far ahead.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Un an après, une étudiante part marcher.",
+   "image": "{fille} walking on a narrow forest path at dusk, seen from behind, black trees on both sides, fog.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Des gens la croisent. Puis plus rien.",
+   "image": "An empty narrow forest path at night in the fog, long thin tree shadows, nobody.",
+   "mv": "avance",
+   "fx": [
+    "brume",
+    "apercu"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Un ancien soldat prend le bus. On raconte qu'à l'arrivée, son siège était vide.",
+   "image": "Inside an old dark 1940s bus at night, rows of seats, one empty seat with a grey overcoat and an old suitcase left on it, one weak lamp.",
+   "mv": "gauche",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Une randonneuse, on la retrouve. Morte. Dans un coin déjà fouillé.",
+   "image": "Rescuers with lanterns seen from behind in a dark misty forest at night, standing still and looking at a black river between the trees.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Imagine. Tu marches seul. Une branche craque...",
+   "image": "Point of view on a narrow path in a pitch-black forest at night, a flashlight beam lighting fog and black trunks.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "coeur"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Tu te retournes. Que des arbres...",
+   "image": "A wall of black tree trunks at night in the fog, weak flashlight beam, one trunk slightly thinner and paler than the others.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et l'un d'eux a un visage.",
+   "image": "A black forest in almost total darkness, only the edge of one tree trunk barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {chose} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, dead leaves in his hair, terrifying, harsh flashlight.",
+   "au": "visage",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Les quatre autres, on ne les a jamais retrouvés.",
+   "image": "The huge black forested mountain at night seen from far away under a pale moon, fog, one extremely tall thin silhouette standing on the ridge.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... en forêt, tu te retournes, ou tu cours ?",
+   "image": "View through the windshield of a modern car parked at night on a forest road, headlights on an empty path and black trees.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same car and road. {chose} is now standing right in front of the car in the headlights, very close and large in the frame, chalk white human face, staring straight at the viewer.",
+   "au": "cours"
+  }
+ ]
+}
