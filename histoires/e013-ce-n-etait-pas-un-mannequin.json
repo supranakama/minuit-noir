@@ -58,7 +58,7 @@
   },
   {
    "dit": "Un technicien le prend par le bras.",
-   "image": "Close-up of a living hand gripping the dusty brown sleeve of an old suit on a stiff mannequin arm, flashlight beam, blackness around.",
+   "image": "{tech} seen from the side in the dark, holding with both hands the stiff arm of {mort} who stands motionless against the wall, cobwebs, dim red light.",
    "mv": "avance",
    "fx": [
     "lampe"
@@ -69,7 +69,7 @@
   },
   {
    "dit": "Et le bras casse.",
-   "image": "An old dusty mannequin arm in a brown suit sleeve lying alone on a dark wooden floor, a flashlight on the ground next to it, dust in the air.",
+   "image": "Close-up of one broken dry mannequin arm lying on a dark wooden floor: an empty brown suit sleeve ending in a stiff pale grey human-shaped hand with five fingers, dust in the air, cold side light, nothing else on the floor.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -137,7 +137,7 @@
   },
   {
    "dit": "Et un jour, tout le monde a oublié qu'il était vrai.",
-   "image": "A young couple laughing in a small ride wagon in a dark funhouse tunnel, {mort} standing stiff just behind them in the shadow, looking at them.",
+   "image": "A young couple laughing in a small ride wagon in a dark funhouse tunnel, both living, seen from the front, and in the black background behind the wagon the pale motionless face of {mort}, mouth closed, not smiling, staring at them.",
    "mv": "avance",
    "fx": [
     "neon"
@@ -198,7 +198,7 @@
   },
   {
    "dit": "<whispers> Et toi... dans un train fantôme, tu es sûr que tout est faux ?",
-   "image": "A dark modern clothing shop at night seen from inside, three white faceless mannequins standing in a row in dark clothes, faint blue light.",
+   "image": "Close view of one white faceless mannequin in a dark coat seen from the waist up, filling the center of the frame, in a dark modern clothing shop at night, faint blue light.",
    "mv": "avance",
    "fx": [
     "sombre"
@@ -207,7 +207,7 @@
     "pas",
     "frappe"
    ],
-   "alt": "Keep exactly the same shop. The middle mannequin is now {mort}, very close and large in the frame, his human corpse face turned to the viewer, staring.",
+   "alt": "Keep exactly the same shop and framing. The mannequin is now {mort}, seen from the waist up, very large in the frame, his human corpse face leaning toward the viewer, wide pale eyes staring straight at the viewer.",
    "au": "faux"
   }
  ]

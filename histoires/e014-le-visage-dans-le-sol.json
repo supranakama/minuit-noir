@@ -186,7 +186,7 @@
   },
   {
    "dit": "Et la famille raconte qu'ils sont revenus pendant trente ans.",
-   "image": "{femme} as an old woman sitting alone on a chair in a dark kitchen at night, seen from behind, pale blurry faces in the cement floor around her feet.",
+   "image": "An old woman with white hair in a black dress sitting alone on a chair in a dark kitchen at night, seen from behind at a distance, the bare flat cement floor in the foreground with one large faded stain shaped like a blurry human face, completely flat like an old painting on the ground.",
    "mv": "recule",
    "fx": [
     "brume"
@@ -206,7 +206,7 @@
     "goutte",
     "frappe"
    ],
-   "alt": "Keep exactly the same kitchen. The stain is now {visage}, very large in the foreground, rising out of the floor, wide pale eyes staring straight at the viewer.",
+   "alt": "Keep exactly the same kitchen. A huge {visage} has now risen up out of the floor in the center of the kitchen, filling the middle of the frame from the floor to the ceiling, very close to the viewer, wide pale eyes with small dark pupils staring straight at the viewer, terrifying.",
    "au": "hier"
   }
  ]
