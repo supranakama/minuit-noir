@@ -17,6 +17,7 @@ Chaîne TikTok `minuitapres`, en français : 3 histoires d'horreur illustrées p
 - Fabriquer sans publier (jusqu'à 3) : `… -f mode=test -f histoire="e012 e013 e014"` (environ 1 h)
 - Refaire des images et remplacer la vidéo dans Buffer : corriger d'abord la consigne de l'image dans le `.txt`, convertir, envoyer sur main, puis `… -f mode=reparer -f histoire=e006 -f plans="08 19b"` (6 min par image, 10 images maximum). Ne marche que si la vidéo n'est pas encore publiée.
 - Remplacer une publication en attente par une autre histoire : mettre son heure (`quand`) et son numéro Buffer (`post`) dans `info.json` de la branche `rendu-eNNN`, puis mode `reparer` avec `plans` vide.
+- Une seule vidéo du lendemain a échoué (les autres sont programmées) : ne pas relancer `programmer` (`etat.json` la compte comme faite). Corriger la cause, lancer le mode `test` pour cette histoire, regarder sa planche, puis mettre son heure dans `quand` (heure UTC) dans `info.json` de `rendu-eNNN` en laissant `post` vide, et lancer `reparer` : le robot la programme. Vérifier d'abord dans Buffer que l'horaire est bien libre.
 - Les vidéos elles-mêmes ne sont pas téléchargeables depuis l'espace de travail de Claude : regarder les planches.
 
 ## Contrôle des images
