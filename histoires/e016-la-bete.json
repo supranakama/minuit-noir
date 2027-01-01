@@ -24,7 +24,7 @@
    ]
   },
   {
-   "dit": "France, 1764. Dans les montagnes du Gévaudan, des gens ne rentrent pas.",
+   "dit": "France, 1764. Dans le Gévaudan, des gens ne rentrent pas.",
    "image": "A tiny old French stone village in black mountains at night, fog, one window lit, a dark forest all around.",
    "mv": "avance",
    "fx": [
@@ -57,7 +57,7 @@
    ]
   },
   {
-   "dit": "Plus grosse qu'un loup. Presque comme une vache.",
+   "dit": "Presque aussi grosse qu'une vache.",
    "image": "{bete} seen from the side standing on a black ridge at night against the moon, enormous, next to a small stone hut that shows its size.",
    "mv": "recule",
    "fx": [
@@ -88,17 +88,6 @@
    ],
    "sons": [
     "pas"
-   ]
-  },
-  {
-   "dit": "Tout le monde respire.",
-   "image": "An old French village street at night, warm windows, empty, fog, two pale glowing eyes in a black alley.",
-   "mv": "recule",
-   "fx": [
-    "neon"
-   ],
-   "sons": [
-    "souffle"
    ]
   },
   {
@@ -175,7 +164,7 @@
    ]
   },
   {
-   "dit": "En 1767, un homme du pays abat une dernière bête. Et ça s'arrête.",
+   "dit": "Puis un homme du pays abat une bête. Et ça s'arrête.",
    "image": "An 18th century man in a brown cloak with a smoking musket, seen from behind on a black mountain slope at night, fog.",
    "mv": "avance",
    "fx": [
@@ -186,7 +175,7 @@
    ]
   },
   {
-   "dit": "Mais ce que c'était, on ne le sait toujours pas.",
+   "dit": "Mais ce que c'était, personne ne le sait.",
    "image": "A black mountain forest at night, a tall silhouette standing on two legs between the trees, two pale eyes, seen from far away.",
    "mv": "avance",
    "fx": [

@@ -14,7 +14,7 @@
  "plans": [
   {
    "dit": "Elle est morte depuis deux mois. Et il y a du sang dans son cœur.",
-   "image": "View straight down into a dark open wooden coffin: {mercy} lying inside, her human face filling the upper half of the frame, eyes wide open staring straight at the viewer, lantern light, terrifying.",
+   "image": "Extreme close-up seen straight from above: the human face of {mercy} lying in a dark wooden coffin, her face alone filling the upper two thirds of the frame, chin and high collar at the bottom, wide pale eyes staring straight into the viewer's eyes, mouth closed, lantern light, terrifying.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -82,7 +82,7 @@
   },
   {
    "dit": "Il reste le cercueil de Mercy. Le couvercle se soulève...",
-   "image": "A closed old wooden coffin in the dark, the lid lifted a few centimeters, total blackness inside, lantern light, four pale fingers in the gap.",
+   "image": "A long old wooden coffin lying flat on dark earth at night, seen from the side, full human length, its heavy lid lifted a few centimeters, black gap under the lid, four pale fingers coming out of the gap, lantern light.",
    "mv": "avance",
    "fx": [
     "coeur",
@@ -131,7 +131,7 @@
   },
   {
    "dit": "C'était la tuberculose. Mercy n'avait rien fait.",
-   "image": "One old blank tombstone at night in the fog, seen from close, a pale young woman in a white dress standing far behind it with her back turned.",
+   "image": "A foggy old cemetery at night, one blank tombstone on the left, {mercy} standing on the ground next to it on the right, full body, feet in the dead grass, as tall as a real woman and much taller than the tombstone, looking sadly at the viewer.",
    "mv": "avance",
    "fx": [
     "brume"
@@ -142,7 +142,7 @@
   },
   {
    "dit": "<whispers> Et toi... si on frappe, cette nuit, tu demandes qui est là ?",
-   "image": "A dark modern entrance hall at night, a front door with a glass panel, blackness outside, faint blue light.",
+   "image": "A dark modern entrance hall at night, one wide front door standing fully open onto total blackness in the center of the frame, close view, no glass, no bars, faint blue light.",
    "mv": "avance",
    "fx": [
     "sombre"
@@ -151,7 +151,7 @@
     "toc",
     "frappe"
    ],
-   "alt": "Keep exactly the same entrance hall. The door is now wide open and {mercy} is standing in the doorway, very close and large in the frame, chalk white human face, staring straight at the viewer.",
+   "alt": "Keep exactly the same entrance hall. {mercy} has now stepped through the open door into the hall, seen from the waist up, very close to the viewer and very large in the center of the frame, chalk white human face, wide pale eyes staring straight at the viewer.",
    "au": "là"
   }
  ]

@@ -86,9 +86,10 @@ def resserrer(x, entendus, debut=.32, suite=.55):
 
 def minuter(brut, tempo, maxi):
     """La vidéo entière doit durer moins d'une minute : la voix est à peine accélérée si besoin, sinon on refait une prise."""
-    x = traiter(*brut, tempo); d = len(x) / SR
-    if d > maxi: x = traiter(*brut, tempo * min(d / (maxi - .6), 1.12)); print(f"Voix resserrée : {d:.1f} s -> {len(x) / SR:.1f} s", flush=True)
-    if len(x) / SR > maxi: raise RuntimeError(f"voix trop longue ({len(x) / SR:.0f} s)")
+    utile = lambda v: len(resserrer(v, [])[0]) / SR  # durée réelle dans la vidéo, une fois les silences raccourcis
+    x = traiter(*brut, tempo); d = utile(x)
+    if d > maxi: x = traiter(*brut, tempo * min(d / (maxi - .6), 1.12)); print(f"Voix resserrée : {d:.1f} s -> {utile(x):.1f} s", flush=True)
+    if utile(x) > maxi: raise RuntimeError(f"voix trop longue ({utile(x):.0f} s)")
     return x
 
 

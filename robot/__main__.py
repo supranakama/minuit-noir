@@ -88,12 +88,13 @@ def reparer(a):
     v = rendu.voix(h, D)
     if not v: raise SystemExit("Le texte a changé : relance plutôt une fabrication complète (mode test).")
     f = R / "sortie" / (a.histoire + ".mp4"); video.monter(h, I, f, *v); post = ""
-    if quand and info.get("post"):
+    if quand:  # sans numéro de publication (fabrication ratée puis refaite), on programme simplement
         if not futur(): raise SystemExit("Trop tard pour remplacer la vidéo : l'ancienne reste programmée.")
         post = buffer.programmer(f, legende(h), quand, CFG)
-        try: buffer.supprimer(info["post"])
-        except Exception: buffer.supprimer(post); raise
-        print("Ancienne vidéo remplacée dans Buffer")
+        if info.get("post"):
+            try: buffer.supprimer(info["post"])
+            except Exception: buffer.supprimer(post); raise
+            print("Ancienne vidéo remplacée dans Buffer")
     rendu.ecrire(h, I, f, *v, D, histoire=a.histoire, quand=quand, post=post)
 
 
