@@ -1,0 +1,201 @@
+{
+ "persos": {
+  "vision": "a very tall thin bald man in a long black coat, the human face of a corpse with chalk white skin, very wide pale eyes, an unnaturally wide frozen smile",
+  "homme": "a French man in his forties with a thin brown moustache, wearing blue striped 1950s pajamas",
+  "femme": "a French woman in her thirties with short wavy brown hair, wearing a pale yellow 1950s nightgown with long sleeves"
+ },
+ "titre": "Ils avaient juste mangé du pain.",
+ "accroche": "NE MANGE PAS ÇA",
+ "annee": "Gard, 1951",
+ "tags": "#painmaudit #france #mystere",
+ "source": "Wikipédia, « 1951 Pont-Saint-Esprit mass poisoning », Smithsonian Magazine et Mental Floss",
+ "legende": "Ils avaient juste mangé du pain. 🍞\nEt toi, ton pain ce matin, il avait quel goût ?",
+ "plans": [
+  {
+   "dit": "Tu as mangé du pain. Et maintenant, il y a quelqu'un dans ta chambre.",
+   "image": "View from someone lying in bed at night: {vision} bending over the foot of the bed toward the viewer, his human face filling the upper half of the frame, wide frozen smile, pale eyes staring straight at the viewer, terrifying, cold side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "France, 1951. À Pont-Saint-Esprit, toute une ville tombe malade.",
+   "image": "An old French town in the south at night, narrow stone street, closed shutters, a stone bridge over a wide black river, fog, one window lit.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Ils ne dorment plus. Une nuit. Deux nuits. Trois nuits.",
+   "image": "{femme} sitting upright in an old bed at night, seen from the front, exhausted wide open eyes, a tall thin shadow on the wall behind her.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Et là, ils commencent à voir des choses.",
+   "image": "A long dark corridor of an old French house at night, one weak lamp, a tall thin silhouette standing at the very end.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Une fille hurle. Des tigres la poursuivent.",
+   "image": "The gigantic shadow of a tiger with open jaws cast on the wall of an old dark bedroom at night, an empty bed with thrown back sheets.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Un homme sent des serpents rouges lui manger le cerveau.",
+   "image": "{homme} sitting on the floor of a dark room at night holding his head with both hands, terrified face, shadows of snakes on the wall behind him.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "D'autres voient des hommes avec une tête de mort.",
+   "image": "A dark French street at night in the fog, three tall thin men in long black coats standing still under one street lamp, faces hidden in shadow.",
+   "mv": "avance",
+   "fx": [
+    "neon",
+    "apercu"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Même un chien devient fou. Il mâche des pierres.",
+   "image": "A thin grey dog standing in a dark stone courtyard at night, head low over a pile of stones, pale shining eyes looking at the viewer.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Ils déchirent leurs draps. Ils se cachent dessous.",
+   "image": "An old bed in a dark bedroom at night, a person completely hidden and curled under a white torn sheet, a tall thin silhouette standing next to the bed.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Une cinquantaine finissent à l'asile. Certains, attachés à leur lit.",
+   "image": "A long dark 1950s hospital ward at night, rows of white iron beds with sleeping shapes under blankets, one hanging lamp, a tall man in a black coat standing between the beds.",
+   "mv": "gauche",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "verrou"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. Troisième nuit sans dormir...",
+   "image": "A dark old bedroom at night seen from the bed, half open wardrobe with blackness inside, a wooden chair with a long black coat on it.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Tu te dis que ce n'est pas réel. Tu fermes les yeux...",
+   "image": "Close-up portrait of {homme} lying in bed in the dark with his eyes tightly closed, sweat on his forehead, a white long-fingered hand resting on the pillow next to his head.",
+   "mv": "avance",
+   "fx": [
+    "sombre",
+    "coeur"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "<whispers> Et tu sens son souffle.",
+   "image": "A white pillow in almost total darkness, only the edge of the fabric barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {vision} lunging out of total darkness, huge wide open mouth, very wide pale eyes staring straight at the viewer, chalk white skin, terrifying, harsh cold light from below.",
+   "au": "souffle",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Plus de deux cents malades. Et plusieurs morts.",
+   "image": "A dark old French cemetery at night in the fog, a row of fresh graves with plain crosses, a small group of people in black coats seen from behind.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "On soupçonne un champignon, dans la farine. Mais encore aujourd'hui, on en débat.",
+   "image": "One round loaf of dark bread cut in half on an old wooden table at night, one candle, flour dust, a white hand coming out of the blackness toward it.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ton pain, ce matin, il avait quel goût ?",
+   "image": "A dark modern kitchen at night, a loaf of bread on the counter in the foreground, a black doorway behind, faint blue light from the fridge.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same kitchen. {vision} is now standing right behind the counter, very close and large in the frame, leaning toward the viewer, wide frozen smile, pale eyes staring straight at the viewer.",
+   "au": "goût"
+  }
+ ]
+}

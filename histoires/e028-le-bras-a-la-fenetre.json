@@ -1,0 +1,157 @@
+{
+ "persos": {
+  "mort": "a dead lighthouse keeper in his fifties with long wet grey hair and no beard, wearing a torn brown wool coat, the human face of a corpse with chalk white skin, very wide pale eyes, blue lips",
+  "gardien": "a Welsh lighthouse keeper in his thirties with curly dark red hair, wearing a dark green wool sweater"
+ },
+ "titre": "Il a gardé le phare avec un mort derrière la vitre.",
+ "accroche": "UN MORT TE FAIT SIGNE",
+ "annee": "Pays de Galles, 1801",
+ "tags": "#phare #histoire #mystere",
+ "source": "People's Collection Wales et Wikipédia, « Smalls Lighthouse »",
+ "legende": "Il a gardé le phare avec un mort derrière la vitre. 🕯️\nEt toi, ce qui tape à ta fenêtre, c'est une branche ?",
+ "format": "court",
+ "plans": [
+  {
+   "dit": "Ce mort te fait signe. Et il ne s'arrête jamais.",
+   "image": "Seen from inside a dark wooden cabin at night through a small window: {mort} right behind the wet glass, his human face filling the upper half of the frame, one raised white hand beckoning next to his cheek, wide pale eyes staring straight at the viewer, terrifying.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "toc"
+   ]
+  },
+  {
+   "dit": "Pays de Galles, 1801. Un phare sur un rocher, en pleine mer. Deux gardiens.",
+   "image": "A strange old wooden lighthouse standing on tall wooden legs on a tiny black rock in the open sea at night, storm, one small light.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "L'un meurt. Et l'autre a peur qu'on l'accuse.",
+   "image": "{gardien} standing in a small dark wooden room at night with a lantern, looking down in horror at a long shape under a grey blanket on the floor.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Alors il garde le corps. Il fabrique une caisse, et l'attache dehors.",
+   "image": "A long closed rough wooden crate tied with thick ropes to the outside balcony of an old wooden lighthouse at night, rain, black sea below.",
+   "mv": "avance",
+   "fx": [
+    "lampe",
+    "apercu"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Mais la tempête casse la caisse. Et un bras en sort.",
+   "image": "{mort} lying inside a broken wooden crate tied to a balcony at night in a storm, seen from the side, one long white arm hanging out of the broken planks, rain.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "À chaque coup de vent, le bras tape à la vitre...",
+   "image": "A small window seen from inside a dark wooden cabin at night, one white hand with a brown wool sleeve hitting the wet glass, rain, blackness outside.",
+   "mv": "avance",
+   "fx": [
+    "coeur"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Des semaines. Seul. Et cette nuit, ça ne tape plus...",
+   "image": "Close-up portrait of {gardien} sitting awake in a dark cabin at night, exhausted wide eyes looking sideways at a small black window, one candle.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Parce qu'il est entré.",
+   "image": "The corner of a small wooden cabin in almost total darkness, only the edge of an open window barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {mort} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, wet grey hair on his cheeks, terrifying, harsh candle light from below.",
+   "au": "entré",
+   "alt_neuf": true
+  },
+  {
+   "dit": "Des bateaux passaient. Ils voyaient quelqu'un faire signe.",
+   "image": "An old sailing ship on a black stormy sea at night seen from behind, far away a wooden lighthouse with a tiny figure on the balcony, one arm raised.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Quand on l'a sauvé, ses amis ne l'ont pas reconnu.",
+   "image": "Portrait of {gardien} but with completely white hair and hollow cheeks, sitting in a small rowing boat at night wrapped in a blanket, empty stare, a lighthouse in the fog behind him.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Depuis, on n'a plus jamais envoyé deux gardiens. Toujours trois.",
+   "image": "Three dark silhouettes of men standing on the balcony of a wooden lighthouse at night in the fog, seen from below.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ce qui tape à ta fenêtre, c'est une branche ?",
+   "image": "A dark modern bedroom at night, a large window with half open curtains, a bare tree branch touching the glass, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "toc",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {mort} is now right behind the window, very large in the frame, his chalk white face against the glass and one white hand raised, staring straight at the viewer.",
+   "au": "branche"
+  }
+ ]
+}
