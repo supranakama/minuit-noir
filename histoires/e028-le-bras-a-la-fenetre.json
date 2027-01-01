@@ -24,7 +24,7 @@
    ]
   },
   {
-   "dit": "Pays de Galles, 1801. Un phare sur un rocher, en pleine mer. Deux gardiens.",
+   "dit": "Pays de Galles, 1801. Un phare en pleine mer. Deux gardiens.",
    "image": "A strange old wooden lighthouse standing on tall wooden legs on a tiny black rock in the open sea at night, storm, one small light.",
    "mv": "avance",
    "fx": [
@@ -46,7 +46,7 @@
    ]
   },
   {
-   "dit": "Alors il garde le corps. Il fabrique une caisse, et l'attache dehors.",
+   "dit": "Alors il met le corps dans une caisse. Dehors.",
    "image": "A long closed rough wooden crate tied with thick ropes to the outside balcony of an old wooden lighthouse at night, rain, black sea below.",
    "mv": "avance",
    "fx": [
@@ -118,7 +118,7 @@
    ]
   },
   {
-   "dit": "Quand on l'a sauvé, ses amis ne l'ont pas reconnu.",
+   "dit": "Après, ses amis ne l'ont pas reconnu.",
    "image": "Portrait of {gardien} but with completely white hair and hollow cheeks, sitting in a small rowing boat at night wrapped in a blanket, empty stare, a lighthouse in the fog behind him.",
    "mv": "avance",
    "fx": [
@@ -129,7 +129,7 @@
    ]
   },
   {
-   "dit": "Depuis, on n'a plus jamais envoyé deux gardiens. Toujours trois.",
+   "dit": "Depuis, on n'envoie plus deux gardiens. Toujours trois.",
    "image": "Three dark silhouettes of men standing on the balcony of a wooden lighthouse at night in the fog, seen from below.",
    "mv": "recule",
    "fx": [

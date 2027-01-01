@@ -79,7 +79,7 @@
    ]
   },
   {
-   "dit": "Ils lèvent les yeux. Ça vole juste au-dessus d'eux.",
+   "dit": "Et ça vole juste au-dessus d'eux.",
    "image": "A black 1950s car speeding on a dark empty road at night seen from behind, a gigantic winged shadow gliding in the black sky right above the roof.",
    "mv": "haut",
    "fx": [
@@ -91,7 +91,7 @@
    ]
   },
   {
-   "dit": "Le lendemain, c'est dans le journal. Et d'autres gens l'ont vu aussi.",
+   "dit": "Le lendemain, c'est dans le journal. Et d'autres l'ont vu aussi.",
    "image": "{couple} standing close together at night in front of their car under one street lamp, seen from the front, frightened faces looking up at the sky.",
    "mv": "avance",
    "fx": [
@@ -102,7 +102,7 @@
    ]
   },
   {
-   "dit": "Une centaine de signalements. Et toujours ces yeux rouges.",
+   "dit": "Une centaine de signalements. Et souvent, ces yeux rouges.",
    "image": "A small American town street at night, warm windows, empty road, a winged silhouette with two red eyes perched on a dark rooftop.",
    "mv": "gauche",
    "fx": [
@@ -124,7 +124,7 @@
    ]
   },
   {
-   "dit": "Maintenant, imagine. Tu conduis seul. La radio se coupe...",
+   "dit": "Imagine. Tu conduis seul. La radio se coupe...",
    "image": "View from the driver seat of a modern car at night, both hands of the driver on the steering wheel, black empty road, dark dashboard without any text.",
    "mv": "avance",
    "fx": [
@@ -174,7 +174,7 @@
    "alt_neuf": true
   },
   {
-   "dit": "Un an plus tard, dans la même ville, un pont s'écroule. Quarante-six morts.",
+   "dit": "Un an après, dans la même ville, un pont s'écroule. Quarante-six morts.",
    "image": "A broken steel bridge collapsed into a wide black river at night, fog, twisted metal beams, one car headlight glowing under the water.",
    "mv": "recule",
    "fx": [
