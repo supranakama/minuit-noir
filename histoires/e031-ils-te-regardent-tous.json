@@ -1,0 +1,204 @@
+{
+ "persos": {
+  "mort": "a dead sailor in his forties with short wet black hair, wearing a dark blue 1940s sailor sweater, the human face of a corpse with chalk white skin, mouth wide open, very wide pale eyes",
+  "marin": "an American sailor in his twenties with short red hair, wearing a yellow raincoat",
+  "radio": "a 1940s ship radio operator with round glasses and headphones, wearing a white shirt"
+ },
+ "titre": "Le dernier message du bateau : « Je meurs. »",
+ "accroche": "ILS SONT TOUS MORTS",
+ "annee": "Détroit de Malacca, 1947",
+ "tags": "#bateaufantome #ourangmedan #mystere",
+ "source": "Wikipédia, « Ourang Medan », et ExplorersWeb",
+ "legende": "Le dernier message du bateau : « Je meurs. » 🚢\nEt toi, si ton téléphone sonne cette nuit, tu réponds ?",
+ "plans": [
+  {
+   "dit": "Tout l'équipage est mort. Et ils te regardent tous.",
+   "image": "View from the floor of a dark ship corridor at night: {mort} right in front of the viewer, his human face filling the upper half of the frame, eyes staring straight at the viewer, other pale faces in the darkness behind him, terrifying, cold side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "1947, près de l'Indonésie. Un bateau appelle au secours.",
+   "image": "An old black cargo ship at night on a flat dark sea, fog, a single weak light on the bridge.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "« Tous les officiers sont morts. Peut-être tout l'équipage. »",
+   "image": "{radio} in a dark cramped radio room at night, listening with terror, one small lamp, a pale shape behind the porthole.",
+   "mv": "avance",
+   "fx": [
+    "neon"
+   ],
+   "sons": [
+    "craque"
+   ]
+  },
+  {
+   "dit": "Après, des signaux sans aucun sens.",
+   "image": "Close-up of a pale hand on an old telegraph key in the dark, one tiny lamp, blackness around.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "toc"
+   ]
+  },
+  {
+   "dit": "Et deux derniers mots. « Je meurs. »",
+   "image": "An old radio set with empty headphones lying on a dark wooden desk at night, a chair tipped over.",
+   "mv": "avance",
+   "fx": [
+    "sombre",
+    "apercu"
+   ],
+   "sons": [
+    "silence"
+   ]
+  },
+  {
+   "dit": "Un autre navire le retrouve. Il flotte. Intact.",
+   "image": "A huge black rusty ship hull at night seen from a small rowing boat, fog, a rope ladder hanging down.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "Ils montent à bord. Personne ne répond.",
+   "image": "{marin} seen from behind walking on the dark deck of an old ship at night with a flashlight, fog.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Et là, ils les voient. Sur le dos. La bouche ouverte.",
+   "image": "A dark ship deck at night, several motionless sailors in dark clothes lying on their backs in the fog, seen from a distance, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "Les yeux grands ouverts. Comme s'ils étaient morts de peur.",
+   "image": "Close-up portrait of {mort} lying on his back on wet black planks, seen from above, flashlight on his frozen face.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Aucune blessure. Même le chien est mort.",
+   "image": "An empty dog collar with a metal tag on a wet dark ship floor at night, flashlight beam, blackness beyond.",
+   "mv": "avance",
+   "fx": [
+    "lampe"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. C'est toi qui descends dans la cale...",
+   "image": "Point of view looking down a steep metal staircase into a pitch-black ship hold, one hand on the railing, flashlight beam.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "sombre"
+   ],
+   "sons": [
+    "grince"
+   ]
+  },
+  {
+   "dit": "Ta lampe passe sur un visage. Puis elle revient...",
+   "image": "A dark ship hold at night full of black wooden crates, the edge of a flashlight beam on a crate, a dark human shape sitting behind it.",
+   "mv": "droite",
+   "fx": [
+    "lampe",
+    "coeur",
+    "tremble"
+   ],
+   "sons": [
+    "souffle"
+   ]
+  },
+  {
+   "dit": "<whispers> Et il a tourné la tête.",
+   "image": "The back of a wet black haired head in almost total darkness, barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {mort} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, terrifying, harsh cold light from below.",
+   "au": "tête",
+   "alt_neuf": true
+  },
+  {
+   "dit": "D'un coup, la cale prend feu. Ils s'enfuient. Le bateau explose.",
+   "image": "An old cargo ship burning at night on a black sea seen from far away, orange glow in the smoke, a tiny rowing boat in the foreground.",
+   "mv": "recule",
+   "fx": [
+    "eclair",
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Et le pire ? Ce bateau n'est sur aucun registre. Il n'a peut-être jamais existé.",
+   "image": "An empty flat black sea at night in the fog, the faint ghostly outline of a ship far away.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... si ton téléphone sonne cette nuit, tu réponds ?",
+   "image": "A dark modern bedroom at night, a phone glowing on a bedside table, blackness behind it, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "vibre",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {mort} is now right behind the bedside table, very close and large in the frame, his face lit from below by the phone, staring straight at the viewer.",
+   "au": "réponds"
+  }
+ ]
+}

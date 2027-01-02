@@ -1,0 +1,146 @@
+{
+ "persos": {
+  "femme": "a woman in her thirties with long messy blond hair, wearing a torn dark red 16th century dress, chalk white sweaty skin, very wide pale glassy eyes",
+  "foule": "a crowd of exhausted 16th century townspeople in dark ragged clothes, arms raised, heads thrown back"
+ },
+ "titre": "Elle a dansé jusqu'à ce que ses pieds saignent.",
+ "accroche": "TU NE T'ARRÊTERAS PLUS",
+ "annee": "Strasbourg, 1518",
+ "tags": "#strasbourg #alsace #mystere",
+ "source": "The Public Domain Review, « The Dancing Plague of 1518 »",
+ "legende": "Elle a dansé jusqu'à ce que ses pieds saignent. 👣\nEt toi, ton pied, là, il bouge depuis quand ?",
+ "format": "court",
+ "plans": [
+  {
+   "dit": "Tes jambes bougent toutes seules. Et elles ne s'arrêteront plus.",
+   "image": "Extreme close-up in a pitch-black street at night: the face of {femme} very close to the viewer, filling the upper half of the frame, head tilted to one side, mouth open, hair stuck to her cheeks, eyes staring straight at the viewer, terrifying, cold side light.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "frappe",
+    "rale"
+   ]
+  },
+  {
+   "dit": "Strasbourg, juillet 1518. Une femme sort de chez elle et se met à danser.",
+   "image": "A narrow medieval street with half-timbered houses at night, fog, {femme} dancing alone in the middle seen from far away, arms raised, one lantern.",
+   "mv": "avance",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "coup_sourd"
+   ]
+  },
+  {
+   "dit": "Il n'y a pas de musique.",
+   "image": "A dark medieval window at night with a pale frightened man looking out from behind the glass, candle light, blackness around.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "silence"
+   ]
+  },
+  {
+   "dit": "Elle tombe de fatigue. Le lendemain, elle recommence.",
+   "image": "{femme} seen from behind standing up in a dark cobbled street at night, her long shadow with raised arms on the wall in front of her.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "pas"
+   ]
+  },
+  {
+   "dit": "Au bout d'un mois, ils sont quatre cents.",
+   "image": "{foule} dancing in a dark medieval square at night, seen from slightly above, fog, a few torches.",
+   "mv": "recule",
+   "fx": [
+    "brume",
+    "apercu"
+   ],
+   "sons": [
+    "coeur"
+   ]
+  },
+  {
+   "dit": "Le sang coule dans leurs chaussures. Leurs yeux sont vides.",
+   "image": "Close-up of two old worn leather clogs on wet dark cobblestones at night, long dress hem above, dark puddle, torch light.",
+   "mv": "avance",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "goutte"
+   ]
+  },
+  {
+   "dit": "Alors la ville fait venir des musiciens. Et ça devient pire.",
+   "image": "Three medieval musicians with drums and pipes on a wooden stage at night, terrified faces, the shadows of a dancing crowd on the wall behind them.",
+   "mv": "gauche",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "coup"
+   ]
+  },
+  {
+   "dit": "Maintenant, imagine. La musique s'arrête. Tout le monde se fige...",
+   "image": "{foule} standing completely motionless in a dark foggy square at night, all seen from behind, arms hanging down.",
+   "mv": "avance",
+   "fx": [
+    "coeur",
+    "sombre"
+   ],
+   "sons": [
+    "silence"
+   ]
+  },
+  {
+   "dit": "<whispers> Et ils se tournent vers toi.",
+   "image": "The back of a woman's head with long messy blond hair in almost total darkness, barely visible.",
+   "mv": "vite",
+   "fx": [
+    "tremble"
+   ],
+   "sons": [
+    "silence",
+    "choc"
+   ],
+   "alt": "Extreme close-up filling the whole frame: the human face of {femme} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, terrifying, harsh cold light from below.",
+   "au": "toi",
+   "alt_neuf": true
+  },
+  {
+   "dit": "On a parlé de quinze morts par jour. Et on ne sait toujours pas pourquoi.",
+   "image": "An empty medieval square at night in the fog, dozens of abandoned old shoes on the wet cobblestones, one thin silhouette still dancing far away.",
+   "mv": "recule",
+   "fx": [
+    "brume"
+   ],
+   "sons": [
+    "rale"
+   ]
+  },
+  {
+   "dit": "<whispers> Et toi... ton pied, là, il bouge depuis quand ?",
+   "image": "A dark modern bedroom at night seen from the bed, an open door onto a black hallway, faint blue light.",
+   "mv": "avance",
+   "fx": [
+    "sombre"
+   ],
+   "sons": [
+    "pas",
+    "frappe"
+   ],
+   "alt": "Keep exactly the same bedroom. {femme} is now standing in the doorway, very close and large in the frame, arms raised, head tilted, staring straight at the viewer.",
+   "au": "quand"
+  }
+ ]
+}

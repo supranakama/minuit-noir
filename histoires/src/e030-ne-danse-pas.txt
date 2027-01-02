@@ -1,0 +1,21 @@
+titre: Elle a dansé jusqu'à ce que ses pieds saignent.
+accroche: TU NE T'ARRÊTERAS PLUS
+annee: Strasbourg, 1518
+tags: +strasbourg +alsace +mystere
+source: The Public Domain Review, « The Dancing Plague of 1518 »
+p.femme: a woman in her thirties with long messy blond hair, wearing a torn dark red 16th century dress, chalk white sweaty skin, very wide pale glassy eyes
+p.foule: a crowd of exhausted 16th century townspeople in dark ragged clothes, arms raised, heads thrown back
+legende: Elle a dansé jusqu'à ce que ses pieds saignent. 👣\nEt toi, ton pied, là, il bouge depuis quand ?
+format: court
+---
+Tes jambes bougent toutes seules. Et elles ne s'arrêteront plus. # vite tremble # frappe rale # Extreme close-up in a pitch-black street at night: the face of {femme} very close to the viewer, filling the upper half of the frame, head tilted to one side, mouth open, hair stuck to her cheeks, eyes staring straight at the viewer, terrifying, cold side light.
+Strasbourg, juillet 1518. Une femme sort de chez elle et se met à danser. # avance brume # coup_sourd # A narrow medieval street with half-timbered houses at night, fog, {femme} dancing alone in the middle seen from far away, arms raised, one lantern.
+Il n'y a pas de musique. # avance sombre # silence # A dark medieval window at night with a pale frightened man looking out from behind the glass, candle light, blackness around.
+Elle tombe de fatigue. Le lendemain, elle recommence. # avance tremble # pas # {femme} seen from behind standing up in a dark cobbled street at night, her long shadow with raised arms on the wall in front of her.
+Au bout d'un mois, ils sont quatre cents. # recule brume apercu # coeur # {foule} dancing in a dark medieval square at night, seen from slightly above, fog, a few torches.
+Le sang coule dans leurs chaussures. Leurs yeux sont vides. # avance tremble # goutte # Close-up of two old worn leather clogs on wet dark cobblestones at night, long dress hem above, dark puddle, torch light.
+Alors la ville fait venir des musiciens. Et ça devient pire. # gauche tremble # coup # Three medieval musicians with drums and pipes on a wooden stage at night, terrified faces, the shadows of a dancing crowd on the wall behind them.
+Maintenant, imagine. La musique s'arrête. Tout le monde se fige... # avance coeur sombre # silence # {foule} standing completely motionless in a dark foggy square at night, all seen from behind, arms hanging down.
+<whispers> Et ils se tournent vers toi. # vite tremble # silence choc # The back of a woman's head with long messy blond hair in almost total darkness, barely visible. # Extreme close-up filling the whole frame: the human face of {femme} lunging out of total darkness, mouth wide open, very wide pale eyes staring straight at the viewer, terrifying, harsh cold light from below. @ toi @ neuf
+On a parlé de quinze morts par jour. Et on ne sait toujours pas pourquoi. # recule brume # rale # An empty medieval square at night in the fog, dozens of abandoned old shoes on the wet cobblestones, one thin silhouette still dancing far away.
+<whispers> Et toi... ton pied, là, il bouge depuis quand ? # avance sombre # pas frappe # A dark modern bedroom at night seen from the bed, an open door onto a black hallway, faint blue light. # Keep exactly the same bedroom. {femme} is now standing in the doorway, very close and large in the frame, arms raised, head tilted, staring straight at the viewer. @ quand
