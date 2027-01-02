@@ -60,7 +60,7 @@
   },
   {
    "dit": "Ils tirent. Ça bascule. Et ça revient à la fenêtre.",
-   "image": "{homme} in a dark farmhouse living room at night holding an old hunting rifle pointed at the floor, terrified face seen from the front, a small shape with pointed ears behind the window at his back.",
+   "image": "Close-up portrait of {homme} on the left side of a dark farmhouse room at night, terrified face seen from the front, and on the right, right behind him, a large black window entirely filled by a huge hairless chalk white wrinkled face pressed against the glass, glowing pale yellow eyes, wide open mouth.",
    "mv": "vite",
    "fx": [
     "tremble"
@@ -151,7 +151,7 @@
     "craque",
     "frappe"
    ],
-   "alt": "Keep exactly the same bedroom. The face of {chose} is now behind the roof window, very large in the frame, claws on the glass, glowing eyes staring straight at the viewer.",
+   "alt": "Keep exactly the same dark bedroom, same dark painted style and same dim cold teal light. A gaunt hairless old corpse-like face with grey white wrinkled skin is now pressed against the window glass from outside, so large that it fills the whole window, half hidden in shadow, sunken cheeks, mouth wide open in a silent scream, glowing pale yellow eyes staring straight at the viewer, long thin grey fingers on the glass. Frightening, realistic, not cute, no pink, no animal.",
    "au": "pluie"
   }
  ]
